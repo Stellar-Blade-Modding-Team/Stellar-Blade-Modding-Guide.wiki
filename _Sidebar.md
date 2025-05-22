@@ -15,3 +15,8 @@
   - [Previewing and Exporting](Previewing-and-Exporting)
   - [Importing to Blender](Importing-to-Blender)
   - [Importing to UE](Importing-to-UE)
+
+• [Materials](Materials)
+  - [Overview](Overview)
+  - [Previewing and Exporting](Previewing-and-Exporting)
+
