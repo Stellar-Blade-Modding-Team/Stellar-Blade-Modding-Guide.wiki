@@ -1,8 +1,10 @@
 • [Home](Home)
   - [Tools](Tools)
-  - [Installing Mods](Installing-Mods)
-  - [Packaging Mods](Packaging-Mods)
   - [Extracting Game Files](Extract-game-files)
+  - [Packaging Mods](Packaging-Mods)
+  - [Installing Mods](Installing-Mods)
+
+
 
 • [Textures](Textures)
   - [Overview](Overview)
