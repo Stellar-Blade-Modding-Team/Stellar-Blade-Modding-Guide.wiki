@@ -1,1 +1,1 @@
-If you want to contribute or need support join the [Stella Blade Modding Discord](https://discord.gg/sh5mhzF6Mu)
+If you want to contribute or need support join the [Stellar Blade Modding Discord](https://discord.gg/sh5mhzF6Mu)
