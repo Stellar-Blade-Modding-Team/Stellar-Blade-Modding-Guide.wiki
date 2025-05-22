@@ -8,3 +8,8 @@
   - [Overview](Overview)
   - [Previewing and Exporting](Previewing-and-Exporting)
   - [Converting to TGA](Converting-to-TGA)
+
+• [Models](Models)
+  - [Overview](Overview)
+  - [Previewing and Exporting](Previewing-and-Exporting)
+  - [Importing to Blender](Importing-to-Blender)
