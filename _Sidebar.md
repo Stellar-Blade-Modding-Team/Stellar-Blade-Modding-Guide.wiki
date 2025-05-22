@@ -7,4 +7,4 @@
 • [Textures](Textures)
   - [Overview](Overview)
   - [Previewing and Exporting](Previewing-and-Exporting)
-  - [Converting to TEX](Converting-to-TEX)
+  - [Converting to TGA](Converting-to-TGA)
