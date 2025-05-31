@@ -23,3 +23,10 @@ Game used multiple layered mask that contents different type of maps in it's RGB
 > *example EVE_Costume_Temp_Inner_Suit_E
 
 It is used for emissive effect on model. Strength of the effect can be adjusted with its own or in Material Instance.
+
+# Previewing and Exporting
+
+
+# Convert to TGA
+
+# Import in UE
