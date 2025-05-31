@@ -3,7 +3,8 @@
 Aes key:
 
 **Extraction Setting:**
-Step 1:Aes Key 
+
+Step 1:
 
 Click Directory > 
 
