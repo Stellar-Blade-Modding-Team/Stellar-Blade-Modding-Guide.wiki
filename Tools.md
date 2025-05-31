@@ -16,4 +16,4 @@ Recommented Tool and Plugins for Stellar Blade modding.
 
 • [Photoshop](https://www.adobe.com/products/photoshop.html)
 
-• [Photoshop Intel Texture Works plugin(DDS Format Support)](https://github.com/GameTechDev/Intel-Texture-Works-Plugin)
+• [Photoshop Intel Texture Works plugin (DDS Format Support)](https://github.com/GameTechDev/Intel-Texture-Works-Plugin)
