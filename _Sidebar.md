@@ -1,6 +1,6 @@
 • [Home](Home)
   - [Tools](Tools)
-  - [Extracting Game Files](Extract-game-files)
+  - [Extracting Game Files](Extracting-game-files)
   - [Packaging Mods](Packaging-Mods)
   - [Installing Mods](Installing-Mods)
 
