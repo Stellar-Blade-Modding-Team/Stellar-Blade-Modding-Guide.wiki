@@ -10,13 +10,13 @@ Usmap file:
 
 ### **Step 1:**
 
-Click Directory > 
+> Click Directory > 
 
 Copy the Key in the "Main static key" bar.
 
 ### **Step 2:**
 
-Click Setting > General
+> Click Setting > General
 
 Archive Directory : Your game file location. example*D:\Steam\steamapps\common\StellarBladeDemo
 
@@ -28,7 +28,7 @@ Mapping File Path :Locate it to where the usmap file is stored on your device.
 
 ### **Step 3:**
 
-Click Setting > Model
+> Click Setting > Model
 
 Model Export Directory: make it default or relocate it to where you find it best.
 
