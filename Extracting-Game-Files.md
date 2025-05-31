@@ -1,7 +1,7 @@
 We will manually use Fmodel since its required uemodel format mesh extraction. It will also work for most file type extraction.
 ## **Required Extraction Tools** 
 
-Fmodel
+[FModel](https://github.com/4sval/FModel)
 
 AES key:
 
