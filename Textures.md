@@ -24,6 +24,9 @@ Game used multiple layered mask that contents different type of maps in it's RGB
 
 It is used for emissive effect on model. Strength of the effect can be adjusted with its own or in Material Instance.
 
+### DMSE Mask
+> *example CH_P_EVE_BB_V01_DMSE
+
 ### NCSE Mask
 > *example CH_P_EVE_Head_NCSE
 
