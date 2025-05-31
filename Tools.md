@@ -4,11 +4,11 @@ Recommented Tool and Plugins for Stellar Blade modding.
 
 • [FModel](https://github.com/4sval/FModel)
 
-• [Blender](https://www.blender.org/download/)
+• [Blender 4.0+](https://www.blender.org/download/)
 
 • [Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)
 
-• [Blender PSK/PSA Addon](https://github.com/DarklightGames/io_scene_psk_psa)
+• [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
 • [Kawaii Physics Addon](https://github.com/pafuhana1213/KawaiiPhysics/releases/tag/20201202-v1.7.0)
 
