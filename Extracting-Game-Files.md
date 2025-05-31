@@ -3,9 +3,9 @@ We will manually use Fmodel since its required uemodel format mesh extraction. I
 
 • [FModel](https://github.com/4sval/FModel)
 
-• AES key:
+• AES key: To be added.
 
-• Usmap file:
+• Usmap file: To be added on release.
 
 ## **Extraction Settings**
 
