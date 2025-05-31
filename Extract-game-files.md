@@ -21,7 +21,7 @@ Copy the Key in the "Main static key" bar.
 
 Archive Directory : Your game file location. example*D:\Steam\steamapps\common\StellarBladeDemo
 
-UE versions :Change to GAME_UE_4_26
+UE versions : Change to GAME_UE_4_26
 
 Local Mapping file : Enable the option by click in the box.
 
