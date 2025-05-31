@@ -7,7 +7,7 @@ AES key:
 
 Usmap file:
 
-## **Extraction Setting:**
+## **Extraction Settings:**
 
 ### **Step 1:**
 
