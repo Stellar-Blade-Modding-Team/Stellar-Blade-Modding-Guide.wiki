@@ -1,6 +1,6 @@
 # Overview
 
-## Required Tool:
+## Required plugin
 
 # Workflow in blender
 
