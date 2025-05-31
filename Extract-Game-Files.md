@@ -1,4 +1,11 @@
 We will manually use Fmodel for uemodel format mesh extraction. It will also work for most file type extraction.
+## **Required Extraction Tools:** 
+
+Fmodel
+
+AES key:
+
+Usmap file:
 
 ## **Extraction Setting:**
 
