@@ -4,7 +4,8 @@ Recommented Tool and Plugins for Stellar Blade modding.
 ## Extraction and Uasset Editing:
 
 • [FModel](https://github.com/4sval/FModel)
-• [UassetGui](https://github.com/atenfyr/UAssetGUI)
+
+• [UassetGUI](https://github.com/atenfyr/UAssetGUI)
 
 ## Model Import and Sculpting:
 
