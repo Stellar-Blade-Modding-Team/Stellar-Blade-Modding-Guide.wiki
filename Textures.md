@@ -1,6 +1,6 @@
 # Overview:
 
-We will mainly scripting descriptions of character models texture.
+We will mainly scripting description of different character model textures that's been used in the game.
 
 ## Texture types 
 
