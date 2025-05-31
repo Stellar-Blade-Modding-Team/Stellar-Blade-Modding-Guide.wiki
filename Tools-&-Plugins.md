@@ -2,11 +2,11 @@ Recommented Tool and Plugins for Stellar Blade modding.
 
 # Tool and Plugin List
 
-## Extraction and previewing:
+## Extraction and Previewing:
 
 • [FModel](https://github.com/4sval/FModel)
 
-## Model Import and sculpting:
+## Model Import and Sculpting:
 
 • [Blender 4.0+](https://www.blender.org/download/)
 
@@ -14,13 +14,13 @@ Recommented Tool and Plugins for Stellar Blade modding.
 
 • [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
-## Mod packaging and UE related:
+## Mod Packaging and UE related:
 
 • [Kawaii Physics Addon](https://github.com/pafuhana1213/KawaiiPhysics/releases/tag/20201202-v1.7.0)
 
 • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)
 
-## Texture Editing and converting:
+## Texture Editing and Converting:
 
 • [Photoshop](https://www.adobe.com/products/photoshop.html)
 
