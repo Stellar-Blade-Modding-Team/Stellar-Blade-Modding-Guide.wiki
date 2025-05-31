@@ -7,7 +7,7 @@ We will mainly scripting description of different character model textures that'
 ### Base Color Mask
 > *example EVE_Costume_Temp_Inner_Skin_A
 
-It's often been used for diffuse map. This type of mask is what you can directly know if it's for which models such as skins and suits.
+It's often been used for diffuse map. This type of mask is what you can directly know if it's for which models from the preview of it such as skins and suits.
 
 ### Normal Mask
 > *example EVE_Costume_Temp_Inner_Skin_N
