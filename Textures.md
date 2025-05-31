@@ -4,22 +4,22 @@ We will mainly scripting description of different character model textures that'
 
 ## Texture types 
 
-### Base Color mask
+### Base Color Mask
 > *example EVE_Costume_Temp_Inner_Skin_A
 
 It's often been used for diffuse map. This type of mask is what you can directly know if it's for which models such as skins and suits.
 
-### Normal mask
+### Normal Mask
 > *example EVE_Costume_Temp_Inner_Skin_N
 
 It is used to add details without using more polygons. This type of mask often have a preview of purple.
 
-### ORM mask
+### ORM Mask
 > *example EVE_Costume_Temp_Inner_Suit_ORM
 
 Game used multiple layered mask that contents different type of maps in it's RGBA layers.
 
-### Emissive mask
+### Emissive Mask
 > *example EVE_Costume_Temp_Inner_Suit_E
 
 It is used for emissive effect on model. Strength of the effect can be adjusted with its own or in Material Instance.
