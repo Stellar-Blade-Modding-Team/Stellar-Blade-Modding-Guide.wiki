@@ -1,5 +1,5 @@
 We will manually use Fmodel since its required uemodel format mesh extraction. It will also work for most file type extraction.
-## **Required Extraction Tools:** 
+## **Required Extraction Tools** 
 
 Fmodel
 
@@ -7,7 +7,7 @@ AES key:
 
 Usmap file:
 
-## **Extraction Settings:**
+## **Extraction Settings**
 
 ### **Step 1:**
 
@@ -39,7 +39,7 @@ Mesh Format: Recommented to use Uemodel as extracted format.
 
 If this is your first time launching the app then click ok on the setting menu. Your app should require a restart. If nothing happens it means your fmodel is updated and new setting is applied.
 
-## Extraction tips:
+## Extraction tips
 
 Once app is restarted after setting changes or new launch:
 > Click Archive
