@@ -47,7 +47,8 @@ You should be able to see xxxx.pak and xxx.utoc
 
 Click in the utoc section and there you can finally browse all uassets from the game.
 
-If you want to extract anything you looking for > Click on the subfolder that includes the model/texture 
+If you want to extract anything you looking for 
+> Right Click on the subfolder that includes the model/texture 
 
 > Save folder's packages texture/Save folder's packages models
 
