@@ -32,5 +32,18 @@ Model Export Directory: make it default or relocate it to where you find it best
 
 Mesh Format: Recommented to use Uemodel as extracted format.
 
+Step 4:
+
+If this is your first time launching the app then click ok on the setting menu. your app should require a restart.
+
+Once app is restarted > Click Archive
+
+You should be able to see xxxx.pak and xxx.utoc
+
+Click in the utoc section and there you can finally browse all uassets from the game.
+
+If you want to extract anything you looking for > Click on the subfolder that includes the model/texture > Save folder's packages texture/Save folder's packages models
+
+Go back to step 2 and find where your extracted file are located.
 
 
