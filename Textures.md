@@ -4,12 +4,12 @@ We will mainly scripting descriptions of character models texture.
 
 ## Texture types 
 
-### Diffuse map
+### Diffuse masks
 > *example EVE_Costume_Temp_Inner_Skin_A
 
 It often been used for base color map. This type mask is what you can directly know if it's for which models such as skins and suits.
 
-### Normal map 
+### Normal maps 
 > *example EVE_Costume_Temp_Inner_Skin_N
 
 It is used to add details without using more polygons. This type mask often have a preview of purple.
