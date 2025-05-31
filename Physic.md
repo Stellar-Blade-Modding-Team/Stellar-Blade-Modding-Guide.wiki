@@ -1,7 +1,7 @@
 # Overview
 
-## Required plugin
+## Required Plugin
 
-# Workflow in blender
+# Workflow in Blender
 
 # Workflow in UE
