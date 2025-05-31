@@ -8,7 +8,7 @@
 
 • [Textures](Textures)
   - [Overview](Overview)
-  - [Previewing and Exporting](![image](https://github.com/user-attachments/assets/32793888-a310-415a-bec9-2cd752b5895c))
+  - [Previewing and Exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#previewing-and-exporting)
   - [Converting to TGA](Converting-to-TGA)
   - [Importing to UE](Importing-to-UE)
 
