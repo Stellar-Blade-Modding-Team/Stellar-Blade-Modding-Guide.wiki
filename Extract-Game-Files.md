@@ -1,11 +1,3 @@
-## **Required Tools:** 
-
-Fmodel
-
-AES key:
-
-Usmap file:
-
 ## **Extraction Setting:**
 
 ### **Step 1:**
