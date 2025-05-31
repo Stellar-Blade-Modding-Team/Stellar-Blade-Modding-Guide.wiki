@@ -50,7 +50,7 @@ Click in the utoc section and there you can finally browse all uassets from the 
 If you want to extract anything you looking for 
 > Right Click on the subfolder that includes the model/texture >
 
-> Save folder's packages texture/Save folder's packages models
+> Click Save folder's packages texture / Save folder's packages models
 
 Go back to step 2 and find where your extracted file are located.
 
