@@ -1,8 +1,8 @@
-Required Tool:
-Fmodel
+**Required Tool:** Fmodel
+
 Aes key:
 
-Extraction Setting:
+**Extraction Setting:**
 Step 1:Aes Key 
 
 Click Directory > 
