@@ -1,6 +1,5 @@
 Recommented Tool and Plugins for Stellar Blade modding.
 
-# Tool and Plugin List
 
 ## Extraction and Previewing:
 
