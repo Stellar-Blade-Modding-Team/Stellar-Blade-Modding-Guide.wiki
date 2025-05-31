@@ -8,13 +8,13 @@ Usmap file:
 
 ## **Extraction Setting:**
 
-**Step 1:**
+### **Step 1:**
 
 Click Directory > 
 
 Copy the Key in the "Main static key" bar.
 
-**Step 2:**
+### **Step 2:**
 
 Click Setting > General
 
@@ -26,7 +26,7 @@ Local Mapping file : Enable by click in the box.
 
 Mapping File Path :Locate it to where the usmap file is stored on your device.
 
-**Step 3:**
+### **Step 3:**
 
 Click Setting > Model
 
@@ -34,7 +34,7 @@ Model Export Directory: make it default or relocate it to where you find it best
 
 Mesh Format: Recommented to use Uemodel as extracted format.
 
-Step 4:
+### Step 4:
 
 If this is your first time launching the app then click ok on the setting menu. your app should require a restart. If nothing happens it means your fmodel is updated and new setting is applied.
 
