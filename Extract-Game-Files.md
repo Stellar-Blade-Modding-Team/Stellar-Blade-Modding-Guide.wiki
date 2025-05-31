@@ -34,7 +34,7 @@ If this is your first time launching the app then click ok on the setting menu. 
 
 ## Extraction tips:
 
-Once app is restarted 
+Once app is restarted after setting changes or new launch:
 > Click Archive
 
 You should be able to see xxxx.pak and xxx.utoc
