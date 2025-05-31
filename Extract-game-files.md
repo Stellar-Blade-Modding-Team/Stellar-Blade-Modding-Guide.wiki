@@ -1,6 +1,6 @@
 **Required Tool:** Fmodel
 
-Aes key:
+AES key:
 
 Usmap file:
 
