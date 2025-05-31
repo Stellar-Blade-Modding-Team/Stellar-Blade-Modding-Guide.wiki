@@ -39,7 +39,7 @@ Mesh Format: Recommented to use Uemodel as extracted format.
 
 If this is your first time launching the app then click ok on the setting menu. Your app should require a restart. If nothing happens it means your fmodel is updated and new setting is applied.
 
-## Extraction tips
+## Extraction Tips
 
 Once app is restarted after setting changes or new launch:
 > Click Archive
