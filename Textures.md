@@ -29,4 +29,4 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 
 # Convert to TGA
 
-# Import in UE
+# Importing in UE
