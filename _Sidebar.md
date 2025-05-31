@@ -23,7 +23,7 @@
   - [Previewing and Exporting](Previewing-and-Exporting)
 
 • [Physic](Physic)
-  - [Overview](Overview)
+  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
   - [Workflow in Blender](Workflow-in-Blender)
   - [Workflow in UE](Workflow-in-UE)
 
