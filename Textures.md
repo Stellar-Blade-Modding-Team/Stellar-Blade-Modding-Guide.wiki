@@ -1,4 +1,4 @@
-# Overview:
+# Overview
 
 We will mainly scripting description of different character model textures that's been used in the game.
 
