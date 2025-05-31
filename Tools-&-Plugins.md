@@ -2,11 +2,11 @@ Recommented Tool and Plugins for Stellar Blade modding.
 
 # Tool and Plugin List
 
-## Extraction and previewing
+## Extraction and previewing:
 
 • [FModel](https://github.com/4sval/FModel)
 
-## Model import:
+## Model Import and sculpting:
 
 • [Blender 4.0+](https://www.blender.org/download/)
 
