@@ -15,7 +15,7 @@
 • [Models](Models)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#overview)
   - [Previewing and Exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#overview)
-  - [Importing to Blender](Importing-to-Blender)
+  - [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#overview)
   - [Importing to UE](Importing-to-UE)
 
 • [Materials](Materials)
