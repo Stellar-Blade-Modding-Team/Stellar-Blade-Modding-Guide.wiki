@@ -19,7 +19,7 @@
   - [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#overview)
 
 • [Materials](Materials)
-  - [Overview](Overview)
+  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#overview)
   - [Previewing and Exporting](Previewing-and-Exporting)
 
 • [Physic](Physic)
