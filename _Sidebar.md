@@ -8,7 +8,7 @@
 
 • [Textures](Textures)
   - [Overview](Overview)
-  - [Previewing and Exporting](Previewing-and-Exporting)
+  - [Previewing and Exporting](![image](https://github.com/user-attachments/assets/32793888-a310-415a-bec9-2cd752b5895c))
   - [Converting to TGA](Converting-to-TGA)
   - [Importing to UE](Importing-to-UE)
 
