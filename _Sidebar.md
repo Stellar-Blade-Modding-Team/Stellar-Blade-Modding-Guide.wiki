@@ -20,7 +20,7 @@
 
 • [Materials](Materials)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#overview)
-  - [Previewing and Exporting](Previewing-and-Exporting)
+  - [Previewing and Exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#previewing-and-exporting)
 
 • [Physic](Physic)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
