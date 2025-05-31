@@ -10,7 +10,7 @@
   - [Overview](Overview)
   - [Previewing and Exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#previewing-and-exporting)
   - [Converting to TGA](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#converting-to-tga)
-  - [Importing to UE](Importing-to-UE)
+  - [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#importing-to-ue)
 
 • [Models](Models)
   - [Overview](Overview)
