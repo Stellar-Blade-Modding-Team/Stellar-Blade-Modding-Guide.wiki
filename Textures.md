@@ -63,20 +63,24 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 # Converting to TGA
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can convert that part later.
 
-If you are editing exported texture asset from the game : After texture extraction, simply open the texture with Photoshop and make your edits then save it back.
+### If you are editing exported texture asset from the game :
+
+ After texture extraction, simply open the texture with Photoshop and make your edits then save it back.
 
 > Click file >Save as
 
 > Select targa(*TGA) in Save as type >Save
 
-For custom texture : you can rename your custom texture to what the targeted texture name is upon saving.
+### For custom texture : 
+
+you can rename your custom texture to what the targeted texture name is upon saving.
  
 *example EVE_Costume_Temp_Inner_Skin_A is the one await for replacement for your custom model, copy the name from this texture and paste it to your custom texture which corresponded to it's texture type.
 
 # Importing to UE
 There are two different ways you can import your textures in UE.
 
-A: Drag and drop the original in game texture into the correct sub folder it belongs to in UE. Save your project.
+### Method A: Drag and drop the original in game texture into the correct sub folder it belongs to in UE. Save your project.
 Upon replacing the original texture with your custom texture that contents the same name, simply move your custom texture to where the original texture located and overwrite.
 
 Go back to UE window
@@ -84,6 +88,6 @@ Go back to UE window
 
 This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location so you don't have to find it and drop back to UE every time you done new texture editing.
 
-B: Simply drag your renamed custom texture and drop in UE and manually change the setting yourself.
+### Method B: Simply drag your renamed custom texture and drop in UE and manually change the setting yourself.
 
 At last don't forget to save in UE.
