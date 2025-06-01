@@ -4,57 +4,57 @@ In this page we will be mainly scripting description of different types of chara
 
 ## • Texture Types 
 
-### Base Color Mask
+### Base Color Maps
 > *example EVE_Costume_Temp_Inner_Skin_A
 
 It's often been used for diffuse map. This type of mask is what you can directly know if it's for which models from the preview of it such as skins and suits.
 
-### Normal Mask
+### Normal Maps
 > *example EVE_Costume_Temp_Inner_Skin_N
 
 It is used to add details without using more polygons. This type of mask often has a preview of purple.
 
-### ORM Mask
+### ORM Maps
 > *example EVE_Costume_Temp_Inner_Suit_ORM
 
 Game used multiple layered mask that contents different type of maps in it's RGBA layers.
 
-### Emissive Mask
+### Emissive Maps
 > *example EVE_Costume_Temp_Inner_Suit_E
 
 It is used for emissive effect on model. Strength of the effect can be adjusted with its own or in Material Instance.
 
-### DMSE Mask
+### DMSE Maps
 > *example CH_P_EVE_BB_V01_DMSE
 
-### NCSE Mask
+### NCSE Maps
 > *example CH_P_EVE_Head_NCSE
 
-### ORSS Mask
+### ORSS Maps
 > *example CH_P_EVE_Head_ORSS
 
-### SSSAO Mask
+### SSSAO Maps
 > *example Tex_P_EVE_Head_SSSAO
 
-### SSS Mask
+### SSS Maps
 > *example Tex_P_EVE_Teeth_SSS
 
-### Specular Mask
+### Specular Maps
 > *example Tex_P_EVE_RE_Head_S
 
-### C Mask
+### C Maps
 > *example Tex_P_EVE_Head_C
 
-### O Mask
+### O Map
 > *example Tex_P_EVE_eyebrow_O
 
-### Alpha Mask
+### Alpha Maps
 > *example PonyTail_Alpha
 
-### Height Mask
+### Height Maps
 > *example PonyTail_Height
 
-### CH_HR Mask
+### CH_HR Maps
 > *example CH_HR_Ponytail
 
 
