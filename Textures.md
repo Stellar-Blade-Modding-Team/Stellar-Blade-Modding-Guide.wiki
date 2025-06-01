@@ -35,6 +35,11 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 ### DMSE Map
 > *Suffix example CH_P_EVE_BB_V01_DMSE
 
+### DetailMask Map
+CH_P_EVE_09_Body_DetailMask
+
+Make it black in all channel will bypass the in game runtime color pattern.
+
 ## • Head Mesh
 
 ### NCSE Map
