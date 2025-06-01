@@ -57,7 +57,8 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 ### CH_HR Mask
 > *example CH_HR_Ponytail
 
-More to be added.
+
+Updates: More to be added.
 
 # Previewing and Exporting
 We will need [FModel](https://github.com/4sval/FModel) for preview and export textures.
