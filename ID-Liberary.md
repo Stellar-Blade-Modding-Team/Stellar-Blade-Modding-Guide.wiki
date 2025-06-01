@@ -182,7 +182,7 @@ All suits and costumes in game for playable character Eve.
 ### santa dress
 > ID
 
-> • Nier: Automata DLC
+_ • Nier: Automata DLC_
 ### YoRHa Uniform No. 2 Type B
 > ID
 ### YoRHa Uniform 1
@@ -208,7 +208,7 @@ All suits and costumes in game for NPC character Lilly.
 ### Day off
 > ID
 
-> • Nier: Automata DLC
+_ • Nier: Automata DLC_
 ### YoRHa Uniform No. 9 S Type
 > ID
 
@@ -228,7 +228,7 @@ All suits and costumes in game for NPC character Adam.
 ### Nightjar
 > ID
 
-> • Nier: Automata DLC
+_ • Nier: Automata DLC_
 
 ### Emile's head
 > ID
@@ -252,7 +252,7 @@ All apperance in game for playable character Eve's Drone buddy.
 ### Dwarf Rabbit Pack
 > ID
 
-> • Nier: Automata DLC
+_ • Nier: Automata DLC_
 ### ford 042 pack
 > ID
 
