@@ -69,8 +69,9 @@ If you are editing exported texture asset from the game : After texture extracti
 
 > Select targa(*TGA) in Save as type >Save
 
-For custom texture : you can rename your custom texture to what the targeted texture name is upon saving. 
-
+For custom texture : you can rename your custom texture to what the targeted texture name is upon saving.
+ 
+*example EVE_Costume_Temp_Inner_Skin_A is the one await for replacement for your custom model, copy the name from this texture and paste it to your custom texture which corresponded to it's texture type.
 
 # Importing to UE
 There are two different ways you can import your textures in UE.
