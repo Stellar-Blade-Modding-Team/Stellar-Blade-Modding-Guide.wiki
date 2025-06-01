@@ -80,7 +80,9 @@ You can rename your custom texture to what the targeted original game texture na
 # Importing to UE
 There are two different ways you can import your textures in UE.
 
-### Method A: Drag and drop the original in game texture into the correct sub folder it belongs to in UE. Save your project.
+### Method A: 
+
+Drag and drop the original in game texture into the correct sub folder it belongs to in UE. Save your project.
 Upon replacing the original texture with your custom texture that contents the same name, simply move your custom texture to where the original texture located and overwrite.
 
 Go back to UE window
@@ -88,6 +90,8 @@ Go back to UE window
 
 This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location so you don't have to find it and drop back to UE every time you done new texture editing.
 
-### Method B: Simply drag your renamed custom texture and drop in UE and manually change the setting yourself.
+### Method B: 
+
+Simply drag your renamed custom texture and drop in UE and manually change the setting yourself.
 
 At last don't forget to save in UE.
