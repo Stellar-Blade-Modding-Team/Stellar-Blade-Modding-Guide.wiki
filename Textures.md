@@ -58,7 +58,7 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 > *example CH_HR_Ponytail
 
 # Previewing and Exporting
-We will need Fmodel for preview and export textures.
+We will need [FModel](https://github.com/4sval/FModel) for preview and export textures.
 You can often found it in "textures" subfolder under each suit/character folder. 
 *example CH_P_EVE_Head/Textures
 
