@@ -58,7 +58,13 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 > *example CH_HR_Ponytail
 
 # Previewing and Exporting
+We will need Fmodel for preview and export textures.
+You can often found it in "textures" subfolder under each suit/character folder. 
+*example CH_P_EVE_Head/Textures
 
+You can preview texture asset in fmodel by simply click on the uasset.There you can see the detail in the main output window.
+If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder.
+click the model itself in fmodel and find where the texture located in output window.
 
 # Converting to TGA
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can convert that part later.
