@@ -105,7 +105,7 @@ Upon replacing the original texture with your custom/modified game texture that 
 Go back to UE window
 > Right click on the texture > Reimport
 
-This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location on your disk so you don't have to find it and drop back to UE every time you done new texture editing.
+This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location on your disk so you don't have to find it and drop back to UE every time you done new texture editing with the "reimport" feature.
 
 ### • Method B: 
 
