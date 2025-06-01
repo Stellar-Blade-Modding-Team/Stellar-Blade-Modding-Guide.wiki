@@ -1,6 +1,6 @@
 # Overview
 
-In this document we will have  most in game model ID stored. It will be used for asset searching.
+In this document we will have  most in game model ID stored. It will be used for asset searching. Each character section will be scripted for their own models.
 
 ## • Eve
 All suits and costumes in game for playable character Eve.
