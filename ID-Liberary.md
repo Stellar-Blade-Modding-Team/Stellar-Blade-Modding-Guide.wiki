@@ -5,7 +5,7 @@ In this document we will have  most in game model ID stored. It will be used for
 ## • Eve
 All suits and costumes in game for playable character Eve.
 
-### skin suit
+### Skin Suit
 > ID
 ### Planet Dive Suit (7th)
 > ID
@@ -17,83 +17,83 @@ All suits and costumes in game for playable character Eve.
 > ID
 ### Emerald Fashion
 > ID
-### Stargazer suit
+### Stargazer Suit
 > ID
 ### Planet Dive Suit (2nd)
 > ID
 ### Planet Dive Suit (2nd) V2
 > ID
-### Keyhole suit
+### Keyhole Suit
 > ID
 ### Keyhole Dress
 > ID
-### peony
+### Peony
 > ID
 ### Orca Explorer
 > ID
 ### Orca Pathfinder
 > ID
-### cybernetic dress
+### Cybernetic Dress
 > ID
-### Cybernetic suit
+### Cybernetic Suit
 > ID
 ### Prototype Planet Dive Suit
 > ID
 ### Prototype Planet Dive Suit V2
 > ID
-### daily biker
+### Daily Biker
 > ID
 ### Four Seconds Biker
 > ID
-### daily denim
+### Daily Denim
 > ID
 ### Four Seconds Denim
 > ID
-### junk mechanic
+### Junk mechanic
 > ID
 ### Junk Engineer
 > ID
-### black full dress
+### Black full dress
 > ID
 ### White full dress
 > ID
-### holliday rabbit
+### Holliday Rabbit
 > ID
-### holliday bunny
+### Holliday Bunny
 > ID
 ### Racers High
 > ID
 ### Speeders High
 > ID
-### cyber magician
+### Cyber Magician
 > ID
 ### Cyber ​​Trickster
 > ID
-### sporty yellow
+### Sporty Yellow
 > ID
 ### Sporty Energy
 > ID
-### fluffy bear
+### Fluffy Bear
 > ID
-### pink bear
+### Pink Bear
 > ID
 ### Wasteland Adventurer
 > ID
 ### Wasteland Explorer
 > ID
-### sky ace
+### Sky Ace
 > ID
 ### Air Ace
 > ID
-### daily knit dress
+### Daily Knit Dress
 > ID
-### Comfort knit dress
+### Comfort Knit Dress
 > ID
-### daily mascot
+### Daily Mascot
 > ID
 ### Comfort Mascot
 > ID
-### daily force
+### Daily Force
 > ID
 ### Comfort Force
 > ID
@@ -101,17 +101,17 @@ All suits and costumes in game for playable character Eve.
 > ID
 ### Planet Dive Suit (3rd) V2
 > ID
-### daily sailor
+### Daily Sailor
 > ID
 ### Comfort Sailor
 > ID
-### blue monsoon
+### Blue Monsoon
 > ID
 ### White Monsoon
 > ID
-### black wave
+### Black Wave
 > ID
-### wild wave
+### Wild Wave
 > ID
 ### Cybernetic Bondage
 > ID
@@ -119,39 +119,39 @@ All suits and costumes in game for playable character Eve.
 > ID
 ### La Vie en Rose
 > ID
-### ocean maid
+### Ocean Maid
 > ID
 ### Planet Dive Suit (6th)
 > ID
 ### Planet Dive Suit (6th) V2
 > ID
-### punk top
+### Punk Top
 > ID
-### punk style
+### Punk Style
 > ID
-### motivation
+### Motivation
 > ID
-### resonance
+### Resonance
 > ID
 ### Orca Engineer
 > ID
 ### Orca Techi
 > ID
-### black rose
+### Black Rose
 > ID
 ### Angelic Rose
 > ID
-### photogenic
+### Photogenic
 > ID
 ### Telegenic
 > ID
-### black pearl
+### Black Pearl
 > ID
 ### Red Pearl
 > ID
-### raven suit
+### Raven Suit
 > ID
-### Crew style
+### Crew Style
 > ID
 ### Black Kunoichi
 > ID
@@ -161,13 +161,13 @@ All suits and costumes in game for playable character Eve.
 > ID
 ### Midsummer Red Hood
 > ID
-### Neurolink suit
+### Neurolink Suit
 > ID
 ### Four Seconds Destroyed Denim
 > ID
 ### Cyber ​​Illusionist
 > ID
-### Wave oblique monokini
+### Wave Oblique Monokini
 > ID
 ### Wave Diver Bikini
 > ID
@@ -177,9 +177,9 @@ All suits and costumes in game for playable character Eve.
 > ID
 ### Four Seconds Black Denim
 > ID
-### war dress
+### War Dress
 > ID
-### santa dress
+### Santa Dress
 > ID
 ### YoRHa Uniform No. 2 Type B
 > ID
@@ -201,33 +201,31 @@ All suits and costumes in game for NPC character Lilly.
 > ID
 ### Showering day
 > ID
-### off duty
+### Off Duty
 > ID
-### Day off
+### Day Off
 > ID
-
-_ • Nier: Automata DLC_
 ### YoRHa Uniform No. 9 S Type
 > ID
 
 ## • Adam
 All suits and costumes in game for NPC character Adam.
 
-### rat
+### Rat
 > ID
 ### Stargazer Wear
 > ID
-### junk man
+### Junk Man
 > ID
 ### Legman
 > ID
-### chameleon
+### Chameleon
 > ID
 ### Nightjar
 > ID
 ### Emile's head
 > ID
-### i am not santa
+### I Am Not Santa
 > ID
 
 ## • Drone
@@ -245,8 +243,7 @@ All apperance in game for playable character Eve's Drone buddy.
 > ID
 ### Dwarf Rabbit Pack
 > ID
-### ford 042 pack
+### Ford 042 pack
 > ID
-
-### rudolph pack
+### Rudolph pack
 > ID
