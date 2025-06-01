@@ -86,7 +86,7 @@ You can rename your custom texture to what the targeted original game texture na
  
 *example EVE_Costume_Temp_Inner_Skin_A is the one await for replacement for your custom model, 
 
-> copy the name from this texture and paste it to your custom texture which corresponded to it's texture type.
+> Copy the name from this texture >Paste it to your custom texture which corresponded to it's texture type.
 
 # Importing to UE
 There are two different ways you can import your textures in UE.
