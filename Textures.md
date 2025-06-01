@@ -2,7 +2,7 @@
 
 We will mainly scripting description of different character model textures that's been used in the game. It will be needed for custom texture import and editing.
 
-## Texture Types 
+## • Texture Types 
 
 ### Base Color Mask
 > *example EVE_Costume_Temp_Inner_Skin_A
