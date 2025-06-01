@@ -59,7 +59,7 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 
 # Previewing and Exporting
 We will need [FModel](https://github.com/4sval/FModel) for preview and export textures.
-You can often found it in "textures" subfolder under each suit/character folder. 
+You can often found it in "Textures" subfolder under each suit/character folder. 
 
 > *example location: Art/Character/PC/CH_P_EVE_Head/Textures
 
