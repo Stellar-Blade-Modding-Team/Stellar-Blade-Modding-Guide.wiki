@@ -2,7 +2,7 @@
 
 In this document we will have  most in game model ID stored. It will be used for asset searching.
 
-## Eve
+## • Eve
 
 ### skin suit
 ### Planet Dive Suit (7th)
@@ -93,13 +93,13 @@ In this document we will have  most in game model ID stored. It will be used for
 ### war dress
 ### santa dress
 
- Nier: Automata DLC
+• Nier: Automata DLC
 ### YoRHa Uniform No. 2 Type B
 ### YoRHa Uniform 1
 ### YoRHa unofficial ceremonial uniform
 ### YoRHa Type A No. 2
 
-## Lilly
+## • Lilly
 ### Artemis
 ### Stargazer coat
 ### Rainy Day
@@ -108,7 +108,7 @@ In this document we will have  most in game model ID stored. It will be used for
 ### Day off
 ### YoRHa Uniform No. 9 S Type
 
-## Adam
+## • Adam
 ### rat
 ### Stargazer Wear
 ### junk man
@@ -118,7 +118,7 @@ In this document we will have  most in game model ID stored. It will be used for
 ### Emile's head
 ### i am not santa
 
-## Drone
+## • Drone
 ### Tactical Pack
 ### Stargazer Pack
 ### Armored Pack
