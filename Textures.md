@@ -62,9 +62,9 @@ We will need [FModel](https://github.com/4sval/FModel) for preview and export te
 You can often found it in "textures" subfolder under each suit/character folder. 
 *example Art/Character/PC/CH_P_EVE_Head/Textures
 
-You can preview texture asset in fmodel by simply click on the uasset.There you can see the detail in the main output window.
+You can preview texture asset in app by simply click on the uasset.There you can see the detail in the main output window.
 If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder.
-Click the model itself in fmodel and find where the texture located in output window.
+Click the model.uasset itself in app and find where the texture located in the output window.
 
 # Converting to TGA
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can convert that part later.
