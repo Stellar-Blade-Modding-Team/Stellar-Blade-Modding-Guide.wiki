@@ -65,7 +65,7 @@ You can often found it in "textures" subfolder under each suit/character folder.
 
 Detail instruction for extraction in fmodel can be found in [Extraction Tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips)
 
-You can preview texture asset in app by simply click on the uasset. There you can see the detail in the main output window.
+You can preview texture asset in app by simply clicking on the uasset. There you can see the detail in the main output window.
 If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder.
 Click the model.uasset itself in app and find where the texture located in the output window.
 
