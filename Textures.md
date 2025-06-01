@@ -8,62 +8,62 @@ In this part we will be mainly scripting description of different types of chara
 
 ## • Body Mesh
 
-### Base Color Maps
-> *example EVE_Costume_Temp_Inner_Skin_A
+### Base Color Map
+> *Suffix example EVE_Costume_Temp_Inner_Skin_A
 
 It's often been used for diffuse map. This type of mask is what you can directly know if it's for which models from the preview of it such as skins and suits.
 
-### Normal Maps
-> *example EVE_Costume_Temp_Inner_Skin_N
+### Normal Map
+> *Suffix example EVE_Costume_Temp_Inner_Skin_N
 
 It is used to add details without using more polygons. This type of mask often has a preview of purple.
 
-### ORM Maps
-> *example EVE_Costume_Temp_Inner_Suit_ORM
+### ORM Map
+> *Suffix example EVE_Costume_Temp_Inner_Suit_ORM
 
 Game used multiple layered mask that contents different type of maps in it's RGBA layers.
 
-### Emissive Maps
-> *example EVE_Costume_Temp_Inner_Suit_E
+### Emissive Map
+> *Suffix example EVE_Costume_Temp_Inner_Suit_E
 
 It is used for emissive effect on model. Strength of the effect can be adjusted with its own or in Material Instance.
 
-### DMSE Maps
-> *example CH_P_EVE_BB_V01_DMSE
+### DMSE Map
+> *Suffix example CH_P_EVE_BB_V01_DMSE
 
 ## • Head Mesh
 
-### NCSE Maps
-> *example CH_P_EVE_Head_NCSE
+### NCSE Map
+> *Suffix example CH_P_EVE_Head_NCSE
 
-### ORSS Maps
-> *example CH_P_EVE_Head_ORSS
+### ORSS Map
+> *Suffix example CH_P_EVE_Head_ORSS
 
-### SSSAO Maps
-> *example Tex_P_EVE_Head_SSSAO
+### SSSAO Map
+> *Suffix example Tex_P_EVE_Head_SSSAO
 
-### SSS Maps
-> *example Tex_P_EVE_Teeth_SSS
+### SSS Map
+> *Suffix example Tex_P_EVE_Teeth_SSS
 
-### Specular Maps
-> *example Tex_P_EVE_RE_Head_S
+### Specular Map
+> *Suffix example Tex_P_EVE_RE_Head_S
 
-### C Maps
-> *example Tex_P_EVE_Head_C
+### C Map
+> *Suffix example Tex_P_EVE_Head_C
 
-### O Maps
-> *example Tex_P_EVE_eyebrow_O
+### O Map
+> *Suffix example Tex_P_EVE_eyebrow_O
 
 ## • Hair Mesh
 
-### Alpha Mask
-> *example PonyTail_Alpha
+### Alpha Map
+> *Suffix example PonyTail_Alpha
 
-### Height Mask
-> *example PonyTail_Height
+### Height Map
+> *Suffix example PonyTail_Height
 
-### CH_HR Mask
-> *example CH_HR_Ponytail
+### CH_HR Map
+> *Suffix example CH_HR_Ponytail
 
 
 Updates: More to be added.
