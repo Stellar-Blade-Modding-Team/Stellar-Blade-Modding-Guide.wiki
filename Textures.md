@@ -45,7 +45,7 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 ### C Maps
 > *example Tex_P_EVE_Head_C
 
-### O Map
+### O Maps
 > *example Tex_P_EVE_eyebrow_O
 
 ### Alpha Mask
