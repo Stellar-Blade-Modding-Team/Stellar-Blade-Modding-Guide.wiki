@@ -27,7 +27,7 @@
   - [Workflow in Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
   - [Workflow in UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
 
-• [ID Liberary](ID-Liberary)
+• [ID Library](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID-Library)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
   - [Main Character Eve](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID-Liberary#-main-character-eve)
   - [NPC Lilly](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID-Liberary#-npc-lilly)
