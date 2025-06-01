@@ -4,6 +4,8 @@ In this page we will be mainly scripting description of different types of chara
 
 ## • Texture Types 
 
+## Body Mesh
+
 ### Base Color Maps
 > *example EVE_Costume_Temp_Inner_Skin_A
 
@@ -27,6 +29,8 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 ### DMSE Maps
 > *example CH_P_EVE_BB_V01_DMSE
 
+## Head Mesh
+
 ### NCSE Maps
 > *example CH_P_EVE_Head_NCSE
 
@@ -47,6 +51,8 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 
 ### O Maps
 > *example Tex_P_EVE_eyebrow_O
+
+## Hair Mesh
 
 ### Alpha Mask
 > *example PonyTail_Alpha
