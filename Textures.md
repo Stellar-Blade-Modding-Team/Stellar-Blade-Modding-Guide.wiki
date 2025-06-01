@@ -89,6 +89,8 @@ You can rename your custom texture to what the targeted original game texture na
 > Copy the name from this texture >Paste it to your custom texture which corresponded to it's texture type
 
 # Importing to UE
+Before you import anything in UE, you need to build the folder structure in UE that corresponded to what you saw in fmodel for the texture you replacing.
+
 There are two different ways you can import your textures in UE.
 
 ### • Method A: 
