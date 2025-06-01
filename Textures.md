@@ -10,6 +10,7 @@ In this part we will be mainly scripting description of different types of chara
 
 ### Base Color Map
 > *Suffix example EVE_Costume_Temp_Inner_Skin_A
+
 > *Suffix example CH_P_EVE_09_Skin_D
 
 It's often been used for diffuse map. This type of mask is what you can directly know if it's for which models from the preview of it such as skins and suits.
