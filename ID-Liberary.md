@@ -8,7 +8,7 @@ All suits and costumes in game for playable character Eve.
 ### Skin Suit
 > ID CH_P_EVE_InnerSuit
 ### Planet Dive Suit (7th)
-> ID
+> ID CH_P_EVE_09
 ### Planet Dive Suit (7th) V2
 > ID
 ### Planet Dive Suit (7th) V3
