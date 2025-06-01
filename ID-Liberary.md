@@ -247,3 +247,6 @@ All appearances in game for playable character Eve's Drone buddy.
 > ID
 ### Rudolph pack
 > ID
+
+## In game Items
+To be edited.
