@@ -48,6 +48,10 @@ It uses alpha to define the areas but not the colors. Make it black in all chann
 ### ORSS Map
 > *Suffix example CH_P_EVE_Head_ORSS
 
+O = AO
+R = Roughness
+S = Specular
+S = Subsurface Scattering (SSS)
 R- AO
 G- SSS
 B- Roughness
