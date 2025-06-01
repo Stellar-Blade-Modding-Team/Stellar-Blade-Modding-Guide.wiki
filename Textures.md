@@ -95,7 +95,7 @@ Drag and drop the original in game texture into the correct sub folder it belong
 Upon replacing the original texture with your custom texture that contents the same name, simply move your custom texture to where the original texture located and overwrite.
 
 Go back to UE window
-> right click on the texture > reimport
+> Right click on the texture > Reimport
 
 This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location so you don't have to find it and drop back to UE every time you done new texture editing.
 
