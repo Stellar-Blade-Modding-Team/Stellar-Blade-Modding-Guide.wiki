@@ -6,9 +6,9 @@ In this document we will have  most in game model ID stored. It will be used for
 All suits and costumes in game for playable character Eve.
 
 ### Skin Suit
-> ID CH_P_EVE_InnerSuit
+> CH_P_EVE_InnerSuit
 ### Planet Dive Suit (7th)
-> ID CH_P_EVE_09
+> CH_P_EVE_09
 ### Planet Dive Suit (7th) V2
 > ID
 ### Planet Dive Suit (7th) V3
@@ -38,7 +38,7 @@ All suits and costumes in game for playable character Eve.
 ### Cybernetic Suit
 > ID
 ### Prototype Planet Dive Suit
-> ID CH_P_EVE_14
+> CH_P_EVE_14
 ### Prototype Planet Dive Suit V2
 > ID
 ### Daily Biker
@@ -74,7 +74,7 @@ All suits and costumes in game for playable character Eve.
 ### Sporty Energy
 > ID
 ### Fluffy Bear
-> ID CH_P_EVE_45
+> CH_P_EVE_45
 ### Pink Bear
 > ID
 ### Wasteland Adventurer
@@ -84,7 +84,7 @@ All suits and costumes in game for playable character Eve.
 ### Sky Ace
 > ID 
 ### Air Ace
-> ID CH_P_EVE_16
+> CH_P_EVE_16
 ### Daily Knit Dress
 > ID
 ### Comfort Knit Dress
@@ -124,7 +124,7 @@ All suits and costumes in game for playable character Eve.
 ### Planet Dive Suit (6th)
 > ID
 ### Planet Dive Suit (6th) V2
-> ID CH_P_EVE_08
+> CH_P_EVE_08
 ### Punk Top
 > ID
 ### Punk Style
@@ -156,7 +156,7 @@ All suits and costumes in game for playable character Eve.
 ### Black Kunoichi
 > ID
 ### white kunoichi
-> ID CH_P_EVE_16
+> CH_P_EVE_16
 ### Midsummer Alice
 > ID
 ### Midsummer Red Hood
