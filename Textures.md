@@ -93,7 +93,7 @@ Before you import anything in UE, you need to build the folder structure in UE t
 
 > Right Click on empty folder> Create folder structure in UE following game file's
 
-> Copy the name of folder or write it yourself> Click on folders name in UE> Paste 
+> Copy the name of folder or write it yourself> Click on folders name in UE and Paste 
 
 There are two different ways you can import your textures in UE.
 
