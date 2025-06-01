@@ -73,7 +73,7 @@ If a texture isn't located in the same subfolder of the model, It could be a sha
 Click the model.uasset itself in app and find where the texture located in the output window.
 
 # Converting to TGA
-We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can convert that part later.
+We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can cover that part later.
 
 ### • If you are editing exported texture asset from the game :
 
