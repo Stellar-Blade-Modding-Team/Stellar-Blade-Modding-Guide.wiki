@@ -77,7 +77,7 @@ Upon replacing the original texture with your custom texture that has the same n
 Go back to UE window
 > right click on the texture > reimport
 
-This way UE will have option to keep the previous imported texture setting for you.
+This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same locationso you dont have to find it and drop back to UE every time you done new texture editing.
 
 B: Simply drag your renamed custom texture and drop in UE and manually change the setting yourself.
 
