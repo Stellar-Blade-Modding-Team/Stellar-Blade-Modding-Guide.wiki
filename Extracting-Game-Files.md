@@ -46,7 +46,9 @@ Once app is restarted after setting changes or new launch:
 
 You should be able to see xxxx.pak and xxx.utoc
 
-Click in the xxx.utoc folder section. There you can finally browse all uassets from the game.
+> Click in the xxx.utoc folder section. 
+
+There you can finally browse all uassets from the game.
 
 You can preview most meshes and textures by double click on the uasset. A new window will appear and content the output of the selected model.
 
