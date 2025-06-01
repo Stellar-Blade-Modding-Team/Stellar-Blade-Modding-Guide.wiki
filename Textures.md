@@ -1,6 +1,6 @@
 # Overview
 
-We will mainly scripting description of different character model textures that's been used in the game. It will be needed for custom texture import and editing for Stellar Blade.
+In this page we will mainly scripting description of different character model textures that's been used in the game. It will be needed for custom texture import and editing for Stellar Blade.
 
 ## • Texture Types 
 
