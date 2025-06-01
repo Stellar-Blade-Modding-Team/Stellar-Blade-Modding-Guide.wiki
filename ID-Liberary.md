@@ -2,7 +2,7 @@
 
 In this document we will have  most in game model ID stored. It will be used for asset searching. Each character section will be scripted with names for their own outfits and appearances.
 
-Tips: In Fmodel 
+Tips for asset searching: In Fmodel 
 
 > Click Archive > Click packages and search > Insert the ID in the search bar to locate to the file
 
