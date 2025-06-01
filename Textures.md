@@ -63,7 +63,7 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 # Converting to TGA
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can convert that part later.
 
-• ### If you are editing exported texture asset from the game :
+### • If you are editing exported texture asset from the game :
 
 After texture extraction, simply open the texture with Photoshop and make your edits then save it back. Make sure to do that with a copy in a new location on your disk.
 
@@ -71,7 +71,7 @@ After texture extraction, simply open the texture with Photoshop and make your e
 
 > Select targa(*TGA) in Save as type >Save
 
-• ### For custom texture : 
+### • For custom texture : 
 
 You can rename your custom texture to what the targeted original game texture name is upon saving.
  
@@ -80,7 +80,7 @@ You can rename your custom texture to what the targeted original game texture na
 # Importing to UE
 There are two different ways you can import your textures in UE.
 
-• ### Method A: 
+### • Method A: 
 
 Drag and drop the original in game texture into the correct sub folder it belongs to in UE. Save your project.
 Upon replacing the original texture with your custom texture that contents the same name, simply move your custom texture to where the original texture located and overwrite.
@@ -90,7 +90,7 @@ Go back to UE window
 
 This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location so you don't have to find it and drop back to UE every time you done new texture editing.
 
-• ### Method B: 
+### • Method B: 
 
 Simply drag your renamed custom texture and drop in UE and manually change the setting yourself.
 
