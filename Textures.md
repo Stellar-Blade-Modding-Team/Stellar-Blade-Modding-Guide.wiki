@@ -61,7 +61,7 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 We will need [FModel](https://github.com/4sval/FModel) for preview and export textures.
 You can often found it in "textures" subfolder under each suit/character folder. 
 *example Art/Character/PC/CH_P_EVE_Head/Textures
-Detail instruction for extraction in fmodel can be found in [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips)
+Detail instruction for extraction in fmodel can be found in [Extraction Tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips)
 
 You can preview texture asset in app by simply click on the uasset.There you can see the detail in the main output window.
 If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder.
