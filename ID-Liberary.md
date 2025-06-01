@@ -82,9 +82,9 @@ All suits and costumes in game for playable character Eve.
 ### Wasteland Explorer
 > ID
 ### Sky Ace
-> ID CH_P_EVE_16
+> ID 
 ### Air Ace
-> ID
+> ID CH_P_EVE_16
 ### Daily Knit Dress
 > ID
 ### Comfort Knit Dress
