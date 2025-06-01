@@ -61,5 +61,21 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 
 
 # Converting to TGA
+We will use photoshop as example since its the most commented image editing app. You can also build your own with substance painter but we can convert that part later.
+If you are editing texture asset from the game : After texture extraction, simply open the texture with Photoshop and make your edits then save it back.
+> click file > Save as
+> select targa(*TGA) in Save as type > save
+For custom texture: you can rename your custom texture to what the targeted texture name is upon saving. 
+
 
 # Importing to UE
+There are two different way you can import.
+A: Drag and drop the original in game texture into the correct sub folder it belongs to in UE. Save your project.
+Upon replacing it with your custom texture with the same name, simply move your custom texture to where the original texture located and overwrite.
+Go back to UE window
+> right click on the texture and reimport
+This way UE will have option to keep the previous imported texture setting for you.
+
+B: Simply drag your renamed custom texture and drop in UE and manually change the setting yourself.
+
+At last don't forget to save in UE.
