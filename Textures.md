@@ -63,8 +63,11 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 # Converting to TGA
 We will use photoshop as example since its the most commented image editing app. You can also build your own with substance painter but we can convert that part later.
 If you are editing texture asset from the game : After texture extraction, simply open the texture with Photoshop and make your edits then save it back.
+
 > click file > Save as
+
 > select targa(*TGA) in Save as type > save
+
 For custom texture: you can rename your custom texture to what the targeted texture name is upon saving. 
 
 
