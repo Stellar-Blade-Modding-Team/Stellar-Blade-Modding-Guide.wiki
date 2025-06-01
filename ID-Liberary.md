@@ -3,6 +3,7 @@
 In this document we will have  most in game model ID stored. It will be used for asset searching.
 
 ## • Eve
+All suits and costumes in game for playable character Eve.
 
 ### skin suit
 ### Planet Dive Suit (7th)
@@ -100,6 +101,8 @@ In this document we will have  most in game model ID stored. It will be used for
 ### YoRHa Type A No. 2
 
 ## • Lilly
+All suits and costumes in game for NPC character Lilly.
+
 ### Artemis
 ### Stargazer coat
 ### Rainy Day
@@ -109,6 +112,8 @@ In this document we will have  most in game model ID stored. It will be used for
 ### YoRHa Uniform No. 9 S Type
 
 ## • Adam
+All suits and costumes in game for NPC character Adam.
+
 ### rat
 ### Stargazer Wear
 ### junk man
@@ -119,6 +124,7 @@ In this document we will have  most in game model ID stored. It will be used for
 ### i am not santa
 
 ## • Drone
+All apperance in game for playable character Eve's Drone buddy.
 ### Tactical Pack
 ### Stargazer Pack
 ### Armored Pack
