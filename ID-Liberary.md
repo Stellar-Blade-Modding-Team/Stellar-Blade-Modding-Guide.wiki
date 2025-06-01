@@ -174,7 +174,7 @@ All suits and costumes in game for playable character Eve.
 ### Four Seconds Everyday Wear
 > ID
 ### Neurolink Skin
-> ID
+> CH_P_EVE_56
 ### Four Seconds Black Denim
 > ID
 ### War Dress
