@@ -4,7 +4,7 @@ In this document we will have  most in game model ID stored. It will be used for
 
 Tips for asset searching: 
 
-In Fmodel 
+In [FModel](https://github.com/4sval/FModel)
 
 > Click Archive > Click packages and search > Insert the ID in the search bar to locate to the file
 
