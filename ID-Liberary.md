@@ -156,7 +156,7 @@ All suits and costumes in game for playable character Eve.
 ### Black Kunoichi
 > ID
 ### white kunoichi
-> ID
+> ID CH_P_EVE_16
 ### Midsummer Alice
 > ID
 ### Midsummer Red Hood
