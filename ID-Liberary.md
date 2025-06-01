@@ -229,7 +229,7 @@ All suits and costumes in game for NPC character Adam.
 > ID
 
 ## • Drone
-All apperance in game for playable character Eve's Drone buddy.
+All appearance in game for playable character Eve's Drone buddy.
 
 ### Tactical Pack
 > ID
