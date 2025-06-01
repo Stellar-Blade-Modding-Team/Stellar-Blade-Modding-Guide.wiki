@@ -73,7 +73,7 @@ We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as exampl
 
 ### For custom texture : 
 
-you can rename your custom texture to what the targeted texture name is upon saving.
+you can rename your custom texture to what the targeted original game texture name is upon saving.
  
 *example EVE_Costume_Temp_Inner_Skin_A is the one await for replacement for your custom model, copy the name from this texture and paste it to your custom texture which corresponded to it's texture type.
 
