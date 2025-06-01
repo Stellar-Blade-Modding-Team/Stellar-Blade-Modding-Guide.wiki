@@ -13,6 +13,8 @@ In this part we will be mainly scripting description of different types of chara
 
 > *Suffix example CH_P_EVE_09_Skin_D
 
+_A has alpha as opacity.
+
 It's often been used for diffuse map. This type of texture is what you can directly know if it's for which models from the preview of it such as skins and suits.
 
 ### Normal Map
