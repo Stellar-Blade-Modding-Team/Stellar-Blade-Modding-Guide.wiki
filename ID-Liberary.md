@@ -74,7 +74,7 @@ All suits and costumes in game for playable character Eve.
 ### Sporty Energy
 > ID
 ### Fluffy Bear
-> ID
+> ID CH_P_EVE_45
 ### Pink Bear
 > ID
 ### Wasteland Adventurer
