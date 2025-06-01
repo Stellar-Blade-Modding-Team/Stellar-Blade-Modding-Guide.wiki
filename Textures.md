@@ -39,6 +39,11 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 ### ORSS Map
 > *Suffix example CH_P_EVE_Head_ORSS
 
+R- AO
+G- SSS
+B- Roughness
+A- grey thing
+
 ### SSSAO Map
 > *Suffix example Tex_P_EVE_Head_SSSAO
 
