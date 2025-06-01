@@ -48,8 +48,10 @@ You should be able to see xxxx.pak and xxx.utoc
 
 Click in the xxx.utoc folder section. There you can finally browse all uassets from the game.
 
+You can preview most mesh and textures by double click on the uasset. A new window will appear and content the output of the selected model.
+
 If you want to extract any contents you looking for :
-> Right Click on the subfolder that includes the model/texture >
+> Right Click on the subfolder that includes the model/texture.uasset>
 
 > Click Save folder's packages textures / Save folder's packages models
 
