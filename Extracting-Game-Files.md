@@ -53,7 +53,7 @@ If you want to extract any contents you looking for :
 
 > Click Save folder's packages textures / Save folder's packages models
 
-Go back to step 2 and find where your extracted file are located.
+Go back to step 3 and find where your extracted file are located.
 
 Make sure your Fmodel is always updated to the latest version to avoid unknown errors.
 
