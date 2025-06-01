@@ -38,7 +38,7 @@ All suits and costumes in game for playable character Eve.
 ### Cybernetic Suit
 > ID
 ### Prototype Planet Dive Suit
-> ID
+> ID CH_P_EVE_14
 ### Prototype Planet Dive Suit V2
 > ID
 ### Daily Biker
