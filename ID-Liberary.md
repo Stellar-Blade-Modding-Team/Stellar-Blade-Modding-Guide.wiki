@@ -2,7 +2,7 @@
 
 In this document we will have  most in game model ID stored. It will be used for asset searching. Each character section will be scripted for their own models.
 
-## • Eve
+## • Main Character Eve
 All suits and costumes in game for playable character Eve.
 
 ### Skin Suit
@@ -190,7 +190,7 @@ All suits and costumes in game for playable character Eve.
 ### YoRHa Type A No. 2
 > ID
 
-## • Lilly
+## • NPC Lilly
 All suits and costumes in game for NPC character Lilly.
 
 ### Artemis
@@ -208,7 +208,7 @@ All suits and costumes in game for NPC character Lilly.
 ### YoRHa Uniform No. 9 S Type
 > ID
 
-## • Adam
+## • NPC Adam
 All suits and costumes in game for NPC character Adam.
 
 ### Rat
@@ -228,7 +228,7 @@ All suits and costumes in game for NPC character Adam.
 ### I Am Not Santa
 > ID
 
-## • Drone
+## • NPC Drone
 All appearances in game for playable character Eve's Drone buddy.
 
 ### Tactical Pack
