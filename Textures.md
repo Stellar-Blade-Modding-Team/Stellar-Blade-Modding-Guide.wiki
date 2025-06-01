@@ -68,7 +68,7 @@ If you are editing texture asset from the game : After texture extraction, simpl
 
 > Select targa(*TGA) in Save as type >Save
 
-For custom texture: you can rename your custom texture to what the targeted texture name is upon saving. 
+For custom texture : you can rename your custom texture to what the targeted texture name is upon saving. 
 
 
 # Importing to UE
