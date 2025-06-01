@@ -91,7 +91,7 @@ You can rename your custom texture to what the targeted original game texture na
 # Importing to UE
 Before you import anything in UE, you need to build the folder structure in UE that corresponded to what you saw in fmodel for the texture you replacing.
 
-> Right Click on default folder in UE> Create folder output in UE following game file's structure
+> Right Click on default folder in UE> Create folder output in UE following game file's folder structure
 
 > Copy the name of folder or write it yourself> Click on folders name in UE and Paste 
 
