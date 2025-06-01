@@ -61,7 +61,7 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 We will need [FModel](https://github.com/4sval/FModel) for preview and export textures.
 You can often found it in "textures" subfolder under each suit/character folder. 
 
-*example Art/Character/PC/CH_P_EVE_Head/Textures
+> *example location: Art/Character/PC/CH_P_EVE_Head/Textures
 
 Detail instruction for extraction in fmodel can be found in [Extraction Tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips)
 
