@@ -66,7 +66,7 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 > *Suffix example CH_HR_Ponytail
 
 
-Updates: More to be added.
+Notes: More to be added.
 
 # Previewing and Exporting
 We will need [FModel](https://github.com/4sval/FModel) for preview and export textures.
