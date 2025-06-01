@@ -6,7 +6,7 @@ In this document we will have  most in game model ID stored. It will be used for
 All suits and costumes in game for playable character Eve.
 
 ### Skin Suit
-> ID
+> ID CH_P_EVE_InnerSuit
 ### Planet Dive Suit (7th)
 > ID
 ### Planet Dive Suit (7th) V2
