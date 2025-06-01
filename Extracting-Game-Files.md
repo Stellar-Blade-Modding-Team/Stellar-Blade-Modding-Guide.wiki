@@ -44,9 +44,9 @@ If this is your first time launching the app then click ok on the setting menu. 
 Once app is restarted after setting changes or new launch:
 > Click Archive
 
-You should be able to see xxxx.pak and xxx.utoc
+You should be able to see name.pak and name.utoc
 
-> Click the xxx.utoc folder section
+> Click the name.utoc folder section
 
 There you can finally browse all uassets from the game.
 
