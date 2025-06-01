@@ -12,7 +12,7 @@ It's often been used for diffuse map. This type of mask is what you can directly
 ### Normal Mask
 > *example EVE_Costume_Temp_Inner_Skin_N
 
-It is used to add details without using more polygons. This type of mask often have a preview of purple.
+It is used to add details without using more polygons. This type of mask often has a preview of purple.
 
 ### ORM Mask
 > *example EVE_Costume_Temp_Inner_Suit_ORM
