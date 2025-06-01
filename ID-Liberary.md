@@ -185,7 +185,7 @@ All suits and costumes in game for playable character Eve.
 > ID
 ### YoRHa Uniform 1
 > ID
-### YoRHa unofficial ceremonial uniform
+### YoRHa Unofficial Ceremonial Uniform
 > ID
 ### YoRHa Type A No. 2
 > ID
