@@ -162,7 +162,7 @@ All suits and costumes in game for playable character Eve.
 ### Midsummer Red Hood
 > ID
 ### Neurolink Suit
-> ID
+> CH_P_EVE_56
 ### Four Seconds Destroyed Denim
 > ID
 ### Cyber ​​Illusionist
@@ -174,7 +174,7 @@ All suits and costumes in game for playable character Eve.
 ### Four Seconds Everyday Wear
 > ID
 ### Neurolink Skin
-> CH_P_EVE_56
+> ID
 ### Four Seconds Black Denim
 > ID
 ### War Dress
