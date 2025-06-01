@@ -124,7 +124,7 @@ All suits and costumes in game for playable character Eve.
 ### Planet Dive Suit (6th)
 > ID
 ### Planet Dive Suit (6th) V2
-> ID
+> ID CH_P_EVE_08
 ### Punk Top
 > ID
 ### Punk Style
