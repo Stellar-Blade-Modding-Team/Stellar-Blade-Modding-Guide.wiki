@@ -19,7 +19,7 @@ Recommented Tool and Plugins for Stellar Blade modding.
 
 • [Kawaii Physics Addon](https://github.com/pafuhana1213/KawaiiPhysics/releases/tag/20201202-v1.7.0)
 
-• [Custom Unreal Engine 4.26 for Stellar Blade](https://github.com/a5tronomy/ue4-stellarblade)
+• [Custom Unreal Engine 4.26 (Stellar Blade)](https://github.com/a5tronomy/ue4-stellarblade)
 
 • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)
 
