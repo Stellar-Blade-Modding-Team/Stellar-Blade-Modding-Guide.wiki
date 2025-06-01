@@ -112,6 +112,6 @@ This way UE will have option to keep the previous imported texture setting for y
 
 ### • Method B: 
 
-Simply drag your renamed custom texture and drop in UE and manually change the setting yourself.
+Simply drag your renamed custom texture and drop in UE and manually change the setting yourself. Alternatively you can rename imported texture in UE as well.
 
 At last don't forget to save in UE.
