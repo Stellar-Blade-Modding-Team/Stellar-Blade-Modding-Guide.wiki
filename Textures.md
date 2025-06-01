@@ -48,13 +48,13 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 ### O Map
 > *example Tex_P_EVE_eyebrow_O
 
-### Alpha Maps
+### Alpha Mask
 > *example PonyTail_Alpha
 
-### Height Maps
+### Height Mask
 > *example PonyTail_Height
 
-### CH_HR Maps
+### CH_HR Mask
 > *example CH_HR_Ponytail
 
 
