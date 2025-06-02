@@ -8,10 +8,9 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 • Usmap file: To be added on release.
 
 ## **Extraction Settings**
-Launch Fmodel on your device.
 
 ### **Step 1:**
-
+Launch Fmodel on your device.
 
 > Click Directory > 
 
