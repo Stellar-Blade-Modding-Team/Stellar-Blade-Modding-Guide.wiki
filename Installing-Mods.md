@@ -10,7 +10,7 @@ There should be total 3 files which are:
 > Nameofyourpakchunk.utoc
 
 > Nameofyourpakchunk.ucas
-## Step 2 Rename your Mod
+## Step 2: Rename your Mod
 Rename the cooked files in your favor and put an ends with _P in its name, for all 3 files.
 
 *Example:
