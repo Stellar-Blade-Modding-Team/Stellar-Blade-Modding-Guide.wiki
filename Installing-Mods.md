@@ -21,7 +21,7 @@ Rename the cooked files in your favor and put an ends with _P in its name, for a
 
 > StellarBladeModding_P.ucas
 
-## Step3: Install your mod
+## Step3: Install your Mod
 Copy the 3 files from the build folder into the game's Paks folder.
 
 *Example:
