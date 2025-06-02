@@ -3,11 +3,11 @@ Once the cooking part for [Mod Packaging](https://github.com/Stellar-Blade-Moddi
 > \ProjectName\Build\Windows\ProjectName\Content\Paks
 There should be total 3 files which are: 
 
-> Nameofyourprojectchunk.pak
+> Nameofyourpakchunk.pak
 
-> Nameofyourprojectchunk.utoc
+> Nameofyourpakchunk.utoc
 
-> Nameofyourprojectchunk.ucas
+> Nameofyourpakchunk.ucas
 
 Copy the 3 files from the build folder into the game's Paks folder.
 
