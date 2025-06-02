@@ -1,4 +1,4 @@
-The process of packaging mods in UE is called Asset Compiling or package Cooking.
+The process of packaging mods in UE is called Asset Compiling or Package Cooking.
 
 You can follow this [Cooking tutorial](https://github.com/Dmgvol/UE_Modding/blob/main/IntermediateModding/CookingContent.md) from UE_Modding Document.
 Keep in mind that use the Generating-Chunks Method for Stellar Blade. 
