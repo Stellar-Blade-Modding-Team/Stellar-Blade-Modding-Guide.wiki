@@ -9,14 +9,15 @@ There should be total 3 files which are:
 
 > Nameofyourpakchunk.ucas
 
+Rename the cooked files in your favor and put an ends with _P in its name, for all 3 files.
+
+*Example:
+
+> StellarBladeModding_P
+
 Copy the 3 files from the build folder into the game's Paks folder.
 
 *Example:
 
 > D:\Steam\steamapps\common\StellarBlade\SB\Content\Paks
 
-Rename the cooked files in your favor and put an ends with _P in its name, for all 3 files.
-
-*Example:
-
-> StellarBladeModding_P
