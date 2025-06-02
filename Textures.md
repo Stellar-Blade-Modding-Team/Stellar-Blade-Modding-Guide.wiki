@@ -141,3 +141,5 @@ This way UE will have option to keep the previous imported texture setting for y
 Simply drag your renamed custom texture and drop in UE and manually change the setting yourself. Alternatively you can rename imported texture in UE as well.
 
 At last don't forget to save in UE.
+
+Next we will move on to the step of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
