@@ -26,5 +26,5 @@ Copy the 3 files from the build folder into the game's Paks folder.
 
 *Example:
 
-> D:\Steam\steamapps\common\StellarBlade\SB\Content\Paks
+> D:\Steam\steamapps\common\StellarBladeDemo\SB\Content\Paks
 
