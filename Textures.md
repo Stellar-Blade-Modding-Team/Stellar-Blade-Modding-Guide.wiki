@@ -20,7 +20,7 @@ It's often been used for diffuse map. This type of texture is what you can direc
 ### Normal Map
 > *Suffix example EVE_Costume_Temp_Inner_Skin_N
 
-It is used to add details without using more polygons. This type of mask often has a preview of purple.
+It is used to add details without using more polygons. This type of map often has a preview of purple.
 
 ### ORM Map
 > *Suffix example EVE_Costume_Temp_Inner_Suit_ORM
