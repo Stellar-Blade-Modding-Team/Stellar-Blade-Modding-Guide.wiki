@@ -94,7 +94,7 @@ You can often found it in "Textures" subfolder under each suit/character folder.
 
 Instruction details for extraction with fmodel can be found in [Extraction Tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips)
 
-You can preview texture asset in app by simply clicking on the uasset. There you can see the detail in the main output window.
+You can preview texture in app by simply clicking on the texture.uasset. There you can see the detail in the main output window.
 If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder.
 Click the model.uasset itself in app and find where the texture located in the output window.
 
@@ -134,7 +134,7 @@ Upon replacing the original texture with your custom/modified game texture that 
 Go back to UE window
 > Right click on the texture > Reimport
 
-This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location on your disk so you don't have to find it and drop back to UE every time you done new texture editing with the "reimport" feature.
+This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location on your disk so you don't have to find it and drop back to UE every time you done new texture editing with support of the "reimport" feature.
 
 ### • Method B: 
 
