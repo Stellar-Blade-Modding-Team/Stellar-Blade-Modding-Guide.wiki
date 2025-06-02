@@ -5,6 +5,6 @@ Keep in mind that use the Generating-Chunks Method for Stellar Blade.
 
 
 
-Alternatively we might add more detailed of Installation if later when Custom Engine is updated for Stellar Blade. Stay Tuned.
+Alternatively we might add more details of Installation if later when Custom Engine is updated for Stellar Blade. Stay Tuned.
 
 Next we will move on to the step of [Installating Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods)
