@@ -11,6 +11,8 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 
 ### **Step 1:**
 
+Launch Fmodel
+
 > Click Directory > 
 
 Copy the Key in the "Main static key" bar.
