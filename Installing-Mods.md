@@ -23,8 +23,8 @@ Rename the cooked files in your favor and put an ends with _P in its name, for a
 
 ## Step 3: Install Your Mod
 Copy the 3 files from the build folder into the game's Paks folder.
-
+You can create a new subfolder inside of the Paks folder and name it ~mods. Move your files in there.
 *Example:
 
-> D:\Steam\steamapps\common\StellarBladeDemo\SB\Content\Paks
+> D:\Steam\steamapps\common\StellarBladeDemo\SB\Content\Paks\~mods
 
