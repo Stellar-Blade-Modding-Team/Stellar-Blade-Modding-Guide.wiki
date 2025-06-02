@@ -1,6 +1,6 @@
 The process of packaging mods in UE is called Asset Compiling.
 
-You can follow this [Cooking tutorial](https://github.com/Dmgvol/UE_Modding/blob/main/IntermediateModding/CookingContent.md) from UE_Modding Document.
+You can follow this [Cooking tutorial](https://github.com/Dmgvol/UE_Modding/blob/main/IntermediateModding/CookingContent.md) from UE_Modding Document to package your mod.
 Keep in mind that use the Generating-Chunks Method instead of UnrealPak for Stellar Blade. 
 
 
