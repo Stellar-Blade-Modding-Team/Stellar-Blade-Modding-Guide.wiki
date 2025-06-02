@@ -9,5 +9,7 @@ Copy the 3 files from the build folder into the game's Paks folder.
 > D:\Steam\steamapps\common\StellarBlade\SB\Content\Paks
 
 Rename the cooked files in your favor and put an ends with _P in its name.
+
 *Example:
+
 > StellarBladeModding_P, for all 3 files.
