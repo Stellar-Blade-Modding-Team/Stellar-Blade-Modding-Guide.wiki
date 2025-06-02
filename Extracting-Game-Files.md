@@ -36,7 +36,7 @@ Model Export Directory: make it default or relocate it to where you find it best
 
 Mesh Format: Recommented to use Uemodel as extracted format.
 
-### Step 4:
+### Step 4: Update Setting
 
 If this is your first time launching the app then click ok on the setting menu. Your app should require a restart. If nothing happens it means your fmodel is updated and new setting is applied.
 
