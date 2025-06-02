@@ -26,5 +26,5 @@ Copy the 3 files from the build folder into the game's Paks folder.
 You can create a new subfolder inside of the Paks folder and name it ~mods. Move your files in there.
 *Example:
 
-> D:\Steam\steamapps\common\StellarBladeDemo\SB\Content\Paks\~mods
+> D:\Steam\steamapps\common\StellarBladeDemo\SB\Content\Paks\ ~mods
 
