@@ -9,7 +9,7 @@ In [FModel](https://github.com/4sval/FModel)
 > Click Archive > Click Packages > Search > Insert the ID in the search bar to locate to the file
 
 ## • Main Character Eve
-All suits and costumes in game for playable character Eve.
+All available suits and costumes in game for playable character Eve.
 
 ### Skin Suit
 > CH_P_EVE_InnerSuit
@@ -215,7 +215,7 @@ All suits and costumes in game for NPC character Lilly.
 > ID
 
 ## • NPC Adam
-All suits and costumes in game for NPC character Adam.
+All available suits and costumes in game for NPC character Adam.
 
 ### Rat
 > ID
