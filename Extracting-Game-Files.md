@@ -9,14 +9,14 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 
 ## **Extraction Settings**
 
-### **Step 1:**
+### **Step 1: Aes Key input**
 Launch Fmodel on your device.
 
 > Click Directory > 
 
 Copy the Key in the "Main static key" bar.
 
-### **Step 2:**
+### **Step 2: General setting**
 
 > Click Setting > General
 
@@ -28,7 +28,7 @@ Local Mapping file : Enable the option by click in the box.
 
 Mapping File Path : Locate it to where the usmap file is stored on your device.
 
-### **Step 3:**
+### **Step 3: Model Setting**
 
 > Click Setting > Model
 
