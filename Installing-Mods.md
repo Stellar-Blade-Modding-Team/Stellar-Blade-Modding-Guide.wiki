@@ -1,6 +1,7 @@
 Once the cooking part for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods) is complete, you will find the chunk-assigned results in:
 
 > \ProjectName\Build\Windows\ProjectName\Content\Paks
+
 There should be total 3 files which are: 
 
 > Nameofyourpakchunk.pak
