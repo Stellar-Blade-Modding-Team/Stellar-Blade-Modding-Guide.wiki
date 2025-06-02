@@ -34,7 +34,7 @@ Mapping File Path : Locate it to where the usmap file is stored on your device.
 
 Model Export Directory: make it default or relocate it to where you find it best.
 
-Mesh Format: Recommented to use Uemodel as extracted format.
+Mesh Format: Recommented to use uemodel as extracted format.
 
 ### Step 4: Update Setting
 
