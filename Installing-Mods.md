@@ -1,7 +1,7 @@
 ## Step 1: Find Your Mod
-Once the cooking part for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods) is complete, you will find the chunk-assigned results in:
+Once the cooking part for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods) is complete, locate to your output folder. You will find the chunk-assigned results in:
 
-> \ProjectName\Build\Windows\ProjectName\Content\Paks
+> WindowsNoEditor\ProjectName\Content\Paks
 
 ![450891355-668be03b-4acf-4c28-acd6-3794f063a5ad](https://github.com/user-attachments/assets/59863c53-b9bd-457e-ad36-07018e527a3e)
 
@@ -12,6 +12,9 @@ There should be total 3 files which are:
 > Nameofyourpakchunk.utoc
 
 > Nameofyourpakchunk.ucas
+
+What you founded are the pakchunks you set up which are your completed mod files.
+
 ## Step 2: Rename Your Mod
 Rename the cooked files in your favor and put an ends with _P in its name, for all 3 files. This action will cause the game to load mod files and assign it into your Game Directory.
 
