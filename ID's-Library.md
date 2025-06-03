@@ -254,7 +254,7 @@ All appearances in game for playable character Eve's Drone buddy.
 ### Rudolph pack
 > ID
 
-## • In game Items
+## • In Game Items
 All available furniture, consumable items, and other in game objects you can find. 
 
 ### Item_Ammo
