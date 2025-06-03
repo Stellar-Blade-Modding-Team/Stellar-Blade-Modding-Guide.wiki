@@ -1,5 +1,6 @@
 Theres two ways to package mods, cooking for windows and then use retoc to create the mod archives, or package directly as archives from the engine.
 For Stellar Blade we currently only use the Packaging process until Retoc will work with the game.
+
 You might already know Generating Chunk method by assign chunk ID on each asset you imported in your Uproject. However we will use Primaryassetlabel to make the chunk assigning process more convenient.
 
 By create Primaryassetlabel and assign chunk id with it, we dont need to assign chunk ID manually on imported contents anymore.
