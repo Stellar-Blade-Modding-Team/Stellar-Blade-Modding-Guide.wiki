@@ -269,5 +269,36 @@ Other in game consumable items, furniture and more objects you can find.
 
 ### Collection Can
 
+### Item_Ampoule
+
+> Item_Ampoule
+
+### ITEM_Bait
+
+> ITEM_Salmon
+
+> ITEM_Shrimp
+
+> ITEM_Special_01
+
+> ITEM_Worm
+
+### Item_Book
+
+> Item_Book_04
+
+> Item_Book_08
+
+> Item_Book_09
+
+> Item_Book_10
+
+### Item_BulletScatter
+
+> Item_BulletScatter
+
+
+### Item_CollectionCan
+
 > ETC_CanDrop
 
