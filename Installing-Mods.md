@@ -1,5 +1,5 @@
 ## Step 1: Find Your Mod
-Once you packed your mod [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods) is complete, locate to your output folder. You will find the chunk-assigned results in:
+Once you packed your mod [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), locate to your output folder. You will find the chunk-assigned results in:
 
 > \WindowsNoEditor\ProjectName\Content\Paks
 
