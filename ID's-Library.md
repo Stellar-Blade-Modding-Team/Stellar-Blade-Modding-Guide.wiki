@@ -257,6 +257,16 @@ All appearances in game for playable character Eve's Drone buddy.
 ## • In game Items
 Other in game consumable items, furniture and more objects you can find. 
 
+### Item_Ammo
+
+> ammo_Concussion
+
+> ammo_Peacemaker
+
+> ammo_Slug
+
+> ammo_SmartMissile
+
 ### Collection Can
 
 > ETC_CanDrop
