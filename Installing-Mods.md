@@ -7,11 +7,11 @@ Once the progression is done for [Mod Packaging](https://github.com/Stellar-Blad
 
 There should be total 3 files which are: 
 
-> pakchunk[YourChunkID]WindowsNoEditor.pak
+> pakchunk[YourChunkID]-WindowsNoEditor.pak
 
-> pakchunk[YourChunkID]WindowsNoEditor.utoc
+> pakchunk[YourChunkID]-WindowsNoEditor.utoc
 
-> pakchunk[YourChunkID]WindowsNoEditor.ucas
+> pakchunk[YourChunkID]-WindowsNoEditor.ucas
 
 What you found are the pakchunks you set up with UE which are the completed mod files.
 
