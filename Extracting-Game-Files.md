@@ -5,7 +5,7 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 
 • AES key: None yet (Might change on Release)
 
-• Usmap file: [Download](https://www.nexusmods.com/stellarblade/mods/16)
+• Usmap file: To be added on release.
 
 ## **Extraction Settings**
 
@@ -14,11 +14,17 @@ Launch Fmodel on your device.
 
 > Click Directory > 
 
+![Capture](https://github.com/user-attachments/assets/2b747ec9-ae52-4d76-8761-aef89e93255b)
+
 Copy the Key in the "Main static key" bar.
+
+![Capture2](https://github.com/user-attachments/assets/c05a981f-e81f-4e23-869b-f7bee85a84b9)
 
 ### **Step 2: General Setting**
 
 > Click Setting > General
+
+![Capture3](https://github.com/user-attachments/assets/f7e9fa2b-071b-45cc-b3ed-df6f51f6beb9)
 
 Archive Directory : Your game file location. example*D:\Steam\steamapps\common\StellarBladeDemo
 
@@ -31,6 +37,8 @@ Mapping File Path : Locate it to where the usmap file is stored on your device.
 ### **Step 3: Model Setting**
 
 > Click Setting > Model
+
+![Capture4](https://github.com/user-attachments/assets/8460abc8-1cab-435d-a4cd-b2baf5d97622)
 
 Model Export Directory: make it default or relocate it to where you find it best.
 
