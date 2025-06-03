@@ -36,7 +36,7 @@
   - [NPC Drone](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-npc-drone)
   - [In Game Items](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-in-game-items)
 
-• [Audio](Audio)
+• [Audio](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio)
   - [Overview](overview)
   - [Workflow](Workflow)
 
