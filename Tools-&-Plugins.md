@@ -1,4 +1,4 @@
-Recommented Tool and Plugins for Stellar Blade modding.
+Recommented Tools and Plugins for Stellar Blade modding.
 
 
 ## Extraction and Uasset Editing:
