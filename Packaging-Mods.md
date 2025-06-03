@@ -1,7 +1,10 @@
 Theres two ways to package mods, cooking for windows and then use retoc to create the mod archives, or package directly as archives from the engine.
 For Stellar Blade we currently only use the Packaging process until Retoc will work with the game.
+You might already know Chunk generating on each asset you imported in your Uproject. However we will use Primaryassetlabel to make the chunk assigning process more convenient.
 
-To turn your assets inside UE into a mod (.utoc.ucas.pak) you need to create an DataAsset and choose PrimaryAssetLabel from the list.
+By create Primaryassetlabel and assign chunk id with it, we dont need to assign chunk ID manually on imported stuff anymore.
+
+To turn your assets inside UE into a mod (.utoc.ucas.pak), first you need to create an DataAsset and choose PrimaryAssetLabel from the list.
 
 ![grafik](https://github.com/user-attachments/assets/4d3b7abb-62ff-4017-8ae1-613fe96837c6)
 
