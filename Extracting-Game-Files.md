@@ -3,7 +3,7 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 
 • [FModel](https://github.com/4sval/FModel)
 
-• AES key: To be added.
+• AES key: None yet (Might change on Release)
 
 • Usmap file: To be added on release.
 
