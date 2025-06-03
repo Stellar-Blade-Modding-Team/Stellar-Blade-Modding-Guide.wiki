@@ -64,11 +64,12 @@ There you can finally browse uassets from the game.
 You can preview most meshes and textures by double click on the uasset. A new window will appear and content the output of the selected model.
 
 If you want to extract any contents you looking for:
+
+![Capture2](https://github.com/user-attachments/assets/7afde785-8fdd-4f7b-b40c-a4a4f7c60a93)
+
 > Right Click on the subfolder that includes the model/texture.uasset>
 
 > Click Save folder's packages textures / Save folder's packages models
-
-![Capture2](https://github.com/user-attachments/assets/3de6b4c7-567a-4031-a98c-f742a3c33aa8)
 
 Go back to step 3 and find where your extracted file are located.
 
