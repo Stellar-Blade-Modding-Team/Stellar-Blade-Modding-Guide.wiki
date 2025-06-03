@@ -257,4 +257,10 @@ All appearances in game for playable character Eve's Drone buddy.
 ## • In game Items
 Other in game consumable items, furniture and more objects you can find. 
 
-To be Edited.
+### Collection Can
+
+> ETC_CAN_01
+
+> ETC_CAN_12
+
+> ETC_CAN_36
