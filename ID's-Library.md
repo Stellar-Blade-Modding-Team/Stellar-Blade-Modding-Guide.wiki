@@ -259,8 +259,5 @@ Other in game consumable items, furniture and more objects you can find.
 
 ### Collection Can
 
-> ETC_CAN_01
+> ETC_CANDrop
 
-> ETC_CAN_12
-
-> ETC_CAN_36
