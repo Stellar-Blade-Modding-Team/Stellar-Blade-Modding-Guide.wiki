@@ -302,3 +302,57 @@ Other in game consumable items, furniture and more objects you can find.
 
 > ETC_CanDrop
 
+### Item_ConcussionGrenade
+
+> Item_CGrenade
+
+### Item_Costume_Recipe
+
+> Item_Costume_Recipe
+
+### Item_DroneCore
+
+> Item_DroneCore
+
+### Item_FlashGrenade
+
+> Item_FlashGrenade
+
+### Item_Fusioncell
+
+> Item_FusionCell
+
+### Item_Gear
+
+> Item_Gear01_Lod
+
+### Item_Gold
+
+> Item_Gold_01
+
+> Item_Gold_02
+
+> Item_Gold_03
+
+> Item_Gold_Btype
+
+> Item_Gold_Ctype
+
+### Item_HealGrenade
+
+> Item_HealGrenade
+
+### Item_Highpolymer
+
+> Item_Highpolymer_large
+
+> Item_Highpolymer_medium
+
+> Item_Highpolymer_Object001
+
+### Item_Initializer
+
+> Item_Initializer
+
+
+
