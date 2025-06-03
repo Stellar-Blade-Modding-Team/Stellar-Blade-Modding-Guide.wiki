@@ -34,7 +34,7 @@
   - [NPC Lilly](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID-Liberary#-npc-lilly)
   - [NPC Adam](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID-Liberary#-npc-adam)
   - [NPC Drone](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID-Liberary#-npc-drone)
-  - [In Game Items](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID-Liberary#-in-game-items)
+  - [In Game Items](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-in-game-items)
 
 • [Audio](Audio)
   - [Overview](overview)
