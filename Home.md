@@ -2,6 +2,12 @@
 
 Welcome to the Stellar-Blade-Modding-Guide wiki!
 
+This is Stellar Blade Wiki Team. 
+
+We are continually working on building wiki page which would include most modding related information and guide you would need to have for modding Stellar Blade.  Our goal is to make sure everyone will be able to find what they looking for with modding this game. We are welcoming every experienced UE modders to contribute their knowledge on wiki and be credited. 
+
+If you have passion and would like to support this project with us, you can contact us in our official modding server.
+
 This guide will be continually updating after game releases. 
 
 -_Stellar Blade Modding Team_
