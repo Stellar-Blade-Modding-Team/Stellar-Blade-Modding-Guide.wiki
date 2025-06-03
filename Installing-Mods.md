@@ -13,7 +13,7 @@ There should be total 3 files which are:
 
 > Nameofyourpakchunk.ucas
 
-What you founded are the pakchunks you set up which are your completed mod files.
+What you founded are the pakchunks you set up with UE which are the completed mod files.
 
 ## Step 2: Rename Your Mod
 Rename the cooked files in your favor and put an ends with _P in its name, for all 3 files. This action will cause the game to load mod files and assign it into your Game Directory.
