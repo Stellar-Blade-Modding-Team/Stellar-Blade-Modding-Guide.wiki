@@ -5,7 +5,7 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 
 • AES key: None yet (Might change on Release)
 
-• Usmap file: To be added on release.
+• Usmap file: [Download](https://www.nexusmods.com/stellarblade/mods/16)
 
 ## **Extraction Settings**
 
