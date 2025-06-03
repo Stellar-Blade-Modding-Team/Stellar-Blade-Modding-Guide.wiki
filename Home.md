@@ -2,7 +2,8 @@
 
 Welcome to the Stellar-Blade-Modding-Guide wiki!
 
-This guide will be continually updating after game releases. -_Stellar Blade Modding Team_
+This guide will be continually updating after game releases. 
+-_Stellar Blade Modding Team_
 
 # •✦•Credits•✦•
 Gratefully thanks to our hardworking Stellar Blade Modding Wiki Team members :🥇 
