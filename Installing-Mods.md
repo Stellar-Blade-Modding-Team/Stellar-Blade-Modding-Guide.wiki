@@ -2,6 +2,7 @@
 Once the cooking part for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods) is complete, you will find the chunk-assigned results in:
 
 > \ProjectName\Build\Windows\ProjectName\Content\Paks
+![450891355-668be03b-4acf-4c28-acd6-3794f063a5ad](https://github.com/user-attachments/assets/59863c53-b9bd-457e-ad36-07018e527a3e)
 
 There should be total 3 files which are: 
 
@@ -12,14 +13,15 @@ There should be total 3 files which are:
 > Nameofyourpakchunk.ucas
 ## Step 2: Rename Your Mod
 Rename the cooked files in your favor and put an ends with _P in its name, for all 3 files.
+![450893218-47004f56-aa7a-40b8-9df2-3a639af7d885](https://github.com/user-attachments/assets/6c090ac6-6d72-4f34-9e7d-dba4898206ad)
 
 *Example:
 
-> StellarBladeModding_P.pak
+> TestMod_P.pak
 
-> StellarBladeModding_P.utoc
+> TestMod_P.utoc
 
-> StellarBladeModding_P.ucas
+> TestMod_P.ucas
 
 ## Step 3: Install Your Mod
 Copy the 3 files from the build folder into the game's Paks folder.
