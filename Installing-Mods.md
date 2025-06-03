@@ -30,7 +30,7 @@ Rename the files in your favor with _P at the end of its name, for all 3 files. 
 Copy the 3 files from the build folder into the game's Paks folder.
 You can create a new subfolder inside of the Paks folder and name it ~mods. Move your files inside of the new subfolder.
 
-![450902067-59863c53-b9bd-457e-ad36-07018e527a3e](https://github.com/user-attachments/assets/05982921-0fd8-457f-a68b-984b2e451355)
+![450893218-47004f56-aa7a-40b8-9df2-3a639af7d885](https://github.com/user-attachments/assets/cf391b87-8679-4418-aa4a-41ffb780d205)
 
 *Example:
 
