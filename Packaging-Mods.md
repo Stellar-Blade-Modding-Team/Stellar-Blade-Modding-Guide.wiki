@@ -15,19 +15,7 @@ Then your go to File>Package>Windows, choose an output folder and it will create
 
 ![grafik](https://github.com/user-attachments/assets/1fd82485-d856-4bd6-842a-3621eca6f02f)
 
-
-You will then locate to your output folder ""WindowsNoEditor\ProjectName\Content\Paks"" and there you find the pakchunks you set up which are your final mod files.
-
-![grafik](https://github.com/user-attachments/assets/668be03b-4acf-4c28-acd6-3794f063a5ad)
-
-Rename them to whatever you want but ALWAYS put an _P at the end, which will cause the game to load them, and put them into your Game Directory 
-
-![grafik](https://github.com/user-attachments/assets/47004f56-aa7a-40b8-9df2-3a639af7d885)
-
-
-To automate this process, you can use [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade), a batch script that after setting up with all the paths will Pack, Rename, Move, optionally zip and launch the game, so all you need to do to test stuff is save them in the Engine, run the batch and wait for the Game to boot up.
-
-
+To automate this process of packaging and [installing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods), you can use [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade), a batch script that after setting up with all the paths will Pack>Rename>Move>optionally zip and launch the game. Upon your experimenting and testing, You can save the changed results in the Engine, run the batch and wait for the Game to boot up.
 
 Alternatively we might add more details of Installation if later when Custom Engine is updated for Stellar Blade. Stay Tuned. For now you can use the [Epic Launcher version](https://store.epicgames.com/en-US/download) for the entire mod packaging process.
 
