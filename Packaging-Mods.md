@@ -20,7 +20,12 @@ You will then locate to your output folder ""WindowsNoEditor\ProjectName\Content
 
 ![grafik](https://github.com/user-attachments/assets/668be03b-4acf-4c28-acd6-3794f063a5ad)
 
-Rename them to whatever you want but ALWAYS put an _P at the end, which will cause the game to load them.
+Rename them to whatever you want but ALWAYS put an _P at the end, which will cause the game to load them, and put them into your Game Directory 
+
+![grafik](https://github.com/user-attachments/assets/47004f56-aa7a-40b8-9df2-3a639af7d885)
+
+
+To automate this process, you can use [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL), a batch script that after setting up with all the paths will Pack, Rename, Move, optionally zip and launch the game, so all you need to do to test stuff is save them in the Engine, run the batch and wait for the Game to boot up.
 
 
 
