@@ -6,7 +6,7 @@ To turn your assets inside UE into a mod (.utoc.ucas.pak) you need to create an 
 ![grafik](https://github.com/user-attachments/assets/4d3b7abb-62ff-4017-8ae1-613fe96837c6)
 
 
-Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID:99
+Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID: 99
 
 Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit Assets" like this:
 
