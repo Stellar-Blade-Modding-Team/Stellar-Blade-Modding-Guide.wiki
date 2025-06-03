@@ -12,7 +12,7 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 ### **Step 1: Input AES Key**
 Launch Fmodel on your device.
 
-> Click Directory > 
+> Click Directory > AES
 
 ![Capture](https://github.com/user-attachments/assets/2b747ec9-ae52-4d76-8761-aef89e93255b)
 
