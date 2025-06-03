@@ -11,6 +11,6 @@ Gratefully thanks to our hardworking Stellar Blade Modding Wiki Team members :�
 
 [Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)
 
-[Heuwu 말차빙수](https://github.com/orgs/Stellar-Blade-Modding-Team/people/StellarBladeModding)
+[Heuwu 말차빙수](https://github.com/StellarBladeModding)
 
 More to be added.
