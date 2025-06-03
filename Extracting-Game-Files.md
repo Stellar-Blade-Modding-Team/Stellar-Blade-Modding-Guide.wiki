@@ -9,7 +9,9 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 
 ## **Extraction Settings**
 
-### **Step 1: Input AES Key** (Skip this step if game doesn't requires it)
+### **Step 1: Input AES Key** 
+note: Skip this step if game doesn't requires it.
+
 Launch Fmodel on your device.
 
 > Click Directory > AES
