@@ -37,6 +37,6 @@
   - [In Game Items](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-in-game-items)
 
 • [Audio](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio)
-  - [Overview](overview)
+  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio#overview)
   - [Workflow](Workflow)
 
