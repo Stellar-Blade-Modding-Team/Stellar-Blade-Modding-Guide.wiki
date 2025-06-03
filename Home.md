@@ -7,7 +7,7 @@ This guide will be continually updating after game releases. -_Stellar Blade Mod
 # •✦•Credits•✦•
 Gratefully thanks to our hardworking Stellar Blade Modding Wiki Team members :🥇 
 
-[Misberave](https://github.com/orgs/Stellar-Blade-Modding-Team/people/Misberave) 
+[Misberave](https://github.com/Misberave) 
 
 [Yorha.2P aka Ayakamod](https://github.com/orgs/Stellar-Blade-Modding-Team/people/YorhaX2P)
 
