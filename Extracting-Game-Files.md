@@ -65,9 +65,9 @@ You can preview most meshes and textures by double click on the uasset. A new wi
 
 If you want to extract any contents you looking for:
 
-![Capture2](https://github.com/user-attachments/assets/7afde785-8fdd-4f7b-b40c-a4a4f7c60a93)
-
 > Right Click on the subfolder that includes the model/texture.uasset>
+
+![Capture2](https://github.com/user-attachments/assets/7afde785-8fdd-4f7b-b40c-a4a4f7c60a93)
 
 > Click Save folder's packages textures / Save folder's packages models
 
