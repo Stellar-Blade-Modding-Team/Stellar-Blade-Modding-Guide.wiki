@@ -53,6 +53,8 @@ If this is your first time launching the app then click ok on the setting menu. 
 Once app is restarted after setting changes or new launch:
 > Click Archive
 
+![Capture](https://github.com/user-attachments/assets/195555e8-6308-4439-800a-04a939727166)
+
 You should be able to see name.pak and name.utoc
 
 > Click the name.utoc folder section
@@ -61,10 +63,12 @@ There you can finally browse uassets from the game.
 
 You can preview most meshes and textures by double click on the uasset. A new window will appear and content the output of the selected model.
 
-If you want to extract any contents you looking for :
+If you want to extract any contents you looking for:
 > Right Click on the subfolder that includes the model/texture.uasset>
 
 > Click Save folder's packages textures / Save folder's packages models
+
+![Capture2](https://github.com/user-attachments/assets/3de6b4c7-567a-4031-a98c-f742a3c33aa8)
 
 Go back to step 3 and find where your extracted file are located.
 
