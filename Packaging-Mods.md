@@ -1,7 +1,23 @@
-The process of packaging mods in UE is called Asset Compiling.
+Theres two ways to package mods, cooking for windows and then use retoc to create the mod archives, or package directly as archives from the engine.
+For Stellar Blade we currently only use the Packaging process until Retoc will work with the game.
 
-You can follow this [Cooking tutorial](https://github.com/Dmgvol/UE_Modding/blob/main/IntermediateModding/CookingContent.md) from UE_Modding Document to package your mod.
-Keep in mind that use the Generating-Chunks Method instead of UnrealPak for Stellar Blade. 
+To turn your assets inside UE into a mod (.utoc.ucas.pak) you need to create an DataAsset and choose PrimaryAssetLabel from the list.
+
+Then you put in a ChunkID which can be anything except the ID the Game already uses, set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit Assets" like this:
+
+![grafik](https://github.com/user-attachments/assets/81e9bce8-e4e9-4f36-8ce9-e5dce79cc832)
+
+
+Then your go to File>Package>Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
+
+![grafik](https://github.com/user-attachments/assets/1fd82485-d856-4bd6-842a-3621eca6f02f)
+
+
+You will then locate to your output folder ""WindowsNoEditor\ProjectName\Content\Paks"" and there you find the pakchunks you set up which are your final mod files.
+
+![grafik](https://github.com/user-attachments/assets/668be03b-4acf-4c28-acd6-3794f063a5ad)
+
+Rename them to whatever you want but ALWAYS put an _P at the end, which will cause the game to load them.
 
 
 
