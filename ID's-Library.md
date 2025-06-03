@@ -255,7 +255,7 @@ All appearances in game for playable character Eve's Drone buddy.
 > ID
 
 ## • In game Items
-All available  furniture, consumable items, and other in game objects you can find. 
+All available furniture, consumable items, and other in game objects you can find. 
 
 ### Item_Ammo
 
