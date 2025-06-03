@@ -16,7 +16,7 @@ There should be total 3 files which are:
 What you found are the pakchunks you set up with UE which are the completed mod files.
 
 ## Step 2: Rename Your Mod
-Rename the cooked files in your favor and put an ends with _P in its name, for all 3 files. This action will cause the game to load mod files and assign it into your Game Directory.
+Rename the files in your favor with _P at the end of its name, for all 3 files. This action will cause the game to load mod files and assign it into your Game Directory.
 
 ![450893218-47004f56-aa7a-40b8-9df2-3a639af7d885](https://github.com/user-attachments/assets/6c090ac6-6d72-4f34-9e7d-dba4898206ad)
 
