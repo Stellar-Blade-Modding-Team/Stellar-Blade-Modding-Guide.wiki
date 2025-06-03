@@ -267,8 +267,6 @@ Other in game consumable items, furniture and more objects you can find.
 
 > ammo_SmartMissile
 
-### Collection Can
-
 ### Item_Ampoule
 
 > Item_Ampoule
@@ -296,7 +294,6 @@ Other in game consumable items, furniture and more objects you can find.
 ### Item_BulletScatter
 
 > Item_BulletScatter
-
 
 ### Item_CollectionCan
 
