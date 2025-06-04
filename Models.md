@@ -140,7 +140,7 @@ For stellar blade eve's model, no matter you export the asset as uemodel or psk 
 
 There are two methods to solve this problem.
 
-### Method 1 : Mix weight transfer
+### Method 1 : Vertex weight mix transfer
 Since the bone assigned with its vertex weights, the first solution is to bypass all the issued weights and rework it by mix it with its mirrored weights for the functional bones.
 
 In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
@@ -157,7 +157,7 @@ Ab-L-Deltoid > Ab-L-Trape1
 
 Ab-R-Deltoid > Ab-R-Trape1
 
-You can also use vertex weight mix modifier to combine the two vertex groups that's mirrored.
+Use vertex weight mix modifier to combine the two vertex groups that's mirrored.
 
 > click on the model in blender scene> find modifiers tag and click> add vertex weight mix modifier
 
