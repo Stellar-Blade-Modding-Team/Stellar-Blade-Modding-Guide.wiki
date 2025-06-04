@@ -37,9 +37,9 @@ Once the uproject window is loaded you need to change two settings inside Projec
 
 Stellar Blade is an iostored UE game. You also need to enable Generate Chunks feature for later [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
-> Tog on Generate Chunks
+> Tog on "Generate Chunks"
 
-> Tog on Use Iostore
+> Tog on "Use Iostore"
 
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
 
