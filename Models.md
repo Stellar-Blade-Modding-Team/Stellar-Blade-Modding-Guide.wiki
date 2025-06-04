@@ -1,6 +1,6 @@
 # Overview
-Model from games and other game's extracted meshes. As the most popular section of modding, you will need to learn the basic of how to use blender and UE.
-We will be scripting the basic of import any meshes back to the game.
+Model from games and other game's extracted meshes plays a big role of mesh modding. As one of the most popular section of modding category, you will need to learn the basic of how to use blender and UE.
+We will be scripting the basic guide of import any meshes back to the game.
 
 # Previewing and Exporting
 
