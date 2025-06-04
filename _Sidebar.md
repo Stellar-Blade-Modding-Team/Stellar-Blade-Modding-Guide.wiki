@@ -1,6 +1,7 @@
 • [Home](Home)
   - [Tools](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Tools-&-Plugins#tool-and-plugin-list)
   - [Extracting Game Files](Extracting-game-files)
+  - [Uproject Setting](Extracting-game-files)
   - [Packaging Mods](Packaging-Mods)
   - [Installing Mods](Installing-Mods)
 
