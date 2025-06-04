@@ -14,11 +14,9 @@ New Project Categories: Games
 
 Select Template: Blank
 
+![11](https://github.com/user-attachments/assets/48077ad2-88ae-43c5-96ff-5790bff2d36d)
+
 Select a location for your project to be stored on your disk. Name the project SB.
-
-![grafik](https://github.com/user-attachments/assets/1184fe98-5bd3-415f-943b-1d0c38754203)
-
-![grafik](https://github.com/user-attachments/assets/8863d6e6-6099-4b68-873b-d075f6ef8c11)
 
 ![grafik](https://github.com/user-attachments/assets/7cd2d716-b4e6-4fd0-b3b0-ef9fc2b8288a)
 
