@@ -82,4 +82,4 @@ This will ensure blender only export fbx file for the selected objects from the 
 
 # Importing to UE
 
-First make sure you created your Uproject and finished [Uproject Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Uproject-Setting)
+First make sure you created your Uproject and completed [Uproject Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Uproject-Setting)
