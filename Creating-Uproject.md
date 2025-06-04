@@ -45,6 +45,8 @@ Stellar Blade is an iostored UE game. You also need to enable Generate Chunks fe
 
 Alternatively you can also enable chunk ID assignment but we will be using Primaryassetlabel which would already covered the feature of it. You can still enable this if you want to do manual Chunk ID assigning.
 
+> Search key word "chunk" in searchbar > General Experimental > Tog on "Allow Chunk ID Assignment"
+
 ![image](https://github.com/user-attachments/assets/82d3d050-d744-4a2f-b015-4d4ac891f790)
 
 
