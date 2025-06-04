@@ -10,6 +10,12 @@ After installing is completed you can launch the UE.
 
 Create the Project inside the Launcher with following settings:
 
+New project categories: Games
+
+Select Template: Blank
+
+Select a location for your project to be stored on your disk. Name the project SB.
+
 ![grafik](https://github.com/user-attachments/assets/1184fe98-5bd3-415f-943b-1d0c38754203)
 
 ![grafik](https://github.com/user-attachments/assets/8863d6e6-6099-4b68-873b-d075f6ef8c11)
