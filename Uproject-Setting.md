@@ -38,6 +38,8 @@ Stellar Blade is an iostored UE game. You also need to enable Generate Chunks fe
 
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
 
+Once done just save and close the setting window.Now you are ready for your mod creating journey.
+
 This is the same workflow developers use to make Unreal Engine games, the Mod you gonna create is a small fragment you are adding to the existing game.
 
 Next you can begin to setup your mod inside the Engine. More details in [Importing asset in UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue).
