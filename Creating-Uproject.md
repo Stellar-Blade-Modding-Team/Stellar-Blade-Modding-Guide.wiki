@@ -12,7 +12,7 @@ After installing is completed you can launch the UE.
 ## Step 2: Creating Uproject
 Create a new project inside the Launcher with following steps:
 
-> New Project Categories: Games>
+> New Project Categories: Games >
 
 > Select Template: Blank
 
