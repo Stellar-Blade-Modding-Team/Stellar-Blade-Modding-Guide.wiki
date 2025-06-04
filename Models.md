@@ -7,7 +7,7 @@ We will be scripting the basic guide of import any meshes back to the game.
 Follow the [Extraction tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips) to find and preview your targeted mesh you planned to modify and export it from Fmodel. Simply double click on the uasset thats for the model inside the subfolder it located. A preview window inside Fmodel will be opened and you can identify the model.uasset details.
 
 # Importing to Blender
--_Tips: keep in mind that psk format still works but we will use uemodel as example for this guide._
+-_Tips: keep in mind that psk format still works but we will be mainly using uemodel format as example for this guide._
 
 ## Required plugins
 [Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)
