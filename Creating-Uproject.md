@@ -42,7 +42,10 @@ In packaging section :
 
 > Tog on "Use Iostore"
 
+-_Tips: If you wanna zoom in image, right click on image and open image on new lab._
+
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
+
 
 Alternatively you can also enable chunk ID assignment feature but we will be using Primaryassetlabel which would already covered the function of it. You can still enable this if you want to do manual Chunk ID assigning.
 
