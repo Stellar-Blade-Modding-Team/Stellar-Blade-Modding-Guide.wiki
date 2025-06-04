@@ -1,5 +1,5 @@
 # Overview
-Models from Stellar blade and other game's extracted mesh assets plays a big role of mesh modding. As one of the most popular section of modding category, you will need to learn the basic of how to use blender and UE.
+Models from Stellar blade and other game's extracted mesh assets plays the main role of mesh modding. As one of the most popular section of modding category, you will need to learn the basic of how to use blender and UE.
 We will be scripting the basic guide of import any meshes back to the game.
 
 # Previewing and Exporting
