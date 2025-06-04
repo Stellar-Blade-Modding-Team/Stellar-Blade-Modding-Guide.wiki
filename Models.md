@@ -106,13 +106,15 @@ Inspect any possible spelling errors or naming mistakes before you continue.
 
 Click "Save All" once done.
 
+Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+
 ## Known issue of inverted bone with incorrect flipped weight & solution:
 
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
 For stellar blade eve's model, no matter you export the asset as uemodel or psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
 
-There are two methods to solve this problem.
+There are two methods that's been found by our community which would solve this problem.
 
 ### Method 1 : Vertex weight mix transfer (found by Insider)
 Since the bone assigned with its vertex weight group, the first solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
@@ -233,4 +235,4 @@ https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
 
 
-Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+
