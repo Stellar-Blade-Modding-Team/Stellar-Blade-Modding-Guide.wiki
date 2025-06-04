@@ -17,7 +17,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 # Importing to Blender
 -_Tips: keep in mind that psk format still works but we will be mainly using uemodel format as example for this guide._
 
-Before Import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import setting down below.
+Before Import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
 If your blender scene doesn't show a drop-addon lists, click the sideline in-between the object menu on left side and main scene window.
 
