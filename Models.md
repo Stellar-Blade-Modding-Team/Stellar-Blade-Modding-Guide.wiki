@@ -35,7 +35,8 @@ If your blender scene doesn't show a drop-addon lists, click the middle sideline
 
 ## Step 2: Import mesh and export 
 Once Import Setting is done you can start import your extracted asset into blender scene.
-File>Import>uemodel
+
+> File> Import> Unreal model (.uemodel)
 
 ![Capture5](https://github.com/user-attachments/assets/c71cc28d-91dc-47c7-bd04-f73f42d9e2d6)
 
