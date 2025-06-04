@@ -33,7 +33,7 @@ If your blender scene doesn't show a drop-addon lists, click the middle sideline
 
 ![Capture23](https://github.com/user-attachments/assets/da14ccf7-4277-4230-a249-3835b6883e82)
 
-## Step 2:Import mesh and export 
+## Step 2: Import mesh and export 
 Once Import Setting is done you can start import your extracted asset into blender scene.
 File>Import>uemodel
 
