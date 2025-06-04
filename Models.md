@@ -2,6 +2,8 @@
 Models from Stellar blade and other game's extracted mesh assets plays the main role of mesh modding. As one of the most popular section of modding category, you will need to learn the basic of how to use blender and UE.
 We will be scripting the basic guide of import any in game meshes back to the game.
 
+If you completed this guide, you can nagaviate to [Custom Model Import Guide](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Importing-Guide) for advanced rigging tutorial.
+
 # Previewing and Exporting
 
 Follow the [Extraction tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips) to find and preview your targeted mesh you planned to modify and export it from Fmodel. 
