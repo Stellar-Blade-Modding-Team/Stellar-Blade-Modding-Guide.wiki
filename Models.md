@@ -155,7 +155,7 @@ Ab-R-BrochiUp > Ab-R-UpperArm-Tw1
 Ab-L-Deltoid > Ab-L-Trape1
 Ab-R-Deltoid > Ab-R-Trape1
 
-You can also use vertex weight mix modifier combined the 2 vertex groups that's mirrored.
+You can also use vertex weight mix modifier to combine the two vertex groups that's mirrored.
 
 > click on the model in blender scene> find modifiers tag and click> add vertex weight mix modifier
 
