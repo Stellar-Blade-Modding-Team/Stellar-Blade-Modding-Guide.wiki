@@ -20,6 +20,16 @@ Wait for the project to be loaded, and change 2 settings inside Project Settings
 
 ![NVIDIA_Overlay_OrEY1nMpeR](https://github.com/user-attachments/assets/b64d44ac-9d23-4259-8c2b-3e9b835dadf1)
 
+1. Generate Chunks
+2. Use Iostore
+
+![grafik](https://github.com/user-attachments/assets/bcbb6995-4c3e-49f3-8a36-b7485a7b4669)
+![grafik](https://github.com/user-attachments/assets/1990d356-18fd-4cb2-b302-c7702e1e4e84)
+
+
+
+Next you can setup your mod inside the Engine. This is the same workflow developers use to make Unreal Engine games, the Mod you gonna create is a small frgament you are adding to the existing game.
+
 
 
 
