@@ -141,7 +141,7 @@ For stellar blade eve's model, no matter you export the asset as uemodel or psk 
 There are two methods to solve this problem.
 
 ### Method 1 : Vertex weight mix transfer
-Since the bone assigned with its vertex weights, the first solution is to bypass all the issued weights and rework it by mix it with its mirrored weights for the functional bones.
+Since the bone assigned with its vertex weights, the first solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
 
 In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
 
@@ -157,7 +157,7 @@ Ab-L-Deltoid > Ab-L-Trape1
 
 Ab-R-Deltoid > Ab-R-Trape1
 
-Use vertex weight mix modifier to combine the two vertex groups that's mirrored.
+Use vertex weight mix modifier to combine the two vertex groups.
 
 > click on the model in blender scene> find modifiers tag and click> add vertex weight mix modifier
 
@@ -165,7 +165,7 @@ Use vertex weight mix modifier to combine the two vertex groups that's mirrored.
 
 After combining you can remove the previous vertex group that was assigned to the issued bone.
 
-The result would be both mirrored mesh part with the combined vertex weight will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by Ab-L-Breast Bone in the game.
+The result would be both mesh parts with the combined vertex weight will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by Ab-L-Breast Bone in the game.
 
 ### Method 2: ABP fix
 
