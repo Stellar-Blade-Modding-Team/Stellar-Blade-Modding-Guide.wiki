@@ -117,6 +117,8 @@ After texture extraction, simply open the texture with Photoshop and make your e
 
 > Select targa(*TGA) in Save as type >Save
 
+![Capture5](https://github.com/user-attachments/assets/672a9c29-919a-457c-a5f0-a93b98bfb5dc)
+
 ### • For custom model texture : 
 
 You can rename your custom texture to what the targeted original game texture name is upon saving.
