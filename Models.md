@@ -68,7 +68,7 @@ Disable "add leaf bones" in Armature section and other settings as the image sho
 
 You can export it right away if there's no other objects aside your game model in the blender scene. IF you have other objects exists in the scene you can delete those before processing this step.
 
-Alternatively you can also select your object which include its armature and actual model:
+Alternatively you can also select your object which include it's armature and actual model:
 
 >  Go in export setting > Include> limit> tog on selected objects
 
