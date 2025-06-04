@@ -74,11 +74,11 @@ If there's no other objects aside your game model in the blender scene, you can 
 
 -_Tips: Alternatively you can also do selective export._
 
-_Select your object which include it's armature and actual model in the scene >_
+Select your object which include it's armature and actual model in the scene >
 
 >  Go in export setting > Include> limit> Tog on selected objects> Click "Export FBX"
 
-_This will ensure blender only export fbx file for the selected objects from the scene._
+This will ensure blender only export fbx file for the selected objects from the scene.
 
 # Importing to UE
 
