@@ -165,7 +165,7 @@ Use vertex weight mix modifier to combine the two vertex groups.
 
 After combining you can remove the previous vertex group that was assigned to the issued bone.
 
-The result would be both mesh parts with the combined vertex weight will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by Ab-L-Breast Bone in the game.
+The result would be both mesh parts with the combined vertex weight assigned will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by Ab-L-Breast Bone in the game.
 
 ### Method 2: ABP fix
 
