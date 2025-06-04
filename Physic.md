@@ -16,8 +16,6 @@ For bone physic alternatively you can install [Kawaii Physics Addon](https://git
 
 This is a tutorial on how to enable jiggle physics for breast and literally everything you want.
 
-Attached you will find a video where you can see how i set up the Blueprint for my Black Widow mod.
-
 1. First you need to create an animation Blueprint on your mesh which will be assigned to the skeleton automatically ONLY, you cannot duplicate or reuse it for another skeleton later, it is strictly bound to the one you created it for. 
 
 2.Then you create the nodes from the video, and one "Spring Controller" for each Bone you want to assign jiggle movement to.
