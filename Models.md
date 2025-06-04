@@ -108,4 +108,34 @@ Click "Save All" once done.
 
 ## Known inverted bone issue solution:
 
+For stellar blade eve's model, no matter you export the asset as uemodel or psk format,it comes with issue that might causes some part of the model deform in game by the corresponded bones. Down below are the list of the issued bones:
+
+> Ab-L-AX1
+
+> Ab-L-AX2
+
+> Ab-L-BrochiUp
+
+> Ab-L-Venter
+
+> Ab-R-AX1
+
+> Ab-R-AX2
+
+> Ab-R-BrochiUp
+
+> Ab-R-Deltoid
+
+> Ab-R-Venter
+
+> Ab_09Gear_L0
+
+> Dm-R-AX2
+
+> Dm-R-Breast-Point
+
+> Dm-R-Trape
+
+
+
 Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
