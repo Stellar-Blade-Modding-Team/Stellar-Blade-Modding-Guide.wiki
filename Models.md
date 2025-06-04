@@ -70,7 +70,7 @@ If there's no other objects aside your game model in the blender scene, you can 
 
 > *example CH_P_EVE_09
 
- IF you have other objects exists in the scene you can delete those before processing this step.
+ IF you have other objects exists in the scene you must delete those before processing this step.
 
 Alternatively you can also do selective export.
 
