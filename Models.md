@@ -96,7 +96,7 @@ To import your model.fbx inside Uproject, you can simply drag and drop it to whe
 
 If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset.
 
-Inspect any possible spelling error or naming mistake before you continue. 
+Inspect any possible spelling errors or naming mistakes before you continue. 
 
 Click "Save All" once done.
 
