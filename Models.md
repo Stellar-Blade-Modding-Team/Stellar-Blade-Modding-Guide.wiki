@@ -112,7 +112,7 @@ Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Mo
 
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
-For stellar blade eve's body models, no matter you export the asset as uemodel or psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
+For stellar blade eve's body models, no matter you export the asset as in .uemodel or .psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
 
 There are two methods that's been found by our community which would solve this problem.
 
