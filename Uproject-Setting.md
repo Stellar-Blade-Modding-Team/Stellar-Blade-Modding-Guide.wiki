@@ -24,7 +24,7 @@ Once the uproject window is loaded you need to change two settings inside Projec
 
 ![NVIDIA_Overlay_OrEY1nMpeR](https://github.com/user-attachments/assets/b64d44ac-9d23-4259-8c2b-3e9b835dadf1)
 
-Stellar Blade is an iostored UE game. You also need to enable generate Chunks for later [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+Stellar Blade is an iostored UE game. You also need to enable Generate Chunks feature for later [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
 > Tog on Generate Chunks
 
