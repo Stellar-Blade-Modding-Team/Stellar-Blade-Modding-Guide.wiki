@@ -48,7 +48,7 @@ Inside the new window the Generate Scale should have been 1 if you done everythi
 
 ## Step 3: Mesh Export
 
-Once model is imported in your blender scene, you will see the object carries the in game ID's on its name. Double click on it and rename from its previous name to Armature.
+Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature.
 
 ![CaptureaC](https://github.com/user-attachments/assets/42c5bfa0-7f0d-4a41-9c9e-cd70a09f9a92)
 
