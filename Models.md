@@ -142,7 +142,8 @@ There are two methods to solve this problem.
 
 ### Method 1 : Mix weight transfer
 
-Method 2: ABP fix
+### Method 2: ABP fix
+
 editing...
 
 Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
