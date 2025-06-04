@@ -23,7 +23,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
 ## Step 1: Import Setting
-Launch Blender. Remove object, camera and light from the scene.
+Launch Blender. Remove object, camera and light from the default scene.
 
 Before we import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
