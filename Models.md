@@ -150,9 +150,11 @@ Transfer the problematic Weight A into a close Weight B that doesn't deform that
 Ab-R-Breast > Ab-L-Breast
 
 Ab-L-BrochiUp > Ab-L-UpperArm-Tw1
+
 Ab-R-BrochiUp > Ab-R-UpperArm-Tw1
 
 Ab-L-Deltoid > Ab-L-Trape1
+
 Ab-R-Deltoid > Ab-R-Trape1
 
 You can also use vertex weight mix modifier to combine the two vertex groups that's mirrored.
