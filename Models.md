@@ -163,7 +163,7 @@ Use vertex weight mix modifier to combine the two vertex groups that's mirrored.
 
 ![image11111](https://github.com/user-attachments/assets/74349c0b-bd37-4f18-8340-2d51ecf35072)
 
-After combining you can remove the previous bugged one.
+After combining you can remove the previous vertex group that was assigned to the issued bone.
 
 The result would be both mirrored vertex will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by Ab-L-Breast Bone in the game.
 
