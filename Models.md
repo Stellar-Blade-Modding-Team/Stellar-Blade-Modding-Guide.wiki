@@ -23,6 +23,8 @@ For previewing, simply double click on the uasset that's for the model inside th
 [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
 ## Step 1: Import Setting
+Launch Blender, remove object,camera and light from the scene.
+
 Before we import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
 If your blender scene doesn't show a drop-addon lists, click the middle sideline in-between the object menu and main scene window.
@@ -33,7 +35,7 @@ If your blender scene doesn't show a drop-addon lists, click the middle sideline
 
 ![Capture23](https://github.com/user-attachments/assets/da14ccf7-4277-4230-a249-3835b6883e82)
 
-## Step 2: Import mesh and export 
+## Step 2: Mesh Import
 Once Import Setting is done you can start import your extracted asset into blender scene.
 
 > File> Import> Unreal model (.uemodel)
@@ -43,6 +45,12 @@ Once Import Setting is done you can start import your extracted asset into blend
 Inside the new window the Generate Scale should have been 1 if you done everything correct in the previous step.
 
  Click Import model.
+
+Step 3: Mesh Export
+
+Once model is imported in your blender scene, you will see the object carries the in game ID's on its name. Double click on it and rename from its previous name to Armature.
+
+*example CH_P_EVE_09_LOD0_Skeleton > Armature
 
 
 # Importing to UE
