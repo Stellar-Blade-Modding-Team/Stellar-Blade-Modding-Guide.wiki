@@ -4,7 +4,7 @@ Install the Epic Games launcher and install UE 4.26 under the Unreal Engine Tab
 
 ![grafik](https://github.com/user-attachments/assets/c3281144-b667-49b1-a0f6-565d71edbfd5)
 
-Click on the Plus and choose 4.26 from the list on the new Entry it generated, (You only see versions you havent installed yet.
+Click on the Plus and choose 4.26 from the list on the new Entry it generated, (You only see versions you havent installed yet thats why the screen only shows 4.24.
 
 ![grafik](https://github.com/user-attachments/assets/438be938-6383-4415-b0a7-ad5051765711)
 
