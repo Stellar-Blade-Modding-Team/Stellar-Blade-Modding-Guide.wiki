@@ -19,7 +19,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 Before Import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
-If your blender scene doesn't show a drop-addon lists, click the sideline in-between the object menu on left side and main scene window.
+If your blender scene doesn't show a drop-addon lists, click the middle sideline in-between the object menu and main scene window.
 
 > Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
 
