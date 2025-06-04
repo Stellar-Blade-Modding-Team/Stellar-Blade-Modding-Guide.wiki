@@ -254,6 +254,46 @@ All appearances in game for playable character Eve's Drone buddy.
 ### Rudolph pack
 > ID
 
+## • Weapons
+All avaiable weapons in game you can find.
+
+### FishRod
+
+> FishingRod.uasset
+
+### Hairpin
+
+> CH_ACC_HairPin
+
+### Sword_01
+
+> CH_W_Sword_01
+
+> CH_W_Sword_seq
+
+### Sword_02
+
+> CH_W_Sword_02
+
+### Sword_03
+
+> CH_W_Sword_03_Fusion
+
+> CH_W_Sword_03
+
+### Sword_Old
+
+> CH_W_Sword_FX
+
+> CH_W_Sword
+
+### Wing
+
+> Fusion_Wing_L2
+
+> Tachy_Wing_L
+
+
 ## • In Game Items
 All available furniture, consumable items, and other in game objects you can find. 
 
