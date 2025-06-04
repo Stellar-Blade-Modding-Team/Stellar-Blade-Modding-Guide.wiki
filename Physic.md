@@ -14,7 +14,7 @@ For bone physic alternatively you can install [Kawaii Physics Addon](https://git
 
 # Workflow in UE 
 
-## Jiggle bone physic (by [Misberave](https://github.com/Misberave))
+## Jiggle bone physic ( wrote by [Misberave](https://github.com/Misberave))
 
 This is a tutorial on how to enable jiggle physics for breast and literally everything you want.
 
