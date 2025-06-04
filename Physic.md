@@ -18,11 +18,11 @@ This is a tutorial on how to enable jiggle physics for breast and literally ever
 
 1. First you need to create an animation Blueprint on your mesh which will be assigned to the skeleton automatically ONLY, you cannot duplicate or reuse it for another skeleton later, it is strictly bound to the one you created it for. 
 
-2.Then you create the nodes from the video, and one "Spring Controller" for each Bone you want to assign jiggle movement to.
+2. Then you create the nodes from the video, and one "Spring Controller" for each Bone you want to assign jiggle movement to.
 
 The Jiggle will only affect the weight painted areas that are assigned to the bones
 
-3.After that you set up the values. 
+3. After that you set up the values. 
 
 The Values for each Bone are as followed:
 
