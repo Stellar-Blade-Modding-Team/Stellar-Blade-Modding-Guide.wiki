@@ -56,7 +56,7 @@ Alternatively you can also enable chunk ID assignment feature but we will be usi
 
 Once done just save and close the setting window. Now you are ready for your Stellar Blade modding journey.
 
-This is the same workflow game developers use to make Unreal Engine games, the Mod you gonna create is a small fragment you are adding to the existing game.
+This is the same workflow game developers use to make Unreal Engine games, you should think as the Mod you gonna create is a small fragment you are adding to the existing game.
 
 Next you can begin to setup your mod inside the Engine. More details in [Importing asset in UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue).
 
