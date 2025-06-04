@@ -141,7 +141,7 @@ For stellar blade eve's model, no matter you export the asset as uemodel or psk 
 There are two methods to solve this problem.
 
 ### Method 1 : Vertex weight mix transfer
-Since the bone assigned with its vertex weights, the first solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
+Since the bone assigned with its vertex weight group, the first solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
 
 In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
 
