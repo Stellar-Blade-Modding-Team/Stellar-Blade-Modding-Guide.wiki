@@ -155,7 +155,8 @@ If we're making a custom outfit, we don't really need the animation blueprint th
 
 This is where we can use our own Animation Blueprint in the process to correct some errors that are currently happening with the Stellar Blade Pipeline.
 
-Creating a Custom Post Process Animation Blueprint to Flip our Bones,
+Creating a Custom Post Process Animation Blueprint to Flip our Bones.
+
 1.Right Click your Custom Outfit Mesh and create a new Animation Blueprint, alternatively you can Right Click in your Content Browser, then go to Animation > Animation Blueprint and then select the SB Skeleton.
 
 2.Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
