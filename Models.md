@@ -27,7 +27,7 @@ Launch Blender. Remove object, camera and light from the default scene.
 
 Before we import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
-If your blender scene doesn't show a drop-addon lists, click the middle sideline in-between the object menu and main scene window.
+If your blender scene doesn't show a drop-addon lists, click the "<" button which sits on the middle sideline in-between the object menu and main scene window.
 
 > Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
 
