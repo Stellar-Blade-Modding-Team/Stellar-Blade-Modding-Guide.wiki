@@ -16,19 +16,22 @@ After installing, just open it, and create the Project inside the Launcher with 
 
 ![grafik](https://github.com/user-attachments/assets/7cd2d716-b4e6-4fd0-b3b0-ef9fc2b8288a)
 
-Wait for the project to be loaded, and change 2 settings inside Project Settings
+Wait for the project to be loaded.
+
+Once the uproject window is loaded you need to change two settings inside Project Settings
+
+> Go Edit > Project settings
 
 ![NVIDIA_Overlay_OrEY1nMpeR](https://github.com/user-attachments/assets/b64d44ac-9d23-4259-8c2b-3e9b835dadf1)
 
-1. Generate Chunks
-2. Use Iostore
+> Tog on Generate Chunks
+> Tog on Use Iostore
 
-![grafik](https://github.com/user-attachments/assets/bcbb6995-4c3e-49f3-8a36-b7485a7b4669)
-![grafik](https://github.com/user-attachments/assets/1990d356-18fd-4cb2-b302-c7702e1e4e84)
+![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
 
+This is the same workflow developers use to make Unreal Engine games, the Mod you gonna create is a small fragment you are adding to the existing game.
 
-
-Next you can setup your mod inside the Engine. This is the same workflow developers use to make Unreal Engine games, the Mod you gonna create is a small frgament you are adding to the existing game.
+Next you can begin to setup your mod inside the Engine. More details in [Importing asset in UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue).
 
 
 
