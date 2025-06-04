@@ -9,7 +9,7 @@ Click on the Plus and choose 4.26 from the list on the new Entry it generated, (
 
 After installing is completed you can launch the UE.
 
-## Step 2: Create Uproject
+## Step 2: Creating Uproject
 Create a new project inside the Launcher with following steps:
 
 > New Project Categories: Games>
