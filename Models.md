@@ -74,7 +74,7 @@ If there's no other objects aside your game model in the blender scene, you can 
 
 Alternatively you can also do selective export.
 
-select your object which include it's armature and actual model in the scene >
+Select your object which include it's armature and actual model in the scene >
 
 >  Go in export setting > Include> limit> tog on selected objects
 
