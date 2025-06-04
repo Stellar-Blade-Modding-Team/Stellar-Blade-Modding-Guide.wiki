@@ -76,7 +76,7 @@ If there's no other objects aside your game model in the blender scene, you can 
 
 _Select your object which include it's armature and actual model in the scene >_
 
->  Go in export setting > Include> limit> tog on selected objects> Click "Export FBX"
+>  Go in export setting > Include> limit> Tog on selected objects> Click "Export FBX"
 
 _This will ensure blender only export fbx file for the selected objects from the scene._
 
