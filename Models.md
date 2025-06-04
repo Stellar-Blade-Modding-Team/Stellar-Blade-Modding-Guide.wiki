@@ -54,5 +54,17 @@ Once model is imported in your blender scene, you will see the object carries th
 
 > *example CH_P_EVE_09_LOD0_Skeleton > Armature
 
+You can make any edits on the imported model in blender , however for verifying if your model is successfully imported in game, we suggess you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform.
+
+Once your finished mesh editing, It's time to export.
+
+> File> Export> FBX (.fbx)
+
+In export setting,
+Disable add leaf bones in Armature section and other settings as the image shows.
+
+![Capture](https://github.com/user-attachments/assets/cd1b05aa-8a1a-44c8-9c7d-5ed3eb4a40bb)
+![Capture2](https://github.com/user-attachments/assets/b1108947-0265-4685-9124-d2e6e817e895)
+
 
 # Importing to UE
