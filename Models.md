@@ -220,6 +220,11 @@ However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
 
 If done correctly, the problematic bones that fix themselves in the character select screen will not be flipped when the game is not paused, and be flipped when the game is paused.
 
-editing...
+### Video Guide Version (koenji)
+
+The list of the Transform Modify Bone List would be same as above.
+The Select Node being used is the Wild Card Select Node which is just called Select (not Select Float)
+
+
 
 Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
