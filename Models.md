@@ -8,6 +8,8 @@ Follow the [Extraction tips](https://github.com/Stellar-Blade-Modding-Team/Stell
 
 For previewing, simply double click on the uasset that's for the model inside the subfolder it located. A 3D Viewer window inside Fmodel will be opened and you can identify the model.uasset details.
 
+> *example CH_P_EVE_09.uasset
+
 ![Capture](https://github.com/user-attachments/assets/2d33aa7c-09d8-48a4-818f-391276195fca)
 
 # Importing to Blender
