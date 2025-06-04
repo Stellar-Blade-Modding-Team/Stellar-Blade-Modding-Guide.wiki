@@ -22,6 +22,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
+## Step 1: Import Setting
 Before we import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
 If your blender scene doesn't show a drop-addon lists, click the middle sideline in-between the object menu and main scene window.
@@ -31,5 +32,14 @@ If your blender scene doesn't show a drop-addon lists, click the middle sideline
 > On the right side click in Scene> Units> change Unit scale from 1 to 0.01
 
 ![Capture23](https://github.com/user-attachments/assets/da14ccf7-4277-4230-a249-3835b6883e82)
+
+## Step 2:Import mesh and export 
+Once Import Setting is done you can start import your extracted asset into blender scene.
+File>Import>uemodel
+
+![Capture5](https://github.com/user-attachments/assets/c71cc28d-91dc-47c7-bd04-f73f42d9e2d6)
+
+The import setting in the new window should have the Generate Scale been 1 if you done everything correct in the previous step.
+
 
 # Importing to UE
