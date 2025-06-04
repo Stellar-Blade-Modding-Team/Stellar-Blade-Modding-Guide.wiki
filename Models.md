@@ -76,6 +76,6 @@ Alternatively you can also select your object which include it's armature and ac
 
 >  Go in export setting > Include> limit> tog on selected objects
 
-This will ensure blender only export the selected objects from the scene.
+This will ensure blender only export fbx file for the selected objects from the scene.
 
 # Importing to UE
