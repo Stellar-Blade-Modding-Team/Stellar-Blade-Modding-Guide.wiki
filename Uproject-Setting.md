@@ -10,9 +10,9 @@ After installing is completed you can launch the UE.
 
 Create the Project inside the Launcher with following settings:
 
-New Project Categories: Games
+> New Project Categories: Games
 
-Select Template: Blank
+> Select Template: Blank
 
 ![11](https://github.com/user-attachments/assets/48077ad2-88ae-43c5-96ff-5790bff2d36d)
 
