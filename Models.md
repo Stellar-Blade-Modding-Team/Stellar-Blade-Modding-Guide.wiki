@@ -167,6 +167,9 @@ After combining you can remove the previous vertex group that was assigned to th
 
 The result would be both mesh parts with the combined vertex weight assigned will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by Ab-L-Breast Bone in the game.
 
+![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
+
+
 ### Method 2: ABP fix
 
 
