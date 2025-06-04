@@ -22,7 +22,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
-Before Import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
+Before we import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
 If your blender scene doesn't show a drop-addon lists, click the middle sideline in-between the object menu and main scene window.
 
