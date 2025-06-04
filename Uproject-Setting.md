@@ -18,7 +18,7 @@ After installing, just open it, and create the Project inside the Launcher with 
 
 Wait for the project to be loaded.
 
-Once the uproject window is loaded you need to change two settings inside Project Settings
+Once the uproject window is loaded you need to change two settings inside Project Settings.
 
 > Go Edit > Project settings
 
