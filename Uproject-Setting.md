@@ -24,7 +24,7 @@ In Project Setting window:
 
 ![grafik](https://github.com/user-attachments/assets/7cd2d716-b4e6-4fd0-b3b0-ef9fc2b8288a)
 
-Wait for the project to be loaded.
+Click Create Project and wait for the project to be loaded.
 
 Once the uproject window is loaded you need to change two settings inside Project Settings.
 
