@@ -110,7 +110,7 @@ Click "Save All" once done.
 
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
-For stellar blade eve's model, no matter you export the asset as uemodel or psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. Down below are the list of the bones:
+For stellar blade eve's model, no matter you export the asset as uemodel or psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. Down below are the list of these bones:
 
 > Ab-L-AX1
 
