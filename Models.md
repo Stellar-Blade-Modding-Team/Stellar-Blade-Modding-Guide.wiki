@@ -72,9 +72,7 @@ If there's no other objects aside your game model in the blender scene, you can 
 
  IF you have other objects exists in the scene you must delete those before processing this step.
 
--_Tips: 
-
-Alternatively you can also do selective export.
+-_Tips:Alternatively you can also do selective export._
 
 Select your object which include it's armature and actual model in the scene >
 
