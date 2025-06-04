@@ -26,6 +26,7 @@ It is used to add details without using more polygons. This type of map often ha
 > *Suffix example EVE_Costume_Temp_Inner_Suit_ORM
 
 Game used multiple layered mask that contents different type of maps in it's RGBA layers.
+Red is AO, Blue is specular, Green Metalic
 
 ### Emissive Map
 > *Suffix example EVE_Costume_Temp_Inner_Suit_E
