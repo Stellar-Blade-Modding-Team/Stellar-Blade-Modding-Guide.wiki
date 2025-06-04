@@ -60,7 +60,7 @@ Once your finished mesh editing, It's time to export.
 
 > File> Export> FBX (.fbx)
 
-In export setting,
+In export setting: 
 Disable "add leaf bones" in Armature section and change other settings as the image shows.
 
 ![Capture](https://github.com/user-attachments/assets/cd1b05aa-8a1a-44c8-9c7d-5ed3eb4a40bb)
