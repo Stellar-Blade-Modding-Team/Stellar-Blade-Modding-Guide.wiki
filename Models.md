@@ -154,13 +154,16 @@ Ab-R-BrochiUp > Ab-R-UpperArm-Tw1
 
 Ab-L-Deltoid > Ab-L-Trape1
 Ab-R-Deltoid > Ab-R-Trape1
-### Method 2: ABP fix
 
 You can also use vertex weight mix modifier combined the 2 vertex groups that's mirrored.
 
 > click on the model in blender scene> find modifiers tag and click> add vertex weight mix modifier
 
 ![image11111](https://github.com/user-attachments/assets/74349c0b-bd37-4f18-8340-2d51ecf35072)
+
+### Method 2: ABP fix
+
+
 
 
 
