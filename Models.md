@@ -92,7 +92,7 @@ Make sure the name of each subfolder in Uproject is identical as the game file h
 
 ![image](https://github.com/user-attachments/assets/b96316c9-eab5-41e6-9307-29075514cf25)
 
-To import your model.fbx inside Uproject, you can simply drag and drop it to where it should be located or click manual import button to navigate to your exported fbx file. If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders they belongs. you can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset.
+To import your model.fbx inside Uproject, you can simply drag and drop it to where it should be located or click manual import button to navigate to your exported fbx file. If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset.
 Inspect any possible spelling error or naming mistake before you continue. 
 
 Click "Save All" once done.
