@@ -257,9 +257,9 @@ All appearances in game for playable character Eve's Drone buddy.
 ## • Weapons
 All avaiable weapons in game you can find.
 
-### FishRod
+### Fish Rod
 
-> FishingRod.uasset
+> FishingRod
 
 ### Hairpin
 
