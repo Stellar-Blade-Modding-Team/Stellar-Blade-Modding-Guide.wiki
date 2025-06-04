@@ -46,3 +46,5 @@ These are the only settings you need to change. Keep in mind for ingame you need
 5. The last step is to add the Blueprint as "post processing animation blueprint" inside the settings for your Mesh.
 
 Make sure you package the animation blueprint with your mod and thats it.
+
+## Cloth Simulation
