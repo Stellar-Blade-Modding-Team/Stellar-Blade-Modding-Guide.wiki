@@ -19,6 +19,8 @@ Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team
 
 [WTails](https://github.com/WTails)
 
+[FrancisLouis](https://github.com/FrancisLouiss)
+
 [Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)
 
 [Heuwu 말차빙수](https://github.com/StellarBladeModding)
