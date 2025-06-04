@@ -113,7 +113,7 @@ We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as exampl
 
 ### • If you are editing exported texture asset from the game :
 
-After texture extraction, simply open the texture with Photoshop and make your edits then save it back. Make sure to do that with a copy in a new location on your disk.
+After texture extraction, simply open the texture with Photoshop and make your edits then save it back. Make sure to save that as a copy in a new location on your disk.
 
 > Click file >Save as
 
