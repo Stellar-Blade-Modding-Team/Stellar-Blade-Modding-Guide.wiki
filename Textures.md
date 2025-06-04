@@ -95,6 +95,12 @@ You can often found it in "Textures" subfolder under each suit/character folder.
 Instruction details for extraction with fmodel can be found in [Extraction Tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips)
 
 You can preview texture in app by simply clicking on the texture.uasset. There you can see the details of asset in the main output window.
+
+> *example Tex_P_EVE_Head_A
+
+![Capture2](https://github.com/user-attachments/assets/f5160f04-23f7-4605-9344-61a2f8cc7acd)
+
+
 If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder under another ID's.
 Click the model.uasset itself in app and find where the texture located in the output window.
 
