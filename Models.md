@@ -4,7 +4,7 @@ We will be scripting the basic guide of import any meshes back to the game.
 
 # Previewing and Exporting
 
-Follow the [Extraction tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips) to find and preview your targeted mesh you want to modify and export it from Fmodel.
+Follow the [Extraction tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips) to find and preview your targeted mesh you planned to modify and export it from Fmodel.
 
 # Importing to Blender
 -_Tips: keep in mind that psk format still works but we will use uemodel as example for this guide._
