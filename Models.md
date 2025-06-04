@@ -110,37 +110,11 @@ Click "Save All" once done.
 
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
-For stellar blade eve's model, no matter you export the asset as uemodel or psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. Down below are the list of these bones:
-
-> Ab-L-AX1
-
-> Ab-L-AX2
-
-> Ab-L-BrochiUp
-
-> Ab-L-Venter
-
-> Ab-R-AX1
-
-> Ab-R-AX2
-
-> Ab-R-BrochiUp
-
-> Ab-R-Deltoid
-
-> Ab-R-Venter
-
-> Ab_09Gear_L0
-
-> Dm-R-AX2
-
-> Dm-R-Breast-Point
-
-> Dm-R-Trape
+For stellar blade eve's model, no matter you export the asset as uemodel or psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
 
 There are two methods to solve this problem.
 
-### Method 1 : Vertex weight mix transfer
+### Method 1 : Vertex weight mix transfer (founded by Insider)
 Since the bone assigned with its vertex weight group, the first solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
 
 In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
@@ -170,11 +144,81 @@ The result would be both mesh parts with the combined vertex weight assigned wil
 ![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
 
 
-### Method 2: ABP fix
+### Method 2: Animation Blueprints fix (founded by Koenji)
 
+Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
 
+In Stellar Blade, Post Process Animation Blueprint are used in Skeletal Meshes primarily for simulating cloth like physics with a plugin called Kawaii Physics.
+If we're making a custom outfit, we don't really need the animation blueprint that is running in the original outfit (unless we're rigging directly to those bones that are being simulated by Kawaii Physics). Additionally we can still use things like NVCloth for creating actual cloth physics anyway.
 
+This is where we can use our own Animation Blueprint in the process to correct some errors that are currently happening with the Stellar Blade Pipeline.
 
+Creating a Custom Post Process Animation Blueprint to Flip our Bones,
+1.Right Click your Custom Outfit Mesh and create a new Animation Blueprint, alternatively you can Right Click in your Content Browser, then go to Animation > Animation Blueprint and then select the SB Skeleton.
+
+2.Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
+
+3.Drag off of your Input Pose and type Local To Component.
+
+4.Type in Transform and select Transform (Modify) Bone.
+
+5.In the Details Panel on the right update Scale Mode to Add To Existing.
+
+6.In the Transform (Modify) Bone node itself, update the Scale to be -1.0, -1.0, -1.0.
+
+7.In the details panel for the Bone To Modify add the first bone that is present on this list:
+> Ab-L-AX1
+
+> Ab-L-AX2
+
+> Ab-L-BrochiUp
+
+> Ab-L-Venter
+
+> Ab-R-AX1
+
+> Ab-R-AX2
+
+> Ab-R-BrochiUp
+
+> Ab-R-Deltoid
+
+> Ab-R-Venter
+
+> Ab_09Gear_L0
+
+> Dm-R-AX2
+
+> Dm-R-Breast-Point
+
+> Dm-R-Trape
+
+8.Make a copy of the Transform (Modify) Bone node and change the Bone To Modify for the other remaining bones in the list.
+
+If done correctly your bones should be inverted back in-game.
+
+### Fixing The Bones For the Pause Menu - 06/02/2025 (Koenji)
+
+In the Pause Menu some bones may be flipped, around, most notably Dm-R-Breast-Point. 
+A method of correcting this effect when the game is now paused has been figured out.
+
+1.Open up the EventGraph in your Animation Blueprint and find Event Blueprint Update Animation, if you cannot find it you can create it by typing for it by right clicking the empty graph and searching for it.
+
+2.Right Click the empty graph and type Is Game Paused, create the node.
+
+3.Right Click the red side of the newly created node and create a new Boolean variable, name it whatever, I went with bIsGamePaused.
+
+4.Now head to your AnimGraph and find a Translation (Modify) Bone node that affects Dm-R-Breast-Point or any other problematic bones that get inverted when you pause.
+
+5.Right Click where there's empty space and type in the name of your created Boolean variable, you want to get a reference for it.
+
+6.Drag off of your Boolean variable and create a select node (can use either Select Float, or the Select node).
+
+The goal is to make it toggle between 0 or 1 (No Flip or Flip) depending on if the game is paused.
+If your Select Node says Index set False to be 1.0 and keep True to be 0.0.
+However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
+
+If done correctly, the problematic bones that fix themselves in the character select screen will not be flipped when the game is not paused, and be flipped when the game is paused.
 
 editing...
 
