@@ -108,7 +108,9 @@ Click "Save All" once done.
 
 ## Known inverted bone issue solution:
 
-For stellar blade eve's model, no matter you export the asset as uemodel or psk format, it comes with issue that might causes some part of the model deform in game by the corresponded bones. Down below are the list of the issued bones:
+![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
+
+For stellar blade eve's model, no matter you export the asset as uemodel or psk format, it comes with issue that might causes some part of the model deform by the corresponded bones when imported it back to game. Down below are the list of the issued bones:
 
 > Ab-L-AX1
 
@@ -135,6 +137,8 @@ For stellar blade eve's model, no matter you export the asset as uemodel or psk 
 > Dm-R-Breast-Point
 
 > Dm-R-Trape
+
+There are two methods to solve this problem.
 
 
 
