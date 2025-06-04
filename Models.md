@@ -42,5 +42,7 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 The import setting in the new window should have the Generate Scale been 1 if you done everything correct in the previous step.
 
+ Click import model.
+
 
 # Importing to UE
