@@ -102,7 +102,7 @@ You can preview texture in app by simply clicking on the texture.uasset. There y
 
 
 If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder under another ID's.
-Click the model.uasset itself in app and find where the texture located in the output window. Example in [model preview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#previewing-and-exporting)
+Click the model.uasset itself in app and find where the texture located in the output window. Example in [Model Preview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#previewing-and-exporting)
 
 # Converting to TGA
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can cover that part later.
