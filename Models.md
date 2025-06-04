@@ -40,7 +40,7 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 ![Capture5](https://github.com/user-attachments/assets/c71cc28d-91dc-47c7-bd04-f73f42d9e2d6)
 
-The import setting in the new window should have the Generate Scale been 1 if you done everything correct in the previous step.
+Inside the new window the Generate Scale should have been 1 if you done everything correct in the previous step.
 
  Click import model.
 
