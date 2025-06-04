@@ -93,6 +93,8 @@ Make sure the name of each subfolder in Uproject is identical as the game file h
 ![image](https://github.com/user-attachments/assets/b96316c9-eab5-41e6-9307-29075514cf25)
 
 To import your model.fbx inside Uproject, you can simply drag and drop it to where it should be located or click manual import button to navigate to your exported fbx file.
-Inspect any possible spelling error or naming mistake before you continue. Save all once done.
+Inspect any possible spelling error or naming mistake before you continue. 
+
+Click "Save all" once done.
 
 Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
