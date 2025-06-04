@@ -106,6 +106,6 @@ Inspect any possible spelling errors or naming mistakes before you continue.
 
 Click "Save All" once done.
 
-## Known bone buggs solution:
+## Known inverted bone issue solution:
 
 Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
