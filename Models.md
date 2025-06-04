@@ -84,7 +84,7 @@ _This will ensure blender only export fbx file for the selected objects from the
 
 First make sure you created your Uproject and completed [Uproject Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Uproject-Setting)
 
-Once it's done, you need to start building folder structure inside your Uproject.Structure has to follow what the game file does for your imported asset.
+Once it's done, you need to start building folder structure inside your Uproject. The structure has to follow what the game file does for your imported asset.
 
 > *example Art\Character\PC\CH_P_EVE_09
 
