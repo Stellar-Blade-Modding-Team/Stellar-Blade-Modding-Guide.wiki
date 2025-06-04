@@ -9,6 +9,8 @@ Follow the [Extraction tips](https://github.com/Stellar-Blade-Modding-Team/Stell
 # Importing to Blender
 -_Tips: keep in mind that psk format still works but we will use uemodel as example for this guide._
 
-
+## Required plugins
+[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)
+[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
 # Importing to UE
