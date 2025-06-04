@@ -17,7 +17,7 @@ Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit A
 ![grafik](https://github.com/user-attachments/assets/81e9bce8-e4e9-4f36-8ce9-e5dce79cc832)
 
 
-Then your go to File>Package>Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
+Then go to File>Package>Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
 
 ![grafik](https://github.com/user-attachments/assets/1fd82485-d856-4bd6-842a-3621eca6f02f)
 
