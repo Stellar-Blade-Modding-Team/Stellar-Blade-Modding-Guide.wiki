@@ -140,6 +140,8 @@ For stellar blade eve's model, no matter you export the asset as uemodel or psk 
 
 There are two methods to solve this problem.
 
+### Method 1 : Mix weight transfer
+
 editing...
 
 Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
