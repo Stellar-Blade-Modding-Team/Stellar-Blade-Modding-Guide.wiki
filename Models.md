@@ -23,7 +23,7 @@ If your blender scene doesnt show a drop-addon lists, click the sideline in-betw
 
 > Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
 
-> On the right side click in scene> units> change unit scale from 1 to 0.01
+> On the right side click in Scene> Units> change Unit scale from 1 to 0.01
 
 ![Capture23](https://github.com/user-attachments/assets/da14ccf7-4277-4230-a249-3835b6883e82)
 
