@@ -161,6 +161,8 @@ You can also use vertex weight mix modifier to combine the two vertex groups tha
 
 ![image11111](https://github.com/user-attachments/assets/74349c0b-bd37-4f18-8340-2d51ecf35072)
 
+After combining you can remove the previous bugged one.
+
 ### Method 2: ABP fix
 
 
