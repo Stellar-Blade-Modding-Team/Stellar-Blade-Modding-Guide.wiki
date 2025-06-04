@@ -144,7 +144,7 @@ The result would be both mesh parts with the combined vertex weight assigned wil
 ![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
 
 
-### Method 2: Animation Blueprints fix (founded by Koenji)
+### Method 2: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
 
 Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
 
@@ -197,7 +197,7 @@ Creating a Custom Post Process Animation Blueprint to Flip our Bones,
 
 If done correctly your bones should be inverted back in-game.
 
-### Fixing The Bones For the Pause Menu - 06/02/2025 (Koenji)
+### Fixing The Bones For the Pause Menu - 06/02/2025 (by [koenji](https://github.com/koenjicode))
 
 In the Pause Menu some bones may be flipped, around, most notably Dm-R-Breast-Point. 
 A method of correcting this effect when the game is now paused has been figured out.
@@ -220,7 +220,7 @@ However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
 
 If done correctly, the problematic bones that fix themselves in the character select screen will not be flipped when the game is not paused, and be flipped when the game is paused.
 
-### Video Guide Version (koenji)
+### Video Guide Version by [koenji](https://github.com/koenjicode)
 
 -_Tips: The list of the Transform Modify Bone List would be the same as above._
 
