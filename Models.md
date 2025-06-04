@@ -17,6 +17,11 @@ For previewing, simply double click on the uasset that's for the model inside th
 # Importing to Blender
 -_Tips: keep in mind that psk format still works but we will be mainly using uemodel format as example for this guide._
 
+## Required plugins
+[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)
+
+[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
+
 Before Import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
 If your blender scene doesn't show a drop-addon lists, click the middle sideline in-between the object menu and main scene window.
@@ -26,10 +31,5 @@ If your blender scene doesn't show a drop-addon lists, click the middle sideline
 > On the right side click in Scene> Units> change Unit scale from 1 to 0.01
 
 ![Capture23](https://github.com/user-attachments/assets/da14ccf7-4277-4230-a249-3835b6883e82)
-
-## Required plugins
-[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)
-
-[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
 # Importing to UE
