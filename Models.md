@@ -106,7 +106,7 @@ Inspect any possible spelling errors or naming mistakes before you continue.
 
 Click "Save All" once done.
 
-## Known inverted bone with incorrect flipped weight issue solution:
+## Known issue of inverted bone with incorrect flipped weight & solution:
 
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
