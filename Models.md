@@ -50,7 +50,10 @@ Step 3: Mesh Export
 
 Once model is imported in your blender scene, you will see the object carries the in game ID's on its name. Double click on it and rename from its previous name to Armature.
 
-*example CH_P_EVE_09_LOD0_Skeleton > Armature
+![Captureb](https://github.com/user-attachments/assets/ab8e74d5-1f8a-41d1-b084-716250abd467)
+
+
+> *example CH_P_EVE_09_LOD0_Skeleton > Armature
 
 
 # Importing to UE
