@@ -54,7 +54,7 @@ Once model is imported in your blender scene, you will see the object carries th
 
 > *example CH_P_EVE_09_LOD0_Skeleton > Armature
 
-You can make any edits on the imported model in blender. However for the purpose of verifying if your model is successfully imported in game, we suggess you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform.
+You can make any edits on the imported model in blender. However for the purpose of verifying if your model is successfully imported in game, we suggest  you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform.
 
 Once your finished mesh editing, It's time to export.
 
@@ -98,7 +98,7 @@ Keep the import setting window as what the image showed below:
 
 ![image22](https://github.com/user-attachments/assets/fb55ab50-8f39-496a-9b5c-3590844ea5f3)
 
-In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset.
+In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE.
 
 If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset.
 
