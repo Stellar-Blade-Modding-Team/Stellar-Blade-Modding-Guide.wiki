@@ -47,7 +47,7 @@ In packaging section :
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
 
 
-Alternatively you can also enable chunk ID assignment feature but we will be using Primaryassetlabel which would already covered the function of it. You can still enable this if you want to do manual Chunk ID assigning.
+Alternatively you can also enable chunk ID assignment feature but we will be using Primaryassetlabel which would be already covered the function of it. You can still enable this if you want to do manual Chunk ID assigning.
 
 > Search key word "chunk" in searchbar > General Experimental > Tog on "Allow Chunk ID Assignment"
 
