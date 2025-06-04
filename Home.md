@@ -13,7 +13,7 @@ This guide will be continually updating after game releases.
 -_Stellar Blade Modding Team_
 
 # •✦•Credits•✦•
-Gratefully thanks to our hardworking Stellar Blade Modding Wiki Team members :🥇 
+Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
 
 [Misberave](https://github.com/Misberave) 
 
