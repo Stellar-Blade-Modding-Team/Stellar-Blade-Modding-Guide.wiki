@@ -200,7 +200,7 @@ All available suits and costumes in game for playable character Eve.
 > ID
 
 ## • NPC Lilly
-All suits and costumes in game for NPC character Lilly.
+All available suits and costumes in game for NPC character Lilly.
 > CH_NPC_01
 ### Artemis
 > ID
@@ -258,7 +258,7 @@ CH_NPC_Drone
 > ID
 
 ## • Other NPCs
-All the other available NPCs in the game.
+All available other NPCs in the game.
 
 ### Soldier
 > CH_NPC_03
@@ -280,7 +280,7 @@ All the other available NPCs in the game.
 > CH_NPC_Tachy
 
 ## • Weapons
-All avaiable weapons in game you can find.
+All available weapons in game you can find.
 
 ### Fish Rod
 
