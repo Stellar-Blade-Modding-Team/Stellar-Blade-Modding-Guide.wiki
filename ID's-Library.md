@@ -273,7 +273,7 @@ All available other NPCs in the game.
 > CH_NPC_CitizenMale_B
 ### NPC Enya
 > CH_NPC_Enya
-### ScavengerFemale
+### Scavenger Female
 > CH_NPC_ScavengerFemale
 ### NPC SU
 > CH_NPC_SU
