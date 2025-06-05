@@ -201,7 +201,7 @@ All available suits and costumes in game for playable character Eve.
 
 ## • NPC Lilly
 All suits and costumes in game for NPC character Lilly.
-
+> CH_NPC_01
 ### Artemis
 > ID
 ### Stargazer coat
@@ -219,7 +219,7 @@ All suits and costumes in game for NPC character Lilly.
 
 ## • NPC Adam
 All available suits and costumes in game for NPC character Adam.
-
+> CH_NPC_Adam
 ### Rat
 > ID
 ### Stargazer Wear
@@ -239,7 +239,7 @@ All available suits and costumes in game for NPC character Adam.
 
 ## • NPC Drone
 All appearances in game for playable character Eve's Drone buddy.
-
+CH_NPC_Drone
 ### Tactical Pack
 > ID
 ### Stargazer Pack
@@ -256,6 +256,28 @@ All appearances in game for playable character Eve's Drone buddy.
 > ID
 ### Rudolph pack
 > ID
+
+## • Other NPCS
+All the other available NPCs in the game.
+
+### Soldier
+> CH_NPC_03
+### Life Point Android
+> CH_NPC_05
+### AirBorne Squad
+> CH_NPC_AirborneSquad
+### Citizen Male
+> CH_NPC_CitizenMale_A
+
+> CH_NPC_CitizenMale_B
+### NPC Enya
+> CH_NPC_Enya
+### ScavengerFemale
+> CH_NPC_ScavengerFemale
+### NPC SU
+> CH_NPC_SU
+### NPC Tachy
+> CH_NPC_Tachy
 
 ## • Weapons
 All avaiable weapons in game you can find.
