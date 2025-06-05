@@ -136,6 +136,8 @@ Before you import anything in UE, you need to build the folder output in UE that
 
 > Copy (Ctrl+C) the name of folder or write it yourself> Click on folders name in UE and Paste (Ctrl+V) 
 
+Heres an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) of the Uproject output from Model document.
+
 There are two different ways you can import your textures in UE.
 
 ### • Method A: 
