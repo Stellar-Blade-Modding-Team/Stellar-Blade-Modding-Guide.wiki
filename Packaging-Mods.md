@@ -16,7 +16,7 @@ Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit A
 
 ![grafik](https://github.com/user-attachments/assets/81e9bce8-e4e9-4f36-8ce9-e5dce79cc832)
 
-You should not have skeleton or physic asset assigned in PrimaryAssetLabel or it will crash the game.
+### WARNING: You should not have skeleton or physic asset assigned in PrimaryAssetLabel or it will crash the game.
 
 Then go to File>Package>Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
 
