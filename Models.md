@@ -123,7 +123,7 @@ This contents skeleton name and location information. Rename your skeleton in UE
 
 If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed with Fmodel by inspecting the output window when located to "Materials" folder.
 
->  *Example for MI_CH_P_EVE_09_Suit
+>  *Example for CH_P_EVE_09
 
 ![Capture](https://github.com/user-attachments/assets/44aa1359-918a-4503-8941-50b4e5891a4c)
 
