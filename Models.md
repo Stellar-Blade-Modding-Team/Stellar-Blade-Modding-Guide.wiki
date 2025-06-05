@@ -127,7 +127,7 @@ If you are not doing any material instance related edits, move the imported mate
 
 ![Capture](https://github.com/user-attachments/assets/44aa1359-918a-4503-8941-50b4e5891a4c)
 
-For inspecting material instance : 
+Example for inspecting material instance : 
 
 Click on the Material.uasset in Fmodel.
 
@@ -137,7 +137,6 @@ You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P
 
 ![Capture5](https://github.com/user-attachments/assets/01fde17f-3a96-4430-be4d-6dd37a6cd887)
 
-This contents the information of the material name and where it located. Name your material to what been said in UE and move it to the right folder.
 
 Inspect any possible spelling errors or naming mistakes before you continue. 
 
