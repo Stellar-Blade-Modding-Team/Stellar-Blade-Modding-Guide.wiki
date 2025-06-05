@@ -115,10 +115,9 @@ In new opened page find "ObjectName": "SkeletalMesh'CH_P_EVE_09'"
 
 You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skeleton.101". 
 
-This contents skeleton name and location information. Rename your skeleton in UE to what been said there and move it to the right folder.
-
 ![Capture3](https://github.com/user-attachments/assets/aba0f743-a119-4dea-aa5a-d04366a1c1a7)
 
+This contents skeleton name and location information. Rename your skeleton in UE to what been said there and move it to the right folder.
 
 If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset. Find objectpath for the material.
 
@@ -130,10 +129,9 @@ Find "ObjectName": "Material'MA_CH_P_EVE_09'"
 
 You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P_EVE_09.0". 
 
-This contents the information of the material name and where it located. Name your material to what been said in UE and move it to the right folder.
-
 ![Capture5](https://github.com/user-attachments/assets/01fde17f-3a96-4430-be4d-6dd37a6cd887)
 
+This contents the information of the material name and where it located. Name your material to what been said in UE and move it to the right folder.
 
 Inspect any possible spelling errors or naming mistakes before you continue. 
 
