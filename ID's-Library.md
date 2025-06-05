@@ -257,7 +257,7 @@ CH_NPC_Drone
 ### Rudolph pack
 > ID
 
-## • Other NPCS
+## • Other NPCs
 All the other available NPCs in the game.
 
 ### Soldier
