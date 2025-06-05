@@ -107,7 +107,7 @@ In Stellar Blade, all costumes for Eve shared the same skeleton so it can be ass
 
 >  *Example for CH_P_EVE_09
 
-click on the model.uasset and click on objectpath under "ObjectName": "SkeletalMesh'CH_P_EVE_09'".
+Click on the model.uasset and click on objectpath under "ObjectName": "SkeletalMesh'CH_P_EVE_09'".
 
 ![Capture2](https://github.com/user-attachments/assets/12bda5df-c0d8-40d1-af55-3abfc976d680)
 
@@ -118,7 +118,12 @@ In new opened page you will see  "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_
 
 If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset. Find objectpath for the material.
 
-![Capture](https://github.com/user-attachments/assets/a78b22fc-0b79-46e1-926f-081302fb2271)
+>  *Example for MI_CH_P_EVE_09_Suit
+
+Click on the Material , Under "ObjectName": "Material'MA_CH_P_EVE_09'" you will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P_EVE_09.0". This contents the information of the material name and where it located. Move your material in UE to the said folder.
+
+![Capture5](https://github.com/user-attachments/assets/01fde17f-3a96-4430-be4d-6dd37a6cd887)
+
 
 Inspect any possible spelling errors or naming mistakes before you continue. 
 
