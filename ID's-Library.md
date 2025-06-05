@@ -10,7 +10,7 @@ In [FModel](https://github.com/4sval/FModel)
 
 ![Capture](https://github.com/user-attachments/assets/81f06678-2866-41e0-884d-eb6794b8b786)
 
-
+Double click on the uasset you looking for. Fmodel will navigate you to the subfolder it located.
 
 ## • Main Character Eve
 All available suits and costumes in game for playable character Eve.
