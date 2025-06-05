@@ -101,7 +101,7 @@ Keep the import setting window as what the image showed below:
 
 Click Import All.
 
-There should be your model, a skeleton asset and materials which been generated in UE. There will also be physic asset if you have it togged on in import setting.
+There should be your model, a skeleton asset and materials which been generated in UE. There will also be physic asset if you clicked yes on physic asset import.
 
 Keep in mind that if its your first time import Fbx in UE there won't be any existed skeleton in the option because you first need a mesh in unreal for the skeleton to be generated.
 
