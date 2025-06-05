@@ -99,11 +99,11 @@ Keep the import setting window as what the image showed below:
 
 ![image22](https://github.com/user-attachments/assets/fb55ab50-8f39-496a-9b5c-3590844ea5f3)
 
+Keep in mind that if its your first time import Fbx in UE there won't be any existed skeleton in the option for assign because you first need a mesh in unreal for the skeleton to be generated.
+
 >  Click "Import All"
 
 There should be your model, a skeleton asset and materials which been generated in UE. There will also be physic asset if you clicked yes on physic asset import.
-
-Keep in mind that if its your first time import Fbx in UE there won't be any existed skeleton in the option because you first need a mesh in unreal for the skeleton to be generated.
 
 In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE. You can inspect the skeleton details and where they should be located with Fmodel .
 
