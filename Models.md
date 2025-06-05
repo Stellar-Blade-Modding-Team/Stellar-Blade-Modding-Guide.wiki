@@ -122,7 +122,9 @@ If you are not doing any material instance related edits, move the imported mate
 
 Click on the Material.uasset in Fmodel.
 
-Under "ObjectName": "Material'MA_CH_P_EVE_09'" you will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P_EVE_09.0". This contents the information of the material name and where it located. Name your material to what it said in UE and move it to the right folder.
+Find "ObjectName": "Material'MA_CH_P_EVE_09'" 
+
+You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P_EVE_09.0". This contents the information of the material name and where it located. Name your material to what it said in UE and move it to the right folder.
 
 ![Capture5](https://github.com/user-attachments/assets/01fde17f-3a96-4430-be4d-6dd37a6cd887)
 
