@@ -6,7 +6,10 @@ Tips for asset searching:
 
 In [FModel](https://github.com/4sval/FModel)
 
-> Click Archive > Click Packages > Search > Insert the ID in the search bar to locate to the file
+> Click Archive > Click Packages > Search Bar> Insert the ID in the search bar to locate to the file
+
+![Capture](https://github.com/user-attachments/assets/0976006a-bbd3-4db6-a6d2-79e65f8fd827)
+
 
 ## • Main Character Eve
 All available suits and costumes in game for playable character Eve.
