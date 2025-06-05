@@ -47,7 +47,7 @@ In packaging section :
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
 
 
-Tog on Allow chunk ID assignment feature in editor preferences.  
+Alternatively you can still tog on Allow chunk ID assignment feature in editor preferences. This will allow you to do manual Chunk ID assignment for your asset but since we gonna do PrimaryAssetLabel this option won't be necessary.
 
 > Search key word "chunk" in searchbar > General Experimental > Tog on "Allow Chunk ID Assignment"
 
