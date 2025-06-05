@@ -6,7 +6,7 @@ Tips for asset searching:
 
 In [FModel](https://github.com/4sval/FModel)
 
-> Ctrl+Shift+F> Insert ID in the Search View bar> Press Enter button
+> Ctrl+Shift+F> Copy ID's and insert it in the Search View bar> Press Enter button
 
 ![Capture](https://github.com/user-attachments/assets/81f06678-2866-41e0-884d-eb6794b8b786)
 
