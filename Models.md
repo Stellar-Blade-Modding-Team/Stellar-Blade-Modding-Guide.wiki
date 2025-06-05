@@ -121,7 +121,7 @@ You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skele
 
 This contents skeleton name and location information. Rename your skeleton in UE to what been said there and move it to the right folder.
 
-If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset. Find objectpath for the material.
+If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed with Fmodel by inspecting the output window when click on the material.uasset. Find objectpath for the material.
 
 >  *Example for MI_CH_P_EVE_09_Suit
 
