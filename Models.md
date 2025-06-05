@@ -132,9 +132,9 @@ Alternatively you should be able to find the correct material name in blender wh
 
 ![Capture2](https://github.com/user-attachments/assets/415acac9-a530-494b-a27b-45a6b0fb3865)
 
-Rename materials to the correct one in UE. 
+Rename your materials to the correct names in UE.
 
-Example for inspecting material instance : 
+(Optional) Example for inspecting material instance : 
 
 Click on the Material.uasset in Fmodel.
 
