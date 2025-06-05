@@ -127,7 +127,7 @@ If you are not doing any material instance related edits, move the imported mate
 
 ![Capture](https://github.com/user-attachments/assets/44aa1359-918a-4503-8941-50b4e5891a4c)
 
-Rename your materials to the correct one in UE.
+Material name in UE should  match with what you see in Fmodel. Rename your materials to the correct one in UE if names not matching.
 
 Alternatively you can also find the correct material name in blender when you inspect material proprieties on the model.
 
