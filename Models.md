@@ -99,6 +99,8 @@ Keep the import setting window as what the image showed below:
 
 ![image22](https://github.com/user-attachments/assets/fb55ab50-8f39-496a-9b5c-3590844ea5f3)
 
+Keep in mind that if its your first time import Fbx in UE there won't be skeleton in the option because you first need a mesh in unreal for the skeleton to be generated.
+
 In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE.
 
 If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset.
