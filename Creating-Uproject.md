@@ -47,7 +47,7 @@ In packaging section :
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
 
 
-In editor preferences Tog on Allow chunk ID assignment feature.
+Tog on Allow chunk ID assignment feature in editor preferences.  
 
 > Search key word "chunk" in searchbar > General Experimental > Tog on "Allow Chunk ID Assignment"
 
