@@ -6,9 +6,10 @@ Tips for asset searching:
 
 In [FModel](https://github.com/4sval/FModel)
 
-> Click Archive > Click Packages > Search Bar> Insert the ID in the search bar to locate to the file
+> Ctrl+Shift+F> Insert ID in the Search View bar
 
-![Capture](https://github.com/user-attachments/assets/0976006a-bbd3-4db6-a6d2-79e65f8fd827)
+![Capture](https://github.com/user-attachments/assets/81f06678-2866-41e0-884d-eb6794b8b786)
+
 
 
 ## • Main Character Eve
