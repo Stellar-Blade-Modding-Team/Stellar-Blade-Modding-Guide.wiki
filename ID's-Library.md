@@ -239,7 +239,7 @@ All available suits and costumes in game for NPC character Adam.
 
 ## • NPC Drone
 All appearances in game for playable character Eve's Drone buddy.
-CH_NPC_Drone
+> CH_NPC_Drone
 ### Tactical Pack
 > ID
 ### Stargazer Pack
