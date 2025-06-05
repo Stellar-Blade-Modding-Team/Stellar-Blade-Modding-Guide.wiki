@@ -93,7 +93,7 @@ Make sure the name of each subfolder in Uproject is identical as the game file h
 
 ![image](https://github.com/user-attachments/assets/b96316c9-eab5-41e6-9307-29075514cf25)
 
-To import your model.fbx inside Uproject, you can simply drag and drop it to where it should be located or click manual import button to navigate to your exported fbx file. 
+To import your model.fbx inside Uproject, you can simply drag and drop it to the correct filepath or click manual import button to navigate to your exported fbx file. 
 
 Keep the import setting window as what the image showed below:
 
@@ -105,7 +105,7 @@ Keep in mind that if its your first time import Fbx in UE there won't be any exi
 
 There should be your model, a skeleton asset and materials which been generated in UE. There will also be physic asset if you clicked yes on physic asset import.
 
-In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE. You can inspect the skeleton details and where they should be located with Fmodel .
+In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE. You can inspect the skeleton details and the correct filepath for it with Fmodel .
 
 >  *Example for CH_P_EVE_09
 
@@ -119,15 +119,15 @@ You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skele
 
 ![Capture3](https://github.com/user-attachments/assets/aba0f743-a119-4dea-aa5a-d04366a1c1a7)
 
-This contents skeleton name and location information. Rename your skeleton in UE to what been said there and move it to the right folder.
+This contents skeleton name and location information. Rename your skeleton in UE to what been said there and move it to it's correct folder.
 
-If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed with Fmodel by inspecting the output window when located to "Materials" folder. 
+If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and it's filepath with Fmodel by inspecting the output window when located to "Materials" folder. 
 
 >  *Example for CH_P_EVE_09
 
 ![Capture](https://github.com/user-attachments/assets/44aa1359-918a-4503-8941-50b4e5891a4c)
 
-Material name in UE should  match with what you see in Fmodel. Rename your materials to the correct one in UE if names not matching.
+Material name in UE should  match with what you see in Fmodel. Rename your materials to the correct one in UE if names are miss-matched.
 
 Alternatively you can also find the correct material name in blender when you inspect material proprieties on the model.
 
