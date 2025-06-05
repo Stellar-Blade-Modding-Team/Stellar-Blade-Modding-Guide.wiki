@@ -111,7 +111,7 @@ Click on the model.uasset and click on objectpath under "ObjectName": "SkeletalM
 
 ![Capture2](https://github.com/user-attachments/assets/12bda5df-c0d8-40d1-af55-3abfc976d680)
 
-In new opened page you will see  "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skeleton.101". This contents skeleton name and location information. Rename your skeleton in UE to it and move it to the right folder.
+In new opened page you will see  "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skeleton.101". This contents skeleton name and location information. Rename your skeleton in UE to what been said and move it to the right folder.
 
 ![Capture3](https://github.com/user-attachments/assets/aba0f743-a119-4dea-aa5a-d04366a1c1a7)
 
@@ -120,7 +120,9 @@ If you are not doing any material instance related edits, move the imported mate
 
 >  *Example for MI_CH_P_EVE_09_Suit
 
-Click on the Material , Under "ObjectName": "Material'MA_CH_P_EVE_09'" you will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P_EVE_09.0". This contents the information of the material name and where it located. Move your material in UE to the said folder.
+Click on the Material.uasset in Fmodel.
+
+Under "ObjectName": "Material'MA_CH_P_EVE_09'" you will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P_EVE_09.0". This contents the information of the material name and where it located. Name your material to what it said in UE and move it to the right folder.
 
 ![Capture5](https://github.com/user-attachments/assets/01fde17f-3a96-4430-be4d-6dd37a6cd887)
 
