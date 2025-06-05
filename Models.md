@@ -127,12 +127,12 @@ If you are not doing any material instance related edits, move the imported mate
 
 ![Capture](https://github.com/user-attachments/assets/44aa1359-918a-4503-8941-50b4e5891a4c)
 
-Rename materials to the correct one in UE. 
 
 Alternatively you should be able to find the correct material name in blender when you inspect material proprieties on the model.
 
 ![Capture2](https://github.com/user-attachments/assets/415acac9-a530-494b-a27b-45a6b0fb3865)
 
+Rename materials to the correct one in UE. 
 
 Example for inspecting material instance : 
 
