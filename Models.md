@@ -105,7 +105,9 @@ Keep in mind that if its your first time import Fbx in UE there won't be any exi
 
 In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE.
 
-If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset.
+If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and where it should be placed in Fmodel by inspecting the output window when click on the material.uasset. Find objectpath for the material.
+
+![Capture](https://github.com/user-attachments/assets/a78b22fc-0b79-46e1-926f-081302fb2271)
 
 Inspect any possible spelling errors or naming mistakes before you continue. 
 
