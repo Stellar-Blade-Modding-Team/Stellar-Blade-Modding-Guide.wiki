@@ -7,6 +7,9 @@ Click on the Plus and choose 4.26 from the list on the new Entry it generated. C
 
 ![Capture](https://github.com/user-attachments/assets/d7b34ecc-410c-4e48-bde4-dd632483773a)
 
+Keep only the following options togged on.
+
+![Capture2](https://github.com/user-attachments/assets/660653ad-6009-4baa-a57e-f836b6584609)
 
 After installing is completed you can launch the UE.
 
