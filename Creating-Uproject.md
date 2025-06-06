@@ -41,7 +41,7 @@ Once the uproject window is loaded you need to change two settings inside Projec
 
 > Go Edit > Project settings
 
-![NVIDIA_Overlay_OrEY1nMpeR](https://github.com/user-attachments/assets/b64d44ac-9d23-4259-8c2b-3e9b835dadf1)
+![Capture](https://github.com/user-attachments/assets/a5de3a22-701c-4638-bbed-af01861ccb40)
 
 Stellar Blade is an iostored UE game. You also need to enable Generate Chunks feature for later [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
