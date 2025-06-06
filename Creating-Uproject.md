@@ -64,7 +64,7 @@ Alternatively you can still tog on Allow chunk ID assignment feature in editor p
 
 ![image](https://github.com/user-attachments/assets/82d3d050-d744-4a2f-b015-4d4ac891f790)
 
-If you want to delete existed StarterContent in project:
+Next you want to delete existed StarterContent in project:
 
 > File> New level> Select Default in the New level window
 
