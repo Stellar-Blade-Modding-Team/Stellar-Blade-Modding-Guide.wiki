@@ -1,4 +1,3 @@
-# Overview
 Textures plays a big role for in game meshes. It can be from any custom models or some edits with the game texture you try to import back to Stellar Blade. We will cover details of how to covert and import it to UE and map type sorting.
 
 
