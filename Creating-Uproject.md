@@ -67,6 +67,7 @@ Alternatively you can still tog on Allow chunk ID assignment feature in editor p
 If you want to delete existed starter content in project:
 
 > File> New level> Select Default in the New level window
+
 > File> Open level > Select the created level 
 
 ![Capture23](https://github.com/user-attachments/assets/dfe9ebe7-19aa-4695-99c8-8d12b489a0c1)
