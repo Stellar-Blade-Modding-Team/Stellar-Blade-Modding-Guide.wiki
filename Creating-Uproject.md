@@ -11,7 +11,7 @@ Keep only the following options togged on.
 
 ![Capture2](https://github.com/user-attachments/assets/660653ad-6009-4baa-a57e-f836b6584609)
 
-You can go back to Epic launcher and change options anytime.
+You can go back to Epic launcher and change these options anytime.
 
 After installing is completed you can launch the UE.
 
