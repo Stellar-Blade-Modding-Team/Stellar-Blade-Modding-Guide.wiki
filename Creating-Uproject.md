@@ -64,7 +64,7 @@ Alternatively you can still tog on Allow chunk ID assignment feature in editor p
 
 ![image](https://github.com/user-attachments/assets/82d3d050-d744-4a2f-b015-4d4ac891f790)
 
-If you want to delete existed starter content in project:
+If you want to delete existed StarterContent in project:
 
 > File> New level> Select Default in the New level window
 
@@ -72,7 +72,7 @@ If you want to delete existed starter content in project:
 
 ![Capture23](https://github.com/user-attachments/assets/dfe9ebe7-19aa-4695-99c8-8d12b489a0c1)
 
-Then you can delete the starter content folder without getting stopped by UE with a notification of "Unable to delete level while it is opened"
+Then you can delete the StarterContent folder without getting stopped by UE with a notification of "Unable to delete level while it is opened"
 
 ![Capture3](https://github.com/user-attachments/assets/c5ee51a2-d894-44c7-9227-d556738fb098)
 
