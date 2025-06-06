@@ -1,5 +1,7 @@
 # •✦•Introduction•✦•
 
+![Stellar-Blade-Playstation-55_1445x2](https://github.com/user-attachments/assets/68910b4c-6111-498d-ac6d-047ae884c60d)
+
 Welcome to the Stellar-Blade-Modding-Guide wiki!
 
 This is Stellar Blade Modding Wiki Team. 
