@@ -20,7 +20,10 @@ Create a new project inside the Launcher with following steps:
 
 > Select Template: Blank
 
-![11](https://github.com/user-attachments/assets/48077ad2-88ae-43c5-96ff-5790bff2d36d)
+![Capture](https://github.com/user-attachments/assets/416d0a64-62a5-4366-8995-f080cb3695a2)
+
+![Capture2](https://github.com/user-attachments/assets/12a0a0da-2f6b-4edc-b21f-f2928fa791aa)
+
 
 In Project Setting window: 
 
