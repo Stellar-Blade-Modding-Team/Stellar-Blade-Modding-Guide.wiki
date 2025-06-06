@@ -39,6 +39,7 @@ In Project Setting window:
 Click Create Project and wait for the project to be loaded.
 
 ## Step 3: Project Settings
+
 Once the uproject window is loaded you need to change two settings inside Project Settings.
 
 > Go Edit > Project settings
@@ -63,6 +64,14 @@ Alternatively you can still tog on Allow chunk ID assignment feature in editor p
 
 ![image](https://github.com/user-attachments/assets/82d3d050-d744-4a2f-b015-4d4ac891f790)
 
+If you want to delete existed starter content in project:
+
+> File> New level> Select Default in the New level window
+> File> Open level > Select the created level 
+
+![Capture23](https://github.com/user-attachments/assets/dfe9ebe7-19aa-4695-99c8-8d12b489a0c1)
+
+Then you can delete the starter content folder without getting stopped by UE with a notification of "Unable to delete level while it is opened"
 
 Once done just save and close the setting window. Now you are ready for your Stellar Blade modding journey.
 
