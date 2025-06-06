@@ -72,7 +72,7 @@ If you want to delete existed StarterContent in project:
 
 ![Capture23](https://github.com/user-attachments/assets/dfe9ebe7-19aa-4695-99c8-8d12b489a0c1)
 
-Then you can delete the StarterContent folder without getting stopped by UE with a notification of "Unable to delete level while it is opened"
+Then you can delete the StarterContent folder without getting stopped by UE with a notification of "Unable to delete level while it is opened".
 
 ![Capture3](https://github.com/user-attachments/assets/c5ee51a2-d894-44c7-9227-d556738fb098)
 
