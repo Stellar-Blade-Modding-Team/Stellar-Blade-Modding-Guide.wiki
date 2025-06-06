@@ -75,7 +75,7 @@ Then you can delete the starter content folder without getting stopped by UE wit
 
 ![Capture3](https://github.com/user-attachments/assets/c5ee51a2-d894-44c7-9227-d556738fb098)
 
-Once done just save and close the setting window. Now you are ready for your Stellar Blade modding journey.
+Once done just save and close all setting windows. Now you are ready for your Stellar Blade modding journey.
 
 This is the same workflow game developers use to make Unreal Engine games. You should think as the Mod you gonna create is a small fragment you are adding to the existing game.
 
