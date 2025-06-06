@@ -33,7 +33,8 @@ In Project Setting window:
 
 > Name the project SB.
 
-![Capture](https://github.com/user-attachments/assets/30a9dad8-fd11-4da0-aca9-040f99869ab6)
+![grafik](https://github.com/user-attachments/assets/d9f55052-f288-4a32-820d-06d5556da1c6)
+
 
 
 Click Create Project and wait for the project to be loaded.
