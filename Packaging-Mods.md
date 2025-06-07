@@ -16,7 +16,9 @@ Then you put in a ChunkID which can be anything except the ID the Game already u
 
 Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit Assets" like this:
 
-![grafik](https://github.com/user-attachments/assets/81e9bce8-e4e9-4f36-8ce9-e5dce79cc832)
+![Capture](https://github.com/user-attachments/assets/405b52ea-35fb-4f90-a5bd-27671ece0b76)
+
+Click Save all in PrimaryAssetLabel window.
 
 ### WARNING: You should not have skeleton or physic asset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures and models. If you didn't work on any materials in UE then don't assign it either.
 
