@@ -107,6 +107,9 @@ If a texture isn't located in the same subfolder of the model, It could be a sha
 Click the model.uasset itself in app and find where the texture located in the output window. Example in [Model Preview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#previewing-and-exporting)
 
 # Converting to TGA
+
+Tips: If you only want to modify extracted game textures that were exported as TGA from Fmodel, you can skip this.
+
 Your custom textures or extracted game textures might not comes as TGA format by default. For this we will need to do format convertion to import it to UE later.
 
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can cover that part later.
