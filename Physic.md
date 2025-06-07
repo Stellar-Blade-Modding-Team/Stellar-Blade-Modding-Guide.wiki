@@ -11,6 +11,7 @@ For bone physic alternatively you can install [Kawaii Physics Addon](https://git
 
 
 # Workflow in Blender
+Work in pogress.
 
 # Workflow in UE 
 
@@ -48,3 +49,5 @@ These are the only settings you need to change. Keep in mind for ingame you need
 Make sure you package the animation blueprint with your mod and thats it.
 
 ## Cloth Simulation
+
+Work in pogress.
