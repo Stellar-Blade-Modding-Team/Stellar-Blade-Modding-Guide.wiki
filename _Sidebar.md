@@ -44,5 +44,5 @@
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio#overview)
   - [Workflow](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio#workflow)
 
-• [Editing Uasset](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Editing-Uasset)
+• [Modifying Uasset](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Modifying-Uasset)
   - [Workflow in UassetGUI](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Editing-Uasset#workflow-in-uassetgui)
