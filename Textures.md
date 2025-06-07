@@ -166,7 +166,7 @@ Most in game UI are stored as textures in game files. You can follow the same in
 
 Find the corresponded texture.uasset in Fmodel and export.
 
-![Capture](https://github.com/user-attachments/assets/461df7bf-78bf-4837-9959-8fcf42b99e9e)
+![Capture](https://github.com/user-attachments/assets/2816a0eb-b8af-44a3-addb-1c9576293ad1)
 
 Goes to previous step above for importing to UE.
 
