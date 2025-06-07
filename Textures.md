@@ -164,7 +164,7 @@ Most in game UI are stored as textures in game files. You can follow the same in
 
 ![training-mode](https://github.com/user-attachments/assets/a1125bf3-2ddd-4052-a101-e8d12214cbb2)
 
-Find the corresponded texture.uasset in Fmodel and export.
+Find the corresponded texture.uasset in Fmodel and export > Convert to TGA format
 
 ![Capture](https://github.com/user-attachments/assets/2816a0eb-b8af-44a3-addb-1c9576293ad1)
 
