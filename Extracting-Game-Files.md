@@ -40,11 +40,13 @@ Mapping File Path : Locate it to where the usmap file is stored on your device.
 
 > Click Setting > Model
 
-![Capture4](https://github.com/user-attachments/assets/8460abc8-1cab-435d-a4cd-b2baf5d97622)
+![Capture](https://github.com/user-attachments/assets/1fb055e9-8014-4016-ac05-e027578494ad)
 
 Model Export Directory: make it default or relocate it to where you find it best.
 
 Mesh Format: Recommented to use uemodel as extracted format.
+
+Texture format: TGA
 
 ### Step 4: Update Setting
 
