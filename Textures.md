@@ -1,6 +1,6 @@
 # Overview
 
-Textures plays a big role for in game meshes. It can be from any custom models or some edits with the game texture you try to import back to Stellar Blade. We will cover details of how to covert and import it to UE and map type sorting.
+Textures plays a big role for in game meshes. It can be from any custom models or some edits with the game texture you try to import back to Stellar Blade. It's also for in game UI mods since most UI and background papers are basically textures. We will cover details of how to covert and import it to UE and map type sorting.
 
 # Texture Types 
 
@@ -156,4 +156,24 @@ Simply drag your renamed custom texture and drop in UE and manually change the s
 
 At last don't forget to save in UE.
 
+## For in game UI
+
+Most in game UI are stored as textures in game files. You can follow the same instruction above when trying to replace it. Just make sure you found the texture.uasset in the right filepath and import it to UE.
+
+> *example Keylcon_DualSense_Gamepad_FaceButtom_Top
+
+![training-mode](https://github.com/user-attachments/assets/a1125bf3-2ddd-4052-a101-e8d12214cbb2)
+
+Find the corresponded texture.uasset in Fmodel and export.
+
+![Capture](https://github.com/user-attachments/assets/461df7bf-78bf-4837-9959-8fcf42b99e9e)
+
+Goes to previous step above for import to UE.
+
 Next we will move on to the step of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+
+
+
+
+
+
