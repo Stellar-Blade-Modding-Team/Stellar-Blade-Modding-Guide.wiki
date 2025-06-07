@@ -168,7 +168,7 @@ Find the corresponded texture.uasset in Fmodel and export.
 
 ![Capture](https://github.com/user-attachments/assets/461df7bf-78bf-4837-9959-8fcf42b99e9e)
 
-Goes to previous step above for import to UE.
+Goes to previous step above for importing to UE.
 
 Next we will move on to the step of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
