@@ -108,9 +108,7 @@ Click the model.uasset itself in app and find where the texture located in the o
 
 # Converting to TGA
 
--_Tips: If you only want to import modified game textures that were exported as TGA from Fmodel, you can skip this._
-
-Your custom textures or extracted game textures might not comes as TGA format by default. For this we will need to do format convertion to import it to UE later.
+Your custom textures or extracted game textures might not comes as TGA format by default. For this we will need to do format conversion to import it to UE later.
 
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can cover that part later.
 
