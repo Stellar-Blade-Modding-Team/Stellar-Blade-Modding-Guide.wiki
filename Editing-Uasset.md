@@ -3,4 +3,4 @@ In this document we will be scripting how to modify modify values and paths with
 You will need to use [UassetGUI](https://github.com/atenfyr/UAssetGUI) for Uasset editing.
 
 
-# Workflow in UassetGui:
+# Workflow in UassetGUI:
