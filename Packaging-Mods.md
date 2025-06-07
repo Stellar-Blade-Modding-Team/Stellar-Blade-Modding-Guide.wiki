@@ -8,10 +8,9 @@ By creating PrimaryAssetLabel and assign chunk id with it, we don't need to assi
 To turn your assets inside UE into a mod (.utoc.ucas.pak), first you need to create an DataAsset and choose PrimaryAssetLabel from the list.
 You can create it in the folder where your model is for easier review, but technically it can be anywhere you want.
 
-> Right click on the main output window> Miscellaneous> Date Asset >PrimaryAssetLabel
+> Click Add/Import> Miscellaneous> Date Asset >PrimaryAssetLabel
 
-![grafik](https://github.com/user-attachments/assets/4d3b7abb-62ff-4017-8ae1-613fe96837c6)
-
+![image](https://github.com/user-attachments/assets/307df278-9217-45da-b0ae-23e80d63c5c9)
 
 Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID: 96
 
