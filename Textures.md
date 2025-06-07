@@ -168,7 +168,7 @@ Find the corresponded texture.uasset in Fmodel and export > Convert to TGA forma
 
 ![Capture](https://github.com/user-attachments/assets/2816a0eb-b8af-44a3-addb-1c9576293ad1)
 
-Goes to previous step above for importing to UE.
+Goes to previous step above for texture editing and importing to UE.
 
 Next we will move on to the step of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
