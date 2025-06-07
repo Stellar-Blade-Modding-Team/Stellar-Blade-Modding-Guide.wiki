@@ -7,6 +7,8 @@ By creating PrimaryAssetLabel and assign chunk id with it, we don't need to assi
 
 To turn your assets inside UE into a mod (.utoc.ucas.pak), first you need to create an DataAsset and choose PrimaryAssetLabel from the list.
 
+> Right click on the main output window> Miscellaneous> Date Asset >PrimaryAssetLabel
+
 ![grafik](https://github.com/user-attachments/assets/4d3b7abb-62ff-4017-8ae1-613fe96837c6)
 
 
