@@ -6,6 +6,7 @@ You might already know Generating Chunk feature by assign chunk ID on each asset
 By creating PrimaryAssetLabel and assign chunk id with it, we don't need to assign chunk ID manually on each imported contents anymore.
 
 To turn your assets inside UE into a mod (.utoc.ucas.pak), first you need to create an DataAsset and choose PrimaryAssetLabel from the list.
+You can create it in the folder where your model is.
 
 > Right click on the main output window> Miscellaneous> Date Asset >PrimaryAssetLabel
 
