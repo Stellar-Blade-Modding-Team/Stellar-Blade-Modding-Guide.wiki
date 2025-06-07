@@ -26,7 +26,7 @@ Then go to File> Packaging Project> Windows, choose an output folder and it will
 ![grafik](https://github.com/user-attachments/assets/1fd82485-d856-4bd6-842a-3621eca6f02f)
 
 
-Click "Save All"  in your uproject after all sets up to applied the changes before packaging.
+Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
 
 
 
