@@ -188,7 +188,7 @@ On fmodel screen, we first check what texture is it, D for diffuse, N for normal
 
 ![UE_BaseColor](https://github.com/user-attachments/assets/f8d17a94-0edf-449e-bad0-3f730518afd4)
 
-Basecolor map use DXT1 with or without sRGB.
+Base color map use DXT1 with or without sRGB.
 
 ### • Normal map
 
