@@ -270,9 +270,9 @@ If done correctly your bones should be inverted back in-game.
 In the Pause Menu some bones may be flipped, around, most notably Dm-R-Breast-Point. 
 A method of correcting this effect when the game is now paused has been figured out.
 
-1. Open up the EventGraph in your Animation Blueprint and find Event Blueprint Update Animation, if you cannot find it you can create it by typing for it by right clicking the empty graph and searching for it.
-
 ![Capture](https://github.com/user-attachments/assets/e8e84830-e40c-4728-bb1b-8af275e5f4a3)
+
+1. Open up the EventGraph in your Animation Blueprint and find Event Blueprint Update Animation, if you cannot find it you can create it by typing for it by right clicking the empty graph and searching for it.
 
 2. Right Click the empty graph and type Is Game Paused, create the node.
 
