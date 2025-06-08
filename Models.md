@@ -198,7 +198,7 @@ If we're making a custom outfit, we don't really need the animation blueprint th
 
 This is where we can use our own Animation Blueprint in the process to correct some errors that are currently happening with the Stellar Blade Pipeline.
 
-### Step 1: Create Animation Blueprint
+### • Step 1: Create Animation Blueprint
 
 Creating a Custom Post Process Animation Blueprint to Flip our Bones.
 
@@ -216,7 +216,7 @@ Double click on your Skeleton Mesh.
 
 ![Capture](https://github.com/user-attachments/assets/e9fc5e8b-fd14-4c8b-bf91-ab33b7ae704e)
 
-### Step 2: AnimBP Workflow
+### • Step 2: AnimBP Workflow
 
 ![Capture](https://github.com/user-attachments/assets/4fc90eea-b31a-448b-97f1-25dabea13e05)
 
@@ -265,7 +265,7 @@ Click Save all.
 
 If done correctly your bones should be inverted back in-game.
 
-### Step 3: Fixing The Bones For the Pause Menu 
+### • Step 3: Fixing The Bones For the Pause Menu 
 
 In the Pause Menu some bones may be flipped, around, most notably Dm-R-Breast-Point. 
 A method of correcting this effect when the game is now paused has been figured out.
