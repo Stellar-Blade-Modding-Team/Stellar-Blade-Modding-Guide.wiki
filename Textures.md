@@ -177,6 +177,8 @@ Simply drag your renamed custom texture and drop in UE and manually change the s
 
 At last don't forget to save in UE.
 
+## Texture Import Setting
+
 Fmodel are informative, explain a bit where to look to know what parameters to set in UE, and UE screens are where those parameters are
 so on fmodel screen, we first check what texture is it, D for diffuse, N for normal etc... then we check what format compression it uses. Once imported we have to match settings.
 
