@@ -177,6 +177,35 @@ Simply drag your renamed custom texture and drop in UE and manually change the s
 
 At last don't forget to save in UE.
 
+Fmodel are informative, explain a bit where to look to know what parameters to set in UE, and UE screens are where those parameters are
+so on fmodel screen, we first check what texture is it, D for diffuse, N for normal etc... then we check what format compression it uses. Once imported we have to match settings.
+
+Normal map:
+
+![Normal](https://github.com/user-attachments/assets/5b0a70f6-b600-4acb-9622-739f1390b597)
+
+![UE_Normals](https://github.com/user-attachments/assets/1fbdf7a3-100b-4cdd-a497-be0344047e94)
+
+normal maps will use DXT5 compression (which is automatically not sRGB), base color and mask will use DXT1 with or withotu sRGB
+
+Basecolor map:
+
+![Diffuse](https://github.com/user-attachments/assets/5f22b9c7-73cf-46c7-9f66-f9a94e15b4ea)
+
+![UE_BaseColor](https://github.com/user-attachments/assets/f8d17a94-0edf-449e-bad0-3f730518afd4)
+
+ORM map:
+
+![ORM](https://github.com/user-attachments/assets/fe9f2107-ad98-4519-8ac8-a35cc7cda0db)
+
+![UE_ORMMask](https://github.com/user-attachments/assets/3b70d3e8-b4eb-4c98-8e20-3e0050239192)
+
+Mask:
+
+![Mask](https://github.com/user-attachments/assets/7407623f-b82c-4238-a8f4-1a33c684cc16)
+
+Devs didn't used other more optimized compression type for mask, the Mask uses to the default UE one. 
+
 ## For in game UI
 
 Some in game UI are stored as textures in game files. You can follow the same instruction above when trying to replace it. Just make sure you found the texture.uasset in the right filepath and import it to UE.
