@@ -89,6 +89,8 @@ A- grey thing
 ### M map 
 > *Suffix example CH_W_Sword_02_M
 
+Blue channel for metalic.
+
 ### Mask map 
 > *Suffix example CH_W_Sword_02_Mask
 
