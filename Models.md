@@ -133,6 +133,11 @@ Alternatively you can also find the correct material name in blender when you in
 
 ![Capture2](https://github.com/user-attachments/assets/415acac9-a530-494b-a27b-45a6b0fb3865)
 
+The best way is still inspecting from model.uasset so you wont miss any materials that might store in other ID's filepath.
+
+> Ctrl+F >Type MI_ and search
+
+![Capture](https://github.com/user-attachments/assets/0d76fdf9-9eb7-4d7f-818e-2d9ef643c40d)
 
 Example for inspecting material instance : 
 
