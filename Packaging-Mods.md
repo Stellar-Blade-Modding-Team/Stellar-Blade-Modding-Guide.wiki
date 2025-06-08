@@ -20,7 +20,7 @@ Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit A
 
 Click Save all in PrimaryAssetLabel window.
 
-### WARNING: You should not have skeleton or physic asset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures and models. If you didn't work on any materials in UE then don't assign it either.
+### WARNING: You should not have skeleton or physic asset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures and models. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then delete the physic asset.
 
 Then go to File> Packaging Project> Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
 
