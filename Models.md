@@ -245,6 +245,8 @@ Rename the created ABP to what the game has for your model.
 
 8. Make a copy of the Transform (Modify) Bone node and change the Bone To Modify for the other remaining bones in the list.
 
+Click Save all.
+
 If done correctly your bones should be inverted back in-game.
 
 ### Fixing The Bones For the Pause Menu - 06/02/2025 (by [koenji](https://github.com/koenjicode))
@@ -267,6 +269,8 @@ A method of correcting this effect when the game is now paused has been figured 
 The goal is to make it toggle between 0 or 1 (No Flip or Flip) depending on if the game is paused.
 If your Select Node says Index set False to be 1.0 and keep True to be 0.0.
 However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
+
+Click Save all.
 
 If done correctly, the problematic bones that fix themselves in the character select screen will not be flipped when the game is not paused, and be flipped when the game is paused.
 
