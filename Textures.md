@@ -29,7 +29,7 @@ It is used to add details without using more polygons. This type of map often ha
 
 Game used multiple layered mask that contents different type of maps in it's RGBA layers.
 
-Red channel for ambient occliusion, green for roughness, and blue for metallic
+Red channel for ambient occliusion, green channel for roughness, and blue channel for metallic.
 
 ### Emissive Map
 > *Suffix example EVE_Costume_Temp_Inner_Suit_E
@@ -53,8 +53,6 @@ It uses alpha to define the areas but not the colors. Make it black in all chann
 > *Suffix example CH_P_EVE_Head_ORSS
 
 O = AO R = Roughness S = Specular S = Subsurface Scattering (SSS)
-
-Red- AO G- SSS Blue- Roughness Alpha- grey look
 
 Red channel for Ambient Occlusion, Green channel for Roughness, Blue channel for Specular and Alpha channel for Subsurface Scattering.
 
