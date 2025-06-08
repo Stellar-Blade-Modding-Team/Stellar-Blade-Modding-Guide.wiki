@@ -127,7 +127,7 @@ This contents skeleton name and filepath information. Rename your skeleton in UE
 
 ### Inspect Materials info
 
-If you are not doing any material instance related edits, move the imported material assets that came with into Materials folder in UE. Material name in UE should match with what you see in Fmodel. Rename your materials to the correct one in UE if names are miss-matched.
+If you are not doing any material instance related edits, move the imported material assets that came with into Materials folder in UE. Material name in UE should match with what you see in Fmodel. Rename your materials to the correct one in UE if names are miss-matched. Move it to the right filepath.
 
 The best way is still inspecting from model.uasset so you wont miss any materials that might store in other ID's filepath.
 
