@@ -27,7 +27,7 @@ It is used to add details without using more polygons. This type of map often ha
 
 Game used multiple layered mask that contents different type of maps in it's RGBA layers.
 
-Red is AO, Blue is specular, Green Metalic
+Red channel for ambient occliusion, green for roughness, and blue for metallic
 
 ### Emissive Map
 > *Suffix example EVE_Costume_Temp_Inner_Suit_E
