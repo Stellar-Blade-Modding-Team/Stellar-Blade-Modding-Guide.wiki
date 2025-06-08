@@ -103,7 +103,7 @@ Keep in mind that if its your first time import Fbx in UE there won't be any exi
 
 >  Click "Import All"
 
-There should be your model, a skeleton asset and materials which been generated in UE. There will also be physic asset if you clicked yes on physic asset import.
+There should be your model(skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
 
 In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE. You can inspect the skeleton details and the correct filepath for it with Fmodel .
 
@@ -121,7 +121,7 @@ You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skele
 
 This contents skeleton name and filepath information. Rename your skeleton in UE to what been said there and move it to it's correct folder.
 
-If you are not doing any material instance related edits, move the imported material asset that came with into Materials folders. You can review what the material name is and it's filepath with Fmodel by inspecting the output window when located to "Materials" folder. 
+If you are not doing any material instance related edits, move the imported material assets that came with into Materials folders. You can review what the material name is and it's filepath with Fmodel by inspecting the output window when located to "Materials" folder. 
 
 >  *Example for CH_P_EVE_09
 
