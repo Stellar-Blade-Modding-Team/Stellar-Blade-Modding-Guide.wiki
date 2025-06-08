@@ -97,7 +97,7 @@ Red = opacity mask (full black and white values, no grey/semi-transparent), Gree
 ### M map 
 > *Suffix example CH_W_Sword_02_M
 
-Blue channel for metalic.
+Similar to ORM map with Red channel = Ambient Occlusion ? (TBD), Green = Roughness and Blue = Metallic
 
 ### Mask map 
 > *Suffix example CH_W_Sword_02_Mask
