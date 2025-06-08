@@ -13,9 +13,9 @@ In this part we will be mainly scripting description of different types of chara
 
 > *Suffix example CH_P_EVE_09_Skin_D
 
-_A has alpha channel as opacity.
-
 It's often been used for diffuse map. This type of texture is what you can directly know if it's for which models from the preview of it such as skins and suits.
+
+There are multiples ways to name base color texture in this game, A can stand for Albedo, looks like devs didn't agree each other on how to name base color texture since we have _A and _D
 
 ### Normal Map
 > *Suffix example EVE_Costume_Temp_Inner_Skin_N
