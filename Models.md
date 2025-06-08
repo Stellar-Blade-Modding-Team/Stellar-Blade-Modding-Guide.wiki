@@ -117,7 +117,7 @@ Click on the model.uasset and click on objectpath under "ObjectName": "SkeletalM
 
 ![Capture2](https://github.com/user-attachments/assets/12bda5df-c0d8-40d1-af55-3abfc976d680)
 
-In new opened page find "ObjectName": "SkeletalMesh'CH_P_EVE_09'"
+In new opened page find  "ObjectName": "Skeleton'CH_P_EVE_01_Skeleton'"
 
 You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skeleton.101". 
 
