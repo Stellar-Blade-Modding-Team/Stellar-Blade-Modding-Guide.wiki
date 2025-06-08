@@ -216,6 +216,8 @@ Double click on your Skeleton Mesh.
 
 2. Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
 
+![Capture](https://github.com/user-attachments/assets/9e776ec2-161b-48c2-ae4e-2cfa1f6d5f63)
+
 3. Drag off of your Input Pose and type Local To Component.
 
 4. Type in Transform and select Transform (Modify) Bone.
