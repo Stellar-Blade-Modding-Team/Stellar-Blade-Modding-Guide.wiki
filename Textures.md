@@ -89,6 +89,11 @@ A- grey thing
 ### M map 
 > *Suffix example CH_W_Sword_02_M
 
+### Mask map 
+> *Suffix example CH_W_Sword_02_Mask
+
+For weapon vfx.
+
 Notes: More to be added.
 
 # Previewing and Exporting
