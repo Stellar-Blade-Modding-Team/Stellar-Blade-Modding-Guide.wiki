@@ -17,14 +17,14 @@ Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit A
 
 Click Save all in PrimaryAssetLabel window.
 
-### WARNING: You should not have skeleton or physic asset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then delete the physic asset.
+### WARNING: You should not have Skeleton or PhysicsAsset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset.
 
 Right click on your modified asset> Assign Action> Assign chunk ID> set a number that's the same as in your PrimaryAssetLabel> Save all
 
 ![Capture1](https://github.com/user-attachments/assets/cc12f4be-2355-46e0-83a9-5ba7e7d1f414)
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
 
-Don't assign Chunk ID with physic asset or skeleton only your model and textures. If you haven't modified material assets then don't assign it either.
+Don't assign Chunk ID with PhysicsAsset or Skeleton but your model and textures. If you haven't modified material assets then don't assign it either.
 
 Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
 
