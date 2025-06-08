@@ -29,6 +29,10 @@ Then go to File> Packaging Project> Windows, choose an output folder and it will
 
 Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
 
+Right click on your moidified asset> Assign Action > Assign chunk ID> set a number that's the same as in your PrimaryAssetLabel> Save all
+
+
+
 
 
 To automate this process of packaging and [installing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods), you can use [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade), a batch script that after setting up with all the paths will Pack>Rename>Move>optionally zip and launch the game. Upon your experimenting and editing, You can save the changed results in the Engine, run the batch and wait for the Game to boot up.
