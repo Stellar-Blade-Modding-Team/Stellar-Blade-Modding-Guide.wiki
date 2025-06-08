@@ -182,7 +182,7 @@ At last don't forget to save in UE.
 Fmodel are informative, explain a bit where to look to know what parameters to set in UE, and UE screens are where those parameters are.
 On fmodel screen, we first check what texture is it, D for diffuse, N for normal etc... then we check what format compression it uses. Once imported we have to match settings in UE.
 
-### • Basecolor map
+### • Base Color map
 
 ![Diffuse](https://github.com/user-attachments/assets/5f22b9c7-73cf-46c7-9f66-f9a94e15b4ea)
 
