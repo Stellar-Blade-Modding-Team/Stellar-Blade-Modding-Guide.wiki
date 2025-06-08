@@ -179,8 +179,8 @@ At last don't forget to save in UE.
 
 ## Texture Import Setting
 
-Fmodel are informative, explain a bit where to look to know what parameters to set in UE, and UE screens are where those parameters are
-so on fmodel screen, we first check what texture is it, D for diffuse, N for normal etc... then we check what format compression it uses. Once imported we have to match settings.
+Fmodel are informative, explain a bit where to look to know what parameters to set in UE, and UE screens are where those parameters are.
+On fmodel screen, we first check what texture is it, D for diffuse, N for normal etc... then we check what format compression it uses. Once imported we have to match settings in UE.
 
 ### • Normal map
 
@@ -188,13 +188,15 @@ so on fmodel screen, we first check what texture is it, D for diffuse, N for nor
 
 ![UE_Normals](https://github.com/user-attachments/assets/1fbdf7a3-100b-4cdd-a497-be0344047e94)
 
-Normal maps will use DXT5 compression (which is automatically not sRGB), base color and mask will use DXT1 with or withotu sRGB
+Normal maps will use DXT5 compression (which is automatically not sRGB). 
 
 ### • Basecolor map
 
 ![Diffuse](https://github.com/user-attachments/assets/5f22b9c7-73cf-46c7-9f66-f9a94e15b4ea)
 
 ![UE_BaseColor](https://github.com/user-attachments/assets/f8d17a94-0edf-449e-bad0-3f730518afd4)
+
+Base color  use DXT1 with or without sRGB.
 
 ### • ORM map
 
@@ -206,7 +208,7 @@ Normal maps will use DXT5 compression (which is automatically not sRGB), base co
 
 ![Mask](https://github.com/user-attachments/assets/7407623f-b82c-4238-a8f4-1a33c684cc16)
 
-Devs didn't used other more optimized compression type for mask, the Mask uses to the default UE one. 
+Mask use DXT1 with or without sRGB.
 
 ## For in game UI
 
