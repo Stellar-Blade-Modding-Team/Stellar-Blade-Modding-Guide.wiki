@@ -135,7 +135,7 @@ The best way is still inspecting from model.uasset so you wont miss any material
 
 ![Capture](https://github.com/user-attachments/assets/0d76fdf9-9eb7-4d7f-818e-2d9ef643c40d)
 
-You can also review the material name and it's filepath with Fmodel by inspecting the output window after you navigated to "Materials" folder in Fmodel. But some model might not have all the materials stored in the same filepath.
+You can also review the material name and it's filepath with Fmodel by inspecting the output window after you navigated to "Materials" folder in Fmodel. But some model might not have all the materials stored in the same filepath. So keep in mind this might not be the best way to find filepath if some materials are located in other ID's folder.
 
 >  *Example for CH_P_EVE_09
 
