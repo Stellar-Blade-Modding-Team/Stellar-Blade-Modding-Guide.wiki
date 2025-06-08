@@ -29,8 +29,10 @@ Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team
 
 [Heuwu 말차빙수](https://github.com/StellarBladeModding)
 
-Addtional Credits to our server member for their bugg solution researches :🥇 
+Addtional Credits to our server member for their bugg solution researches and useful info delivers :🥇 
 
-@Insider
+**Insider**
+
+**Minervha**
 
 More to be added.
