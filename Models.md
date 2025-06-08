@@ -208,7 +208,7 @@ Rename the created ABP to what the game has for your model.
 
 Double click on your Skeleton Mesh. 
 
-> Find Skeleton Mesh In properties> Post Process Animation BluePrint >Select your created ABP> Save All
+> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your created ABP> Save All
 
 ![Capture](https://github.com/user-attachments/assets/e9fc5e8b-fd14-4c8b-bf91-ab33b7ae704e)
 
