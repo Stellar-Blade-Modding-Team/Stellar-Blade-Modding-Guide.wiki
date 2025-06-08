@@ -52,7 +52,7 @@ Don't assign Chunk ID with PhysicsAsset or Skeleton but your model(Skeleton Mesh
 
 > PhysicAsset(yellow): Don't assign
 
-> Material(ball shaped objects in UE):Assign only if modified.
+> Material(ball shaped objects in UE): Assign only if modified.
 
 Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
 
