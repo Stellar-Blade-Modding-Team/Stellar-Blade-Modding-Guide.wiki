@@ -204,7 +204,7 @@ Base color  use DXT1 with or without sRGB.
 
 ![UE_ORMMask](https://github.com/user-attachments/assets/3b70d3e8-b4eb-4c98-8e20-3e0050239192)
 
-ORM map use DXT5 withoutsRGB.
+ORM map use DXT5 without sRGB.
 
 ### • Mask
 
