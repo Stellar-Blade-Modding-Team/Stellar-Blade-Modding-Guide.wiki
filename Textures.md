@@ -204,7 +204,7 @@ Normal maps will use DXT5 compression (which is automatically not sRGB).
 
 ![UE_ORMMask](https://github.com/user-attachments/assets/3b70d3e8-b4eb-4c98-8e20-3e0050239192)
 
-ORM map use DXT5 compression without sRGB.
+ORM map use DXT1 compression without sRGB.
 
 ### • Mask
 
