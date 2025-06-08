@@ -202,7 +202,7 @@ This is where we can use our own Animation Blueprint in the process to correct s
 
 Creating a Custom Post Process Animation Blueprint to Flip our Bones.
 
-1. Right Click your Custom Outfit Mesh and create a new Animation Blueprint, alternatively you can Right Click in your Content Browser, then go to Animation > Animation Blueprint and then select the SB Skeleton.
+1. Right Click your Model(Skeleton Mesh) and create a new Animation Blueprint, alternatively you can Right Click in your Content Browser, then go to Animation > Animation Blueprint and then select the SB Skeleton.
 
 Rename the created ABP to what the game has for your model.
 
