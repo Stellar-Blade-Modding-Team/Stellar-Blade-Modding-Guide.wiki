@@ -188,7 +188,7 @@ Normal map:
 
 ![UE_Normals](https://github.com/user-attachments/assets/1fbdf7a3-100b-4cdd-a497-be0344047e94)
 
-normal maps will use DXT5 compression (which is automatically not sRGB), base color and mask will use DXT1 with or withotu sRGB
+Normal maps will use DXT5 compression (which is automatically not sRGB), base color and mask will use DXT1 with or withotu sRGB
 
 Basecolor map:
 
