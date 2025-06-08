@@ -188,7 +188,7 @@ On fmodel screen, we first check what texture is it, D for diffuse, N for normal
 
 ![UE_BaseColor](https://github.com/user-attachments/assets/f8d17a94-0edf-449e-bad0-3f730518afd4)
 
-Base color map use DXT1 with or without sRGB.
+Base color map use DXT1 compression with or without sRGB.
 
 ### • Normal map
 
@@ -204,13 +204,13 @@ Normal maps will use DXT5 compression (which is automatically not sRGB).
 
 ![UE_ORMMask](https://github.com/user-attachments/assets/3b70d3e8-b4eb-4c98-8e20-3e0050239192)
 
-ORM map use DXT5 without sRGB.
+ORM map use DXT5 compression without sRGB.
 
 ### • Mask
 
 ![Mask](https://github.com/user-attachments/assets/7407623f-b82c-4238-a8f4-1a33c684cc16)
 
-Mask use DXT1 with or without sRGB.
+Mask use DXT1 compression with or without sRGB.
 
 ## For in game UI
 
