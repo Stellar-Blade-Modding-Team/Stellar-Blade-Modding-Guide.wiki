@@ -214,9 +214,9 @@ Double click on your Skeleton Mesh.
 
 ![Capture](https://github.com/user-attachments/assets/e9fc5e8b-fd14-4c8b-bf91-ab33b7ae704e)
 
-2. Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
+2. Double Click AnimBP. Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
 
-![Capture](https://github.com/user-attachments/assets/9e776ec2-161b-48c2-ae4e-2cfa1f6d5f63)
+![Capture](https://github.com/user-attachments/assets/79670783-676d-4f7e-a13b-2a5c20c6ebac)
 
 3. Drag off of your Input Pose and type Local To Component.
 
