@@ -161,7 +161,7 @@ You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P
 ![Capture5](https://github.com/user-attachments/assets/01fde17f-3a96-4430-be4d-6dd37a6cd887)
 
 
-Inspect any possible spelling errors or naming mistakes for everything in UE before you continue. 
+Inspect any possible spelling errors on names or filepath mistakes for everything in UE before you continue. 
 
 Click "Save All" once done.
 
