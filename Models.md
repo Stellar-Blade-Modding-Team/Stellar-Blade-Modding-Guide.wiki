@@ -198,6 +198,8 @@ If we're making a custom outfit, we don't really need the animation blueprint th
 
 This is where we can use our own Animation Blueprint in the process to correct some errors that are currently happening with the Stellar Blade Pipeline.
 
+### Step 1: Create Animation Blueprint
+
 Creating a Custom Post Process Animation Blueprint to Flip our Bones.
 
 1. Right Click your Custom Outfit Mesh and create a new Animation Blueprint, alternatively you can Right Click in your Content Browser, then go to Animation > Animation Blueprint and then select the SB Skeleton.
@@ -214,19 +216,21 @@ Double click on your Skeleton Mesh.
 
 ![Capture](https://github.com/user-attachments/assets/e9fc5e8b-fd14-4c8b-bf91-ab33b7ae704e)
 
-2. Double Click AnimBP. Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
+### Step 2: AnimBP Workflow
 
 ![Capture](https://github.com/user-attachments/assets/4fc90eea-b31a-448b-97f1-25dabea13e05)
 
-3. Drag off of your Input Pose and type Local To Component.
+1. Double Click AnimBP. Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
 
-4. Type in Transform and select Transform (Modify) Bone.
+2. Drag off of your Input Pose and type Local To Component.
 
-5. In the Details Panel on the right update Scale Mode to Add To Existing.
+3. Type in Transform and select Transform (Modify) Bone.
 
-6. In the Transform (Modify) Bone node itself, update the Scale to be -1.0, -1.0, -1.0.
+4. In the Details Panel on the right update Scale Mode to Add To Existing.
 
-7. In the details panel for the Bone To Modify add the first bone that is present on this list:
+5. In the Transform (Modify) Bone node itself, update the Scale to be -1.0, -1.0, -1.0.
+
+6. In the details panel for the Bone To Modify add the first bone that is present on this list:
 > Ab-L-AX1
 
 > Ab-L-AX2
@@ -253,7 +257,7 @@ Double click on your Skeleton Mesh.
 
 > Dm-R-Trape
 
-8. Make a copy of the Transform (Modify) Bone node and change the Bone To Modify for the other remaining bones in the list.
+7. Make a copy of the Transform (Modify) Bone node and change the Bone To Modify for the other remaining bones in the list.
 
 ![Capture3](https://github.com/user-attachments/assets/0b94dedf-2e32-499e-8efe-79b0c32a8cff)
 
