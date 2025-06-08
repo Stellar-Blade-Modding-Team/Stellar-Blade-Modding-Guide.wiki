@@ -23,6 +23,7 @@ There are multiples ways to name base color texture in this game, A can stand fo
 > *Suffix example EVE_Costume_Temp_Inner_Skin_N
 
 It is used to add details on model without using more polygons. This type of map often has a preview of purple.
+It often uses only red and green channel, the blue one isn't used, it's fully white (so 100% blue)
 
 ### ORM Map
 > *Suffix example EVE_Costume_Temp_Inner_Suit_ORM
