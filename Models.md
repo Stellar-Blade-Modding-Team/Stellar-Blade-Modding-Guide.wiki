@@ -204,7 +204,7 @@ Creating a Custom Post Process Animation Blueprint to Flip our Bones.
 
 Rename the created ABP to what the game has for your model.
 
-![452615562-307df278-9217-45da-b0ae-23e80d63c5c9](https://github.com/user-attachments/assets/7b172125-e526-408a-b90d-ec28a39fffe6)
+![Capture](https://github.com/user-attachments/assets/e5110a3b-6c64-41a8-81a4-bdf5f9b2d3a2)
 
 2. Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
 
