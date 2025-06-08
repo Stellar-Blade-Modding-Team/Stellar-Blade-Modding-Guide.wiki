@@ -60,8 +60,12 @@ Red channel for Ambient Occlusion, Green channel for Roughness, Blue channel for
 ### SSSAO Map
 > *Suffix example Tex_P_EVE_Head_SSSAO
 
+R = Ambient Occlusion, G = Subsurface Scattering and Blue = unknown yet
+
 ### SSS Map
 > *Suffix example Tex_P_EVE_Teeth_SSS
+
+Probably Subsurface Scattering mask.
 
 ### Specular Map
 > *Suffix example Tex_P_EVE_RE_Head_S
