@@ -89,7 +89,7 @@ Opacity map. Only full black or full white values, cannot be grey/semi-transpare
 ### CH_HR Map
 > *Suffix example CH_HR_Ponytail
 
-This is note a type of map, but "CH" for character, "HR" for hair, so it's really specific to hairsThere are many texture without label for specific materials.
+This is note a type of map, but "CH" for character, "HR" for hair, so it's really specific to hairs. There are many texture without label for specific materials.
 
 Red = opacity mask (full black and white values, no grey/semi-transparent), Green and Blue probably for color variation (still TBD) and Alpha channel for opacity (can be semi-transparent) 
 
