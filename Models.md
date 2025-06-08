@@ -265,7 +265,7 @@ Click Save all.
 
 If done correctly your bones should be inverted back in-game.
 
-### Fixing The Bones For the Pause Menu - 06/02/2025 (by [koenji](https://github.com/koenjicode))
+### Step 3: Fixing The Bones For the Pause Menu 
 
 In the Pause Menu some bones may be flipped, around, most notably Dm-R-Breast-Point. 
 A method of correcting this effect when the game is now paused has been figured out.
