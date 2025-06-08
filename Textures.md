@@ -54,7 +54,7 @@ It uses alpha to define the areas but not the colors. Make it black in all chann
 
 O = AO R = Roughness S = Specular S = Subsurface Scattering (SSS)
 
-Red- AO G- SSS Blue- Roughness Alpha- grey thing -
+Red- AO G- SSS Blue- Roughness Alpha- grey look
 
 Red channel for Ambient Occlusion, Green channel for Roughness, Blue channel for Specular and Alpha channel for Subsurface Scattering.
 
