@@ -109,7 +109,7 @@ There should be your model(skeleton mesh), a skeleton asset and materials which 
 
 ### Inspect Skeleton info
 
-In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE. You can inspect the skeleton details and the correct filepath for it with Fmodel .
+In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE. You can inspect the skeleton details and the correct filepath for it with Fmodel . Rename your Skeleton to the correct one in UE if names are miss-matched. Move it to the right filepath.
 
 >  *Example for CH_P_EVE_09
 
