@@ -21,6 +21,17 @@ Click "Save all" in PrimaryAssetLabel window.
 
 ### WARNING: You should not have Skeleton or PhysicsAsset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset.
 
+> Skeleton Mesh(purple) : Assign
+
+> Skeleton(blue): Don't assign
+
+> Textures(red): Assign
+
+> AnimeBP(orange): Assign
+
+> PhysicAsset(yellow): Don't assign
+
+
 ## Step 2: Assign to Chunk
 
 Right click on your modified asset> Assign Action> Assign chunk ID> set a number that's the same as in your PrimaryAssetLabel> Save all
@@ -29,6 +40,16 @@ Right click on your modified asset> Assign Action> Assign chunk ID> set a number
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
 
 Don't assign Chunk ID with PhysicsAsset or Skeleton but your model(Skeleton Mesh) and textures. If you haven't modified material assets then don't assign it either.
+
+> Skeleton Mesh(purple) : Assign
+
+> Skeleton(blue): Don't assign
+
+> Textures(red): Assign
+
+> AnimeBP(orange): Assign
+
+> PhysicAsset(yellow): Don't assign
 
 Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
 
