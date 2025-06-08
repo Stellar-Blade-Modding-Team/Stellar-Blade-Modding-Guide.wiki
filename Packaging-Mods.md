@@ -46,7 +46,7 @@ Don't assign Chunk ID with PhysicsAsset or Skeleton but your model(Skeleton Mesh
 
 > Skeleton(blue): Don't assign
 
-> Textures(red): Assign
+> Textures(red): No need to assign if already added in PrimaryAssetLabel.
 
 > AnimBP(orange): No need to assign if already added in PrimaryAssetLabel.
 
