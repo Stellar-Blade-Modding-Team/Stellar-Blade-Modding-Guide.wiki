@@ -99,7 +99,7 @@ Keep the import setting window as what the image showed below:
 
 ![image22](https://github.com/user-attachments/assets/fb55ab50-8f39-496a-9b5c-3590844ea5f3)
 
-Keep in mind that if its your first time import Fbx in UE there won't be any existed skeleton in the option to assign because you first need a mesh in unreal for the skeleton to be generated. You can continue without skeleton in option menu for first time.
+Keep in mind that if its your first time import Fbx in UE there won't be any existed skeleton in the option to assign because you first need a mesh in unreal for the skeleton to be generated. You can continue without skeleton in option menu for the first time.
 
 >  Click "Import All"
 
