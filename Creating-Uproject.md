@@ -75,6 +75,10 @@ Then you can delete the StarterContent folder without getting stopped by UE with
 
 ![Capture3](https://github.com/user-attachments/assets/c5ee51a2-d894-44c7-9227-d556738fb098)
 
+> Now go Edit> Plugins and type in VR in searchbar> Disable Steam VR and Oculus VR
+
+![Capture](https://github.com/user-attachments/assets/093301b8-3c01-427f-837d-b22dbca048bb)
+
 Once done just save and close all setting windows. Now you are ready for your Stellar Blade modding journey.
 
 This is the same workflow game developers use to make Unreal Engine games. You should think as the Mod you gonna create is a small fragment you are adding to the existing game.
