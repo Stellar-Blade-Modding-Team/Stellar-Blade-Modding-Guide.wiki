@@ -19,7 +19,7 @@ Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit A
 
 Click "Save all" in PrimaryAssetLabel window.
 
-### WARNING: You should not have Skeleton or PhysicsAsset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset.
+### WARNING: You should not have Skeleton or PhysicsAsset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset or leave it be.
 
 > Skeleton Mesh(purple) : Assign
 
