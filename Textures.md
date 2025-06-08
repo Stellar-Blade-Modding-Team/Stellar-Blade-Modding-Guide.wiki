@@ -6,7 +6,7 @@ Textures plays a big role for in game meshes. It can be from any custom models o
 
 In this part we will be mainly scripting description of different types of character model textures that's been used in the game. It will be needed for custom texture import and editing in Stellar Blade. 
 
-Gratefully appreciate helps by Modder **Minervha**.
+Gratefully appreciate supports by Modder **Minervha**.
 
 ## • Body Mesh
 
