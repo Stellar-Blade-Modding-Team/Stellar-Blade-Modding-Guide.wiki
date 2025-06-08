@@ -89,6 +89,9 @@ Opacity map. Only full black or full white values, cannot be grey/semi-transpare
 ### CH_HR Map
 > *Suffix example CH_HR_Ponytail
 
+This is note a type of map, but "CH" for character, "HR" for hair, so it's really specific to hairs
+There are many texture without label for specific materials.
+
 ## • Weapon
 ### M map 
 > *Suffix example CH_W_Sword_02_M
