@@ -121,23 +121,24 @@ You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skele
 
 This contents skeleton name and filepath information. Rename your skeleton in UE to what been said there and move it to it's correct folder.
 
-If you are not doing any material instance related edits, move the imported material assets that came with into Materials folder in UE. You can review what the material name is and it's filepath with Fmodel by inspecting the output window after you navigated to "Materials" folder in Fmodel. 
-
->  *Example for CH_P_EVE_09
-
-![Capture](https://github.com/user-attachments/assets/44aa1359-918a-4503-8941-50b4e5891a4c)
-
-Material name in UE should  match with what you see in Fmodel. Rename your materials to the correct one in UE if names are miss-matched.
-
-Alternatively you can also find the correct material name in blender when you inspect material proprieties on the model.
-
-![Capture2](https://github.com/user-attachments/assets/415acac9-a530-494b-a27b-45a6b0fb3865)
+If you are not doing any material instance related edits, move the imported material assets that came with into Materials folder in UE. Material name in UE should match with what you see in Fmodel. Rename your materials to the correct one in UE if names are miss-matched.
 
 The best way is still inspecting from model.uasset so you wont miss any materials that might store in other ID's filepath.
 
 > Ctrl+F >Type MI_ and search
 
 ![Capture](https://github.com/user-attachments/assets/0d76fdf9-9eb7-4d7f-818e-2d9ef643c40d)
+
+You can also review the material name and it's filepath with Fmodel by inspecting the output window after you navigated to "Materials" folder in Fmodel. But some model might not have all the materials stored in the same filepath.
+
+>  *Example for CH_P_EVE_09
+
+![Capture](https://github.com/user-attachments/assets/44aa1359-918a-4503-8941-50b4e5891a4c)
+
+Alternatively you can also find the correct material name in blender when you inspect material proprieties on the model.
+
+![Capture2](https://github.com/user-attachments/assets/415acac9-a530-494b-a27b-45a6b0fb3865)
+
 
 Example for inspecting material instance : 
 
