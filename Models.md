@@ -253,6 +253,8 @@ Double click on your Skeleton Mesh.
 
 8. Make a copy of the Transform (Modify) Bone node and change the Bone To Modify for the other remaining bones in the list.
 
+![Capture3](https://github.com/user-attachments/assets/0b94dedf-2e32-499e-8efe-79b0c32a8cff)
+
 Click Save all.
 
 If done correctly your bones should be inverted back in-game.
@@ -264,11 +266,15 @@ A method of correcting this effect when the game is now paused has been figured 
 
 1. Open up the EventGraph in your Animation Blueprint and find Event Blueprint Update Animation, if you cannot find it you can create it by typing for it by right clicking the empty graph and searching for it.
 
+![Capture](https://github.com/user-attachments/assets/e8e84830-e40c-4728-bb1b-8af275e5f4a3)
+
 2. Right Click the empty graph and type Is Game Paused, create the node.
 
 3. Right Click the red side of the newly created node and create a new Boolean variable, name it whatever, I went with bIsGamePaused.
 
 4. Now head to your AnimGraph and find a Translation (Modify) Bone node that affects Dm-R-Breast-Point or any other problematic bones that get inverted when you pause.
+
+![Capture4](https://github.com/user-attachments/assets/10e624b0-0f26-47cf-9d77-e7527bee88a9)
 
 5. Right Click where there's empty space and type in the name of your created Boolean variable, you want to get a reference for it.
 
