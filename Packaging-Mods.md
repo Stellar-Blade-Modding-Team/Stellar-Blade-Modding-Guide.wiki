@@ -21,7 +21,7 @@ Click Save all in PrimaryAssetLabel window.
 
 ### WARNING: You should not have Skeleton or PhysicsAsset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset.
 
-## Step 2: Assign Chunk Action
+## Step 2: Assign to Chunk
 
 Right click on your modified asset> Assign Action> Assign chunk ID> set a number that's the same as in your PrimaryAssetLabel> Save all
 
