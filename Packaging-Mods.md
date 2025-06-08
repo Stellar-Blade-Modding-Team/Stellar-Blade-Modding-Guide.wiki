@@ -22,10 +22,6 @@ Click Save all in PrimaryAssetLabel window.
 
 ### WARNING: You should not have skeleton or physic asset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures and models. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then delete the physic asset.
 
-Then go to File> Packaging Project> Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
-
-![grafik](https://github.com/user-attachments/assets/1fd82485-d856-4bd6-842a-3621eca6f02f)
-
 Right click on your modified asset> Assign Action> Assign chunk ID> set a number that's the same as in your PrimaryAssetLabel> Save all
 
 ![Capture1](https://github.com/user-attachments/assets/cc12f4be-2355-46e0-83a9-5ba7e7d1f414)
@@ -35,6 +31,12 @@ Right click on your modified asset> Assign Action> Assign chunk ID> set a number
 
 
 Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
+
+Then go to File> Packaging Project> Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
+
+![grafik](https://github.com/user-attachments/assets/1fd82485-d856-4bd6-842a-3621eca6f02f)
+
+
 
 
 To automate this process of packaging and [installing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods), you can use [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade), a batch script that after setting up with all the paths will Pack>Rename>Move>optionally zip and launch the game. Upon your experimenting and editing, You can save the changed results in the Engine, run the batch and wait for the Game to boot up.
