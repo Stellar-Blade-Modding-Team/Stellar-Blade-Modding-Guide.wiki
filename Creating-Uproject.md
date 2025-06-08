@@ -59,7 +59,7 @@ In packaging section :
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
 
 
-Tog on Allow chunk ID assignment feature in editor preferences. This will allow you to do manual Chunk ID assignment for your asset
+Tog on Allow chunk ID assignment feature in editor preferences. This will allow you to do manual Chunk ID assignment for your asset in UE.
 
 Edit> Editor Preference> search chunk in search-bar> General Experimental > Tog on "Allow Chunk ID Assignment"
 
