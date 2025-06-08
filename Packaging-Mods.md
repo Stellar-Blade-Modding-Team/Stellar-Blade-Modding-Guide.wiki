@@ -27,7 +27,7 @@ Click "Save all" in PrimaryAssetLabel window.
 
 > Textures(red): Assign
 
-> AnimeBP(orange): Assign
+> AnimBP(orange): Assign
 
 > PhysicAsset(yellow): Don't assign
 
@@ -47,7 +47,7 @@ Don't assign Chunk ID with PhysicsAsset or Skeleton but your model(Skeleton Mesh
 
 > Textures(red): Assign
 
-> AnimeBP(orange): Assign
+> AnimBP(orange): Assign
 
 > PhysicAsset(yellow): Don't assign
 
