@@ -204,6 +204,8 @@ Creating a Custom Post Process Animation Blueprint to Flip our Bones.
 
 Rename the created ABP to what the game has for your model.
 
+> *example CH_P_EVE_09_AnimBP
+
 ![Capture](https://github.com/user-attachments/assets/e5110a3b-6c64-41a8-81a4-bdf5f9b2d3a2)
 
 Double click on your Skeleton Mesh. 
