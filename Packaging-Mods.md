@@ -27,10 +27,11 @@ Click "Save all" in PrimaryAssetLabel window.
 
 > Textures(red): Assign
 
-> AnimBP(orange): Assign
+> AnimBP(orange): Assign 
 
 > PhysicAsset(yellow): Don't assign
 
+> Material(ball shaped objects in UE):Assign only if modified.
 
 ## Step 2: Assign to Chunk
 
@@ -50,6 +51,8 @@ Don't assign Chunk ID with PhysicsAsset or Skeleton but your model(Skeleton Mesh
 > AnimBP(orange): Assign
 
 > PhysicAsset(yellow): Don't assign
+
+> Material(ball shaped objects in UE):Assign only if modified.
 
 Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
 
