@@ -85,6 +85,9 @@ A- grey thing
 ### CH_HR Map
 > *Suffix example CH_HR_Ponytail
 
+## • Weapon
+### M map 
+> *Suffix example CH_W_Sword_02_M
 
 Notes: More to be added.
 
