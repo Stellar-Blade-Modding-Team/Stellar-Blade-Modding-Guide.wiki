@@ -31,7 +31,7 @@ To be edited.
 
 -_[FrancisLouis](https://github.com/FrancisLouiss)_
 
-An experienced UE Modder who provided image and useful tips for guideline.
+An experienced UE Modder who provided image and useful tips for documents.
 
 -_[koenji](https://github.com/koenjicode)_
 
