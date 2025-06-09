@@ -14,3 +14,16 @@ Below will be the written version of this same guide.
 - This will give you a little grey box with big numbers on it.
 - Click the dropdown arrow next to those numbers, and select "4.26.2"
 - Press the "Install" button. This will take some time to finish.
+- Once finished, the "Install" button will change to "Launch". Click it.
+4. Once Unreal Engine opens up, you will see a "Games" section. Click it, then click "Next" on the bottom right.
+- In the next screen, click "Blank", then click "Next" again.
+- In the next screen, there are a bunch of boxes. On the left side, top-to-bottom, set them to:
+- Blueprint; Maximum Quality; Raytracing Disabled
+- On the right side, top-to-bottom, set them to:
+- Desktop/Console; No Starter Content
+5. At the bottom of this same screen, you will see a "Folder" section.
+- Click the three dots "..." and choose a folder to place your project in
+- Then, next to the "Folder" section, you will see a "Project Name" section.
+- Type "SB" in here.
+- Then press "Create Project"
+6. 
