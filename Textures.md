@@ -223,7 +223,15 @@ For advanced users, you should be able to look for color space workflow in 3D.
 
 ![UE_ORMMask](https://github.com/user-attachments/assets/3b70d3e8-b4eb-4c98-8e20-3e0050239192)
 
-ORM map use DXT1 compression without sRGB.
+### • ORSS map
+
+Stellar Blade also uses “_ORSS” maps, they are similar to ORM maps but used for skin material. 
+As for ORM maps, O stands for Ambient Occlusion stored in Red channel, R for Roughness in Green channel, however the last 2 “S” stand for Specular in the Blue channel and Subsurface Scattering (also known as SSS) in the Alpha channel.
+
+Subsurface Scattering simulates how light penetrates a surface (like how light goes through our skin on thin areas). See the illustration below.
+
+![Capture22222](https://github.com/user-attachments/assets/00844d99-751c-45ae-98c9-d15b10ab23f5)
+
 
 ### • Mask
 
