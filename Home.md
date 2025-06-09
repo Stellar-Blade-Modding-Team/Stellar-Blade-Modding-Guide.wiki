@@ -17,41 +17,41 @@ This guide will be continually updating after game releases.
 # •✦•Credits•✦•
 Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
 
-[Misberave](https://github.com/Misberave) 
+-_[Misberave](https://github.com/Misberave)_
 
 An experienced UE modder who documented on most sections and designer of Wiki page's headline wallpaper.
 
-[Tobi Rama](https://github.com/BruhLookAtThis)
+-_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
 An experienced UE modder who documented on Audio section.
 
-[WTails](https://github.com/WTails)
+-_[WTails](https://github.com/WTails)_
 
 To be edited.
 
-[FrancisLouis](https://github.com/FrancisLouiss)
+-_[FrancisLouis](https://github.com/FrancisLouiss)_
 
 An experienced UE modder who provided image and useful tips for guideline.
 
-[koenji](https://github.com/koenjicode)
+-_[koenji](https://github.com/koenjicode)_
 
 An experienced UE modder & Researcher who provided the best resolutions of known bugs.
 
-[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)
+-_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
 
 An new rising website developer and UE modder who provided github guideline.
 
-[Heuwu 말차빙수](https://github.com/StellarBladeModding)
+-_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
 A casual UE modder.
 
 Addtional Credits to our server member for their bugg solution researches and useful info delivers :🥇 
 
-**Insider**
+-_**Insider**_
 
 A helpful UE modder who provide legacy solution on bug fixing.
 
-**Minervha**
+-_**Minervha**_
 
 An experienced UE modder who provide useful knowledge in Texture section.
 
