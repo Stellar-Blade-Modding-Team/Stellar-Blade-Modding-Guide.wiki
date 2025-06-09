@@ -68,4 +68,5 @@ Below will be the written version of this same guide.
 - The game's folder will popup. From here, go to "SB>Content". Here you will see the "Paks" folder.
 - Make sure there are **NO** mods in this folder. It must only contain the base game files.
 > **(Only exception is if you are specifically trying to extract sound files from an already-made mod (This should work in theory, havent tested it myself though)**
-- H
+- Now drag your whole "Paks" folder into the "0-Ignore-This-Folder-(PAKs)" folder thats inside of the "0_EXTRAS" folder in SMT_SB.
+- Once placed, go back to the Terminal and press "Enter" (You may need to click on the Terminal first, and then press Enter).
