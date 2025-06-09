@@ -14,7 +14,7 @@ Then you put in a ChunkID which can be anything except the ID the Game already u
 
 Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit Assets" like this:
 
-![Capture](https://github.com/user-attachments/assets/3d4ed615-71d4-4b72-a3a8-11dc41a8e5de)
+![Capture](https://github.com/user-attachments/assets/9ffe47e6-b5e6-4354-8e9b-cd5cb6a9c494)
 
 Click "Save all" in PrimaryAssetLabel window.
 
