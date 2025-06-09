@@ -81,7 +81,7 @@ Below will be the written version of this same guide.
 - Now, in the SMT_SB folder, you should see a "0-BASE-GAME-Files-Will-Be-Here" folder.
 - This is where your game's sound files were extracted to during the Option 0 process you just did.
 - However, the files will all be in uasset/uexp format, which you cannot listen to with (standard) audio players.
-> **The next update to sounndKit will allow Option 0 to extract the game files directly to wav format to avoid this issue.
+> **The next update to sounndKit will allow Option 0 to extract the game files directly to wav format to avoid this issue.**
 - Before moving on to converting these to .wav files, I will do a quick overview of the folders.
 - So, inside of "0-BASE-GAME-Files-Will-Be-Here" will be a "Sound" folder and an "L10N" folder.
 - Inside of the "Sound" folder are all of the Sound Effects in the game, so things like:
