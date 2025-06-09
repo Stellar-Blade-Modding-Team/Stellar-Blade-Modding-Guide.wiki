@@ -105,7 +105,7 @@ Keep in mind that if its your first time import Fbx in UE there won't be any exi
 
 There should be your model(skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
 
-## Inspect asset name and filepath
+## Asset Inspection
 
 ### Inspect Skeleton info
 
