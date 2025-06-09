@@ -21,6 +21,10 @@ This guide will be continually updating after game releases.
 
 One experienced UE modder who scripted document on most sections and designer of Wiki page's headline wallpapers.
 
+• -_[Code Breaker Umbra](https://github.com/xCode-Breakerx)_
+
+One experienced UE Modder who provided supports and useful tips to improve overall documents.
+
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
 One experienced UE Modder who mainly scripted document on Audio section.
