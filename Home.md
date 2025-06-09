@@ -19,11 +19,11 @@ This guide will be continually updating after game releases.
 
 • -_[Misberave](https://github.com/Misberave)_
 
-An experienced UE modder who documented on most sections and designer of Wiki page's headline wallpaper.
+An experienced UE modder who scripted document on most sections and designer of Wiki page's headline wallpaper.
 
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
-An experienced UE Modder who mainly documented on Audio section.
+An experienced UE Modder who mainly scripted document on Audio section.
 
 • -_[WTails](https://github.com/WTails)_
 
@@ -35,7 +35,7 @@ An experienced UE Modder who provided image and useful tips for documents.
 
 • -_[koenji](https://github.com/koenjicode)_
 
-An experienced UE Modder & Researcher who provided the best resolutions of known bugs.
+An experienced UE Modder & Researcher who provided the document for best resolutions of known bugs.
 
 • -_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
 
