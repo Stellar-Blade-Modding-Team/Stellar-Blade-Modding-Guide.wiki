@@ -23,7 +23,7 @@ An experienced UE modder who documented on most sections and designer of Wiki pa
 
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
-An experienced UE modder who documented on Audio section.
+An experienced UE Modder who mainly documented on Audio section.
 
 • -_[WTails](https://github.com/WTails)_
 
