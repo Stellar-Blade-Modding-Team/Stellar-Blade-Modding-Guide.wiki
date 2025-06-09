@@ -232,12 +232,28 @@ Subsurface Scattering simulates how light penetrates a surface (like how light g
 
 ![Capture22222](https://github.com/user-attachments/assets/00844d99-751c-45ae-98c9-d15b10ab23f5)
 
+## Inspect Texture info
 
-### • Mask
+In FModel you can check what compression type a texture uses, and if sRGB is on or off.
 
-![Mask](https://github.com/user-attachments/assets/7407623f-b82c-4238-a8f4-1a33c684cc16)
+When double clicking on a texture.uasset file, you will see those informations as shown on the following screenshots.
 
-Mask use DXT1 compression with or without sRGB.
+![Capture](https://github.com/user-attachments/assets/fbe32425-a5ff-4383-94b3-291abaefc2e5)
+
+Some diffuse/albedo maps use DXT1 compression type, some others use DXT5. DXT5 allows better overall quality and a gradient alpha channel, which means it can be semi-transparent, while DXT1 alpha pixels are white or black (cannot be gray).
+
+> *example CH_P_EVE_09_MAP02_MASK
+
+![Capture2](https://github.com/user-attachments/assets/6dc32ea9-d24b-49a8-b955-b1307aed1296)
+
+> *example CH_P_EVE_09_MAP01_N
+
+![Capture3](https://github.com/user-attachments/assets/6dcd857d-9df3-436b-ac60-06e388b5c4e6)
+
+> *example CH_P_EVE_09_MAP02_ORM_02
+
+![Capture4](https://github.com/user-attachments/assets/c5f5c3f7-bd81-47e7-bb39-240d0509a3c1)
+
 
 ## For in game UI
 
