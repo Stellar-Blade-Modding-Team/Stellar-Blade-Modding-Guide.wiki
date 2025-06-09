@@ -32,7 +32,7 @@ Click "Save All" in UE.
 
 > AnimBP(orange): Assign 
 
-> PhysicsAsset(yellow): Assign if necessary.
+> PhysicsAsset(yellow): Assign if customized.
 
 > Material(ball shaped objects in UE):Assign only if modified.
 
