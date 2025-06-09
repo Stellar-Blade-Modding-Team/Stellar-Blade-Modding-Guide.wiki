@@ -200,7 +200,6 @@ On the screenshot here, we can see the sRGB is well checked, and “Compression 
 Normal maps will end with “_N”. This map contains height data, it will give an illusion of depth by deviating light. 
 This map only uses 2 channels, the Red and Green ones, the blue is not used. Most of the time blue will be 100% that’s why we see normal maps purple, sometimes it’s 0% that's why it can also be seen yellow in certain engines.
 
-
 Normal maps can be inverted, because OpenGL and DirectX read the green channel differently, UE uses **DirectX**. So if your normal map has been made for OpenGL engines, you can check “**Flip green channel**” in the advanced tab. You can show the advanced tab with the small down arrow under the “sRGB” box.
 
 99% of the time Unreal understands well the imported texture is a normal map and will automatically change the settings, but in the case it does not, you can change it by yourself. 
@@ -214,7 +213,13 @@ Note: I’ve made a mistake here in image, Normalmap are stored in BC5 not DXT5
 
 ### • ORM map
 
-![ORM](https://github.com/user-attachments/assets/fe9f2107-ad98-4519-8ac8-a35cc7cda0db)
+ORM stands for Ambient Occlusion, Roughness and Metallic and will end by “_ORM”. 
+Each map is contained in the 3 channels of the RGB. So the red channel will store the ambient occlusion data, green channel roughness and blue channel metallic.
+
+This type of texture will require a small extra step in UE. Once imported in UE, uncheck sRGB option, if you don’t do that it shouldn’t break your mod, and the game will start, but the data won’t be read well. 
+
+Its gonna be more depth to explain here why we have to turn off this option. but long story short, these maps are not colors we’ll see with our eyes, the game reads each pixel as a numeric value between 0 and 1, and to do so, we have to tell the engine to not read this map like a color. 
+For advanced users, you should be able to look for color space workflow in 3D.
 
 ![UE_ORMMask](https://github.com/user-attachments/assets/3b70d3e8-b4eb-4c98-8e20-3e0050239192)
 
