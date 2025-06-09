@@ -166,7 +166,7 @@ There are two different ways you can import your textures in UE.
 Drag and drop the original in game texture into the correct sub folder it belongs to in UE. Save your project.
 Upon replacing the original texture with your custom/modified game texture that contents the same name, simply move your texture to where the previously imported original texture located on your disk and overwrite.
 
-Go back to UE window
+Then Go back to UE window
 > Right click on the texture > Reimport
 
 This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location on your disk so you don't have to find it and drop back to UE every time you done new texture editing with support of the "reimport" feature.
