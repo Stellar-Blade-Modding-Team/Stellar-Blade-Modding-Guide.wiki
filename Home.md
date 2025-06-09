@@ -54,6 +54,6 @@ A helpful UE Modder who provided legacy solution for known bugs.
 
 -_**Minervha**_
 
-An experienced UE Modder who provided useful knowledges on Texture section.
+An experienced UE Modder who provided useful knowledges on Textures section.
 
 More to be added.
