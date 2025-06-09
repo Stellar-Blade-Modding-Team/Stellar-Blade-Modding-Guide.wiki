@@ -54,7 +54,7 @@ An casual UE Modder and 3D Artist who provided and scripted overall documents an
 
 • -_**Insider**_
 
-A helpful UE Modder who provided legacy solution for known bugs.
+A helpful UE Modder who provided the legacy solution for known bugs.
 
 • -_**Minervha**_
 
