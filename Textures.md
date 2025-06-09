@@ -2,11 +2,12 @@
 
 Textures plays a big role for in game meshes. It can be from any custom models or some edits with the game texture you try to import back to Stellar Blade. It's also for in game UI mods since a lot UI and background papers are basically textures. We will cover details of how to covert and import it to UE and map type sorting.
 
+Gratefully appreciate supports by Modder **Minervha**.
+
 # Texture Types 
 
 In this part we will be mainly scripting description of different types of character model textures that's been used in the game. It will be needed for custom texture import and editing in Stellar Blade. 
 
-Gratefully appreciate supports by Modder **Minervha**.
 
 ## • Body Mesh
 
