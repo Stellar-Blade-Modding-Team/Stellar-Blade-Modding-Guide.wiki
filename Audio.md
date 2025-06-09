@@ -15,7 +15,8 @@ Below will be the written version of this same guide.
 - Click the dropdown arrow next to those numbers, and select "4.26.2"
 - Press the "Install" button. This will take some time to finish.
 - Once finished, the "Install" button will change to "Launch". Click it.
-### 4. Once Unreal Engine opens up, you will see a "Games" section. Click it, then click "Next" on the bottom right.
+### 4. Once Unreal Engine opens up, you will see a "Games" section. 
+- Click it, then click "Next" on the bottom right.
 - In the next screen, click "Blank", then click "Next" again.
 - In the next screen, there are a bunch of boxes. On the left side, top-to-bottom, set them to:
 - Blueprint; Maximum Quality; Raytracing Disabled
