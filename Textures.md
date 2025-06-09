@@ -168,7 +168,7 @@ Heres an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-M
 
 There are two different ways you can import your textures in UE.
 
-### • Method A: Raw import without saved setting
+### • Method A: Raw import with default setting
 
 Simply drag your renamed custom texture and drop in UE and manually change the setting yourself. Alternatively you can rename imported texture in UE as well.
 
