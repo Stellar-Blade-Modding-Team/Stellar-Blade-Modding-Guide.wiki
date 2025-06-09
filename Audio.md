@@ -57,10 +57,10 @@ Below will be the written version of this same guide.
 - You should see 3 files and 1 folder (subject to change in the future).
 - The 3 files should be a .json file, a .bat file, and a .ps1 file.
 - The INSTRUCTIONS .json contains steps on how to get the script going/troubleshooting. I will list a few warnings here.
-- If you do NOT see the ".json", ".bat", or ".ps1" parts of those file's names, Google "How to view file extensions" and follow the instructions for your OS version (Windows 10, Windows 11, etc).
+> If you do NOT see the ".json", ".bat", or ".ps1" parts of those file's names, Google "How to view file extensions" and follow the instructions for your OS version (Windows 10, Windows 11, etc).
 - Next, double click the .bat file. This should open up a black CMD window, which we will call the "terminal".
-- If you just see the Terminal pop open then close immediately, then either your folder paths have spaces in their names, or your Execution Policy is set to "Restricted".
-- For the latter issue, Google "How to change execution policy", then follow the instructions to set it to "Unrestricted".
+> If you just see the Terminal pop open then close immediately, then either your folder paths have spaces in their names, or your Execution Policy is set to "Restricted".
+> For the latter issue, Google "How to change execution policy", then follow the instructions to set it to "Unrestricted".
 - This step should not be necessary, since the .bat file has a command within it to ignore Execution Policy settings, but I'm leaving this info here just in case.
 - If you successfully opened the Terminal, you should see an Option "0" under "CORE FUNCTIONS". 
 - At the bottom of the Terminal, it says "Please select an option". Type "0" here. then press Enter.
