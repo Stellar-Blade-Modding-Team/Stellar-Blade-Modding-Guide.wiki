@@ -125,6 +125,8 @@ You can preview texture in app by simply clicking on the texture.uasset. There y
 If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder under another ID's.
 Click the model.uasset itself in app and find where the texture located in the output window. Example in [Model Preview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#previewing-and-exporting)
 
+You can extract all game textures in different format with FModel. In the end UE will convert them into .dds with BC/DXT compression. However .jpg is the least recommended.
+
 # Converting to TGA
 
 Your custom textures or extracted game textures might not comes as TGA format by default. For this we will need to do format conversion to import it to UE later.
@@ -190,8 +192,6 @@ On fmodel screen, we first check what texture is it, D for diffuse, N for normal
 ### • Base Color map
 
 Base color maps will end by “_D” (for diffuse) or “_A” (for albedo). There is no reason for such inconsistent nomenclature, but it will often be the case.
-
-Extraction: You can extract all game textures in different format with FModel. In the end UE will convert them into .dds with BC/DXT compression. However .jpg is the least recommended.
 
 Import: Modding base color is simple, there isn’t any particular parameter, just drag and drop the file in UE (in the correct folder, with the right name) and that’s it. Be sure sRGB is checked and the compression profile is set to “Default”, as shown on the screen underneath. This should be the case by default.
 
