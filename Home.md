@@ -43,7 +43,7 @@ One experienced UE Modder & Researcher who provided the best solution of known b
 
 • -_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
 
-One new uprising website Developer and UE Modder who provided guidelines of github.
+One new uprising website Developer and UE Modder who provided guidelines of using github.
 
 • -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
