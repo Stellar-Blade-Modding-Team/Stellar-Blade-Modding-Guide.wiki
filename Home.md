@@ -19,45 +19,45 @@ This guide will be continually updating after game releases.
 
 • -_[Misberave](https://github.com/Misberave)_
 
-An experienced UE modder who scripted document on most sections and designer of Wiki page's headline wallpaper.
+One experienced UE modder who scripted document on most sections and designer of Wiki page's headline wallpaper.
 
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
-An experienced UE Modder who mainly scripted document on Audio section.
+One experienced UE Modder who mainly scripted document on Audio section.
 
 • -_[WTails](https://github.com/WTails)_
 
-An experienced UE Modder who provided images and useful tips for documents.
+One experienced UE Modder who provided images and useful tips for documents.
 
 • -_[Kiyopon](https://github.com/orgs/Stellar-Blade-Modding-Team/people/Kiyopon46)_
 
-An passionate UE Modder who provided useful feedbacks of bugs and errors.
+One passionate UE Modder who provided useful feedbacks of bugs and errors.
 
 • -_[FrancisLouis](https://github.com/FrancisLouiss)_
 
-An experienced UE Modder who provided images and useful tips for documents.
+One experienced UE Modder who provided images and useful tips for documents.
 
 • -_[koenji](https://github.com/koenjicode)_
 
-An experienced UE Modder & Researcher who provided the best solution of known bugs for documents.
+One experienced UE Modder & Researcher who provided the best solution of known bugs for documents.
 
 • -_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
 
-A new uprising website Developer and UE Modder who provided guidelines of github.
+One new uprising website Developer and UE Modder who provided guidelines of github.
 
 • -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
-An casual UE Modder and 3D Artist who provided and scripted overall documents and designer of headlines.
+One casual UE Modder and 3D Artist who provided and scripted overall documents and designer of headlines.
 
 
 🥇Additional Credits to our community member for their bug solution researches and useful infos :🥇 
 
 • -_**Insider**_
 
-An helpful UE Modder who provided the legacy solution for known bugs.
+One helpful UE Modder who provided the legacy solution for known bugs.
 
 • -_**Minervha**_
 
-An experienced UE Modder who provided useful knowledges on Textures section.
+One experienced UE Modder who provided useful knowledges on Textures section.
 
 More to be added.
