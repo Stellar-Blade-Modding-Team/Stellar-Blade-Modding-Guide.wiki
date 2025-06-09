@@ -197,8 +197,10 @@ Import: Modding base color is simple, there isn’t any particular parameter, ju
 
 ![UE_BaseColor](https://github.com/user-attachments/assets/f8d17a94-0edf-449e-bad0-3f730518afd4)
 
-On the screenshot here we can see the sRGB is well checked and “Compression Settings” is on “Default”.
+On the screenshot here we can see the sRGB is well checked and “Compression Settings” is on “Default”. 
 
+You should also set the texture group correctly. For character texture it should be set to "Character" instead of "World". This improves the texture and how the mips are generated and optimizes it for characters (objects that are usually always close to the screen). If you're modding a sword or static geometry those texture group should be set the "world" in UE. This rule applies to all the related textures such as character normal , character specular respectively.
+Textures in the "world" texture group are usually compressed more agressively because these objects are considered to always be far away from the camera and small on the screen.
 
 ### • Normal map
 
