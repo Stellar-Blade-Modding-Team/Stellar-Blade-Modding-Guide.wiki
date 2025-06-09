@@ -14,9 +14,11 @@ Then you put in a ChunkID which can be anything except the ID the Game already u
 
 Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit Assets" like this:
 
-![Capture](https://github.com/user-attachments/assets/9ffe47e6-b5e6-4354-8e9b-cd5cb6a9c494)
+![Capture](https://github.com/user-attachments/assets/39820308-f1d8-4fff-b718-ee4835af1aee)
 
-Click "Save all" in PrimaryAssetLabel window.
+Click "Save" in PrimaryAssetLabel window.
+
+Click "Save All" in UE.
 
 ### WARNING: You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) ,Physicsasset and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset in UE or leave it be.
 
