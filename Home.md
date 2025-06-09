@@ -39,7 +39,7 @@ An experienced UE Modder who provided images and useful tips for documents.
 
 • -_[koenji](https://github.com/koenjicode)_
 
-An experienced UE Modder & Researcher who provided the document for best resolutions of known bugs.
+An experienced UE Modder & Researcher who provided the best resolutions of known bugs for documents.
 
 • -_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
 
