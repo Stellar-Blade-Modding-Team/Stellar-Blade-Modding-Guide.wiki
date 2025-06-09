@@ -15,7 +15,7 @@ This guide will be continually updating after game releases.
 -_Stellar Blade Modding Team_
 
 # •✦•Credits•✦•
-🥇**Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :**🥇 
+🥇Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
 
 • -_[Misberave](https://github.com/Misberave)_
 
@@ -46,7 +46,7 @@ A new uprising website Developer and UE Modder who provided github guideline.
 A casual UE Modder who provided and scripted overall documents and designer of headlines.
 
 
-🥇**Additional Credits to our server member for their bug solution researches and useful infos :**🥇 
+🥇Additional Credits to our server member for their bug solution researches and useful infos :🥇 
 
 • -_**Insider**_
 
