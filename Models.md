@@ -140,7 +140,7 @@ Click on the model.uasset in Fmodel and you should be able to find PhysicsAssset
 
 ### Inspect Materials info
 
-If you are not doing any material instance related edits, move the imported material assets that came with into Materials folder in UE. Material name in UE should match with what you see in Fmodel. Rename your materials to the correct one in UE if names are miss-matched. Move it to the right filepath.
+Material name in UE should match with what you see in Fmodel. Rename your materials that came with to the correct one in UE if names are miss-matched. Move it to the right filepath.
 
 ![Capture2](https://github.com/user-attachments/assets/35420758-b6a9-40bf-b0ef-8984d3dedd5f)
 
