@@ -184,11 +184,16 @@ On fmodel screen, we first check what texture is it, D for diffuse, N for normal
 
 ### • Base Color map
 
-![Diffuse](https://github.com/user-attachments/assets/5f22b9c7-73cf-46c7-9f66-f9a94e15b4ea)
+Base color maps will end by “_D” (for diffuse) or “_A” (for albedo). There is no reason for such inconsistent nomenclature, but it will often be the case.
+
+Extraction: You can extract all game textures with FModel. In the end UE will convert them into .dds with BC/DXT compression. However I would definitely avoid .jpg.
+
+Import: Modding base color is simple, there isn’t any particular parameter, just drag and drop the file in UE (in the correct folder, with the right name) and that’s it. Be sure sRGB is checked and the compression profile is set to “Default”, as shown on the screen underneath. This should be the case by default.
 
 ![UE_BaseColor](https://github.com/user-attachments/assets/f8d17a94-0edf-449e-bad0-3f730518afd4)
 
-Base color map use DXT1 compression with or without sRGB.
+On the screenshot here, we can see the sRGB is well checked, and “Compression Settings” is on “Default”.
+
 
 ### • Normal map
 
