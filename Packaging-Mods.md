@@ -8,7 +8,7 @@ You can create it in the folder where your model is for easier review, but techn
 
 > Click Add/Import> Miscellaneous> Date Asset >PrimaryAssetLabel
 
-![452615562-307df278-9217-45da-b0ae-23e80d63c5c9](https://github.com/user-attachments/assets/0c92f0e6-e167-429d-9ddb-df2bb0a170af)
+![452714334-0c92f0e6-e167-429d-9ddb-df2bb0a170af2](https://github.com/user-attachments/assets/9bff3eb1-9cb0-4430-b311-610c15379a46)
 
 Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID: 96
 
