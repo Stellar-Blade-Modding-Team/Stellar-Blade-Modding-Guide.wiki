@@ -45,7 +45,7 @@ Right click on your modified asset> Assign Action> Assign to Chunk> set a number
 ![Capture](https://github.com/user-attachments/assets/422cc160-c96a-4549-8c74-3daca4d00e2c)
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
 
-Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), PhysicsAsset, textures and AnimBP. It's not necessary to assign PhysicsAsset if you didn't swap any models or related modification with it. If you haven't modified material assets then don't assign it either.
+Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), textures and AnimBP. It's not necessary to assign PhysicsAsset if you didn't swap any models or have it customized. If you haven't modified material assets then don't assign it either.
 
 > Skeleton Mesh(purple) : Assign
 
