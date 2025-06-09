@@ -207,7 +207,7 @@ You should also set the texture group correctly. For character texture it should
 
 If you're modding a sword then texture group should be set to the "weapon". Weapons usually are already quite small on the screen compared to the character so higher compression usually doesn't make a difference.
 
-For other static geometry object those texture group should be set to the "world" in UE. 
+For other static geometry objects those texture group should be set to the "world" in UE. 
 Textures in the "world" texture group are usually compressed more aggressively because these objects are considered to always be far away from the camera and small on the screen.
 
 ### • Normal map
