@@ -43,7 +43,7 @@ A new uprising website Developer and UE Modder who provided guidelines of github
 
 • -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
-A casual UE Modder who provided and scripted overall documents and designer of headlines.
+A casual UE Modder and 3D Artist who provided and scripted overall documents and designer of headlines.
 
 
 🥇Additional Credits to our server member for their bug solution researches and useful infos :🥇 
