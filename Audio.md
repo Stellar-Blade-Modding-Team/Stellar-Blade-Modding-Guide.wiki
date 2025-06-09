@@ -49,6 +49,22 @@ Below will be the written version of this same guide.
 ## Setting Up SoundKit_SB
 ### 1. Download and extract [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)
 - Make sure the path you extract this tool into has no spaces in any folder names. For example:
-- "D:\MyGames\StellarBladeStuff\soundKit_SB_v#.#.#" is good to go
+- "D:\MyGames\StellarBladeStuff\soundKit_SB_v#.#.#" is good to go.
 - "D:\MyGames\Stellar Blade Stuff\soundKit_SB_v#.#.#" is **NOT** good, because "Stellar Blade Stuff" has spaces in it's name.
 - Inside of the soundKit_SB_v#.#.# folder, you will see an "SMT_SB" folder. Go in there.
+- You should see 3 files and 1 folder (subject to change in the future).
+- The 3 files should be a .json file, a .bat file, and a .ps1 file.
+- If you do NOT see the ".json", ".bat", or ".ps1" parts of those file's names, Google "How to view file extensions" and follow the instructions for your OS version (Windows 10, Windows 11, etc).
+- Next, double click the .bat file. This should open up a black CMD window, which we will call the "terminal".
+- If you just see the Terminal pop open then close immediately, then either your folder paths have spaces in their names, or your Execution Policy is set to "Restricted".
+- For the latter issue, Google "How to change execution policy", then follow the instructions to set it to "Unrestricted".
+- This step should not be necessary, since the .bat file has a command within it to ignore Execution Policy settings, but I'm leaving this info here just in case.
+- If you successfully opened the Terminal, you should see an Option "0" under "CORE FUNCTIONS". 
+- At the bottom of the Terminal, it says "Please select an option". Type "0" here. then press Enter.
+- This will take you to a screen with some instructions to prepare game files for extraction. 
+- **(I am currently in the midst of adding sub-options to this screen, I will update this guide when that is finished)**
+- Navigate to your Stellar Blade game folder, then look for the "Paks" folder in there.
+- This can be easily found by opening Steam, right clicking the Stellar Blade game, going to "Manage", and clicking "Browse Local Files".
+- The game's folder will popup. From here, go to "SB>Content". Here you will see the "Paks" folder.
+- Make sure there are **NO** mods in this folder. It must only contain the base game files.
+- **(Only exception is if you are specifically trying to extract sound files from an already-made mod (This should work in theory, havent tested it myself though)**
