@@ -14,12 +14,12 @@ Then you put in a ChunkID which can be anything except the ID the Game already u
 
 Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit Assets" like this:
 
-![Capture](https://github.com/user-attachments/assets/818e98e9-74a3-4301-9941-5ed230a5efd6)
+![Capture](https://github.com/user-attachments/assets/a46223f9-8546-43ce-83a4-09a7861d4130)
 
 
 Click "Save all" in PrimaryAssetLabel window.
 
-### WARNING: You should not have Skeleton or PhysicsAsset assigned in PrimaryAssetLabel or it will crash the game. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset in UE or leave it be.
+### WARNING: You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) ,Physicsasset and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset in UE or leave it be.
 
 > Skeleton Mesh(purple) : Assign
 
@@ -29,18 +29,20 @@ Click "Save all" in PrimaryAssetLabel window.
 
 > AnimBP(orange): Assign 
 
-> PhysicAsset(yellow): Don't assign
+> PhysicAsset(yellow): Assign if necessary.
 
 > Material(ball shaped objects in UE):Assign only if modified.
 
-## Step 2: Assign to Chunk
+## Step 2(Optional): Assign to Chunk
+
+Alternatively you can still do manual chunk ID assigning even after PAL for ensure you don't encounter random error if happens.
 
 Right click on your modified asset> Assign Action> Assign to Chunk> set a number that's the same as in your PrimaryAssetLabel> Save all
 
 ![Capture1](https://github.com/user-attachments/assets/cc12f4be-2355-46e0-83a9-5ba7e7d1f414)
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
 
-Don't assign Chunk ID with PhysicsAsset or Skeleton but your model(Skeleton Mesh), textures and AnimBP. If you haven't modified material assets then don't assign it either.
+Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), Physicsasset, textures and AnimBP. Physicsasset is not necessary for assign if you didn't swap any suits. If you haven't modified material assets then don't assign it either.
 
 > Skeleton Mesh(purple) : Assign
 
@@ -50,7 +52,7 @@ Don't assign Chunk ID with PhysicsAsset or Skeleton but your model(Skeleton Mesh
 
 > AnimBP(orange): No need to assign if already added in PrimaryAssetLabel.
 
-> PhysicAsset(yellow): Don't assign
+> PhysicAsset(yellow): No need to assign if already added in PrimaryAssetLabel.
 
 > Material(ball shaped objects in UE): Assign only if modified. No need to assign if already added in PrimaryAssetLabel.
 
