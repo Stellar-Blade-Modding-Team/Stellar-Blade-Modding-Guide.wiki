@@ -31,11 +31,11 @@ To be edited.
 
 -_[FrancisLouis](https://github.com/FrancisLouiss)_
 
-An experienced UE modder who provided image and useful tips for guideline.
+An experienced UE Modder who provided image and useful tips for guideline.
 
 -_[koenji](https://github.com/koenjicode)_
 
-An experienced UE modder & Researcher who provided the best resolutions of known bugs.
+An experienced UE Modder & Researcher who provided the best resolutions of known bugs.
 
 -_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
 
@@ -43,16 +43,16 @@ An new rising website developer and UE modder who provided github guideline.
 
 -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
-A casual UE modder.
+A casual UE Modder who provided and scripted overall documents and designer of headlines.
 
 Addtional Credits to our server member for their bugg solution researches and useful info delivers :🥇 
 
 -_**Insider**_
 
-A helpful UE modder who provide legacy solution on bug fixing.
+A helpful UE Modder who provide legacy solution on bug fixing.
 
 -_**Minervha**_
 
-An experienced UE modder who provide useful knowledge in Texture section.
+An experienced UE Modder who provide useful knowledge in Texture section.
 
 More to be added.
