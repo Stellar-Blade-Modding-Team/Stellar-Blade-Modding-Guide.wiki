@@ -27,11 +27,11 @@ An experienced UE Modder who mainly scripted document on Audio section.
 
 • -_[WTails](https://github.com/WTails)_
 
-An experienced UE Modder who provided image and useful tips for documents.
+An experienced UE Modder who provided images and useful tips for documents.
 
 • -_[FrancisLouis](https://github.com/FrancisLouiss)_
 
-An experienced UE Modder who provided image and useful tips for documents.
+An experienced UE Modder who provided images and useful tips for documents.
 
 • -_[koenji](https://github.com/koenjicode)_
 
