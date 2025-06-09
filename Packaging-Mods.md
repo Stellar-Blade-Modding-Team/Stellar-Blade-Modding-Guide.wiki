@@ -59,7 +59,9 @@ Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), PhysicsAsset,
 
 Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
 
-Then go to File> Packaging Project> Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
+## Step 3: Packaging Project
+
+Go to File> Packaging Project> Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
 
 ![grafik](https://github.com/user-attachments/assets/1fd82485-d856-4bd6-842a-3621eca6f02f)
 
