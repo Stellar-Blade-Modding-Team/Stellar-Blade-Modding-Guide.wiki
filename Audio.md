@@ -56,6 +56,7 @@ Below will be the written version of this same guide.
 - Inside of the soundKit_SB_v#.#.# folder, you will see an "SMT_SB" folder. Go in there.
 - You should see 3 files and 1 folder (subject to change in the future).
 - The 3 files should be a .json file, a .bat file, and a .ps1 file.
+- The INSTRUCTIONS .json contains steps on how to get the script going/troubleshooting. I will list a few warnings here.
 - If you do NOT see the ".json", ".bat", or ".ps1" parts of those file's names, Google "How to view file extensions" and follow the instructions for your OS version (Windows 10, Windows 11, etc).
 - Next, double click the .bat file. This should open up a black CMD window, which we will call the "terminal".
 - If you just see the Terminal pop open then close immediately, then either your folder paths have spaces in their names, or your Execution Policy is set to "Restricted".
@@ -72,3 +73,23 @@ Below will be the written version of this same guide.
 > **(Only exception is if you are specifically trying to extract sound files from an already-made mod (This should work in theory, havent tested it myself though)**
 - Now drag your whole "Paks" folder into the "0-Ignore-This-Folder-(PAKs)" folder thats inside of the "0_EXTRAS" folder in SMT_SB.
 - Once placed, go back to the Terminal and press "Enter" (You may need to click on the Terminal first, and then press Enter).
+- The script will begin processing. (The time it takes varies per computer, but a 7800X3D CPU took about 1 minute to finish)
+- Once finished, you should see a message at the bottom of the terminal instructing you to move the "Paks" folder back to where you got it from. Do this, or your game wont run (obviously).
+> **Each time the game updates (and likely adds new content), you will want to redo this Option 0 process again so you can get the latest sound files**
+
+## Exploring Game Files In SoundKit
+- Now, in the SMT_SB folder, you should see a "0-BASE-GAME-Files-Will-Be-Here" folder.
+- This is where your game's sound files were extracted to during the Option 0 process you just did.
+- However, the files will all be in uasset/uexp format, which you cannot listen to with (standard) audio players.
+> **The next update to sounndKit will allow Option 0 to extract the game files directly to wav format to avoid this issue.
+- Before moving on to converting these to .wav files, I will do a quick overview of the folders.
+- So, inside of "0-BASE-GAME-Files-Will-Be-Here" will be a "Sound" folder and an "L10N" folder.
+- Inside of the "Sound" folder are all of the Sound Effects in the game, so things like:
+- Footsteps; Lightning; Explosions; Monster Grunts; Raindrops. These are Sound Effects.
+- Additionally, the "Sound" folder will contain the voice acting files for the DEFAULT language of Stellar Blade: Korean.
+- For example, Eve's voice lines for when she does an attack or dies are located in "Sound\Dialogue\ActionVoice\Eve\".
+- Now, Inside of the "L10N" folder are all of the voice acting files for every other language.
+- For example, Adam's voices line for Eidos 7 interactions/custscenes are located in "L10N\en\Sound\Dialogue\Eidos\Adam".
+- Now that you got the gist, let's move on to actually converting these uasset/uexps into listenable .wav files
+
+## Converting Game Files Into .Wav Files
