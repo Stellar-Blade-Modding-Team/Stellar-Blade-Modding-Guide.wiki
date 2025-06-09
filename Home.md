@@ -31,7 +31,7 @@ An experienced UE Modder who provided images and useful tips for documents.
 
 • -_[Kiyopon](https://github.com/orgs/Stellar-Blade-Modding-Team/people/Kiyopon46)_
 
-An passionate UE modder who provided feedbacks of bugs and errors.
+An passionate UE Modder who provided feedbacks of bugs and errors.
 
 • -_[FrancisLouis](https://github.com/FrancisLouiss)_
 
