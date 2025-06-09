@@ -19,7 +19,7 @@ This guide will be continually updating after game releases.
 
 • -_[Misberave](https://github.com/Misberave)_
 
-One experienced UE modder who scripted document on most sections and designer of Wiki page's headline wallpaper.
+One experienced UE modder who scripted document on most sections and designer of Wiki page's headline wallpapers.
 
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
