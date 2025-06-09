@@ -15,44 +15,44 @@ This guide will be continually updating after game releases.
 -_Stellar Blade Modding Team_
 
 # •✦•Credits•✦•
-• 🥇Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
+🥇Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
 
--_[Misberave](https://github.com/Misberave)_
+• -_[Misberave](https://github.com/Misberave)_
 
 An experienced UE modder who documented on most sections and designer of Wiki page's headline wallpaper.
 
--_[Tobi Rama](https://github.com/BruhLookAtThis)_
+• -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
 An experienced UE modder who documented on Audio section.
 
--_[WTails](https://github.com/WTails)_
+• -_[WTails](https://github.com/WTails)_
 
 To be edited.
 
--_[FrancisLouis](https://github.com/FrancisLouiss)_
+• -_[FrancisLouis](https://github.com/FrancisLouiss)_
 
 An experienced UE Modder who provided image and useful tips for documents.
 
--_[koenji](https://github.com/koenjicode)_
+• -_[koenji](https://github.com/koenjicode)_
 
 An experienced UE Modder & Researcher who provided the best resolutions of known bugs.
 
--_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
+• -_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
 
 A new uprising website Developer and UE Modder who provided github guideline.
 
--_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
+• -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
 A casual UE Modder who provided and scripted overall documents and designer of headlines.
 
 
-• 🥇Additional Credits to our server member for their bug solution researches and useful infos :🥇 
+🥇Additional Credits to our server member for their bug solution researches and useful infos :🥇 
 
--_**Insider**_
+• -_**Insider**_
 
 A helpful UE Modder who provided legacy solution for known bugs.
 
--_**Minervha**_
+• -_**Minervha**_
 
 An experienced UE Modder who provided useful knowledges on Textures section.
 
