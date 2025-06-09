@@ -23,7 +23,7 @@ One experienced UE modder who scripted document on most sections and designer of
 
 • -_[Code Breaker Umbra](https://github.com/xCode-Breakerx)_
 
-One experienced UE Modder who provided supports and useful tips to improve overall documents.
+One experienced UE Modder who provided supports and useful tips to improve documents.
 
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
