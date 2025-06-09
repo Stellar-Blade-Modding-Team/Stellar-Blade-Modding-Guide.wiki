@@ -5,7 +5,8 @@ Work in pogress.
 A [video tutorial for modding audio](https://www.youtube.com/watch?v=06ep83RM37I) is available for those that prefer visual guides. 
 Below will be the written version of this same guide.
 
-## Setting up Unreal Engine (Skip To #6 If You Setup UE 4.26.2 Already)
+## Setting up Unreal Engine 
+(Skip To #6 If You Setup UE 4.26.2 Already)
 ### 1. Download and install the [Epic Games Launcher](https://store.epicgames.com/en-US/download).
 ### 2. Once installed, open the Epic Games Launcher.
 - On the left, click on the Unreal Engine section.
@@ -46,7 +47,8 @@ Below will be the written version of this same guide.
 - Click the "+" next to this setting, and type "L10N" in the text field that appears.
 - Once this is done, you can close this Project Settings window, and minimize the whole Unreal Engine window.
 
-## Setting Up SoundKit_SB (Guide Is Currently Based Off Of SoundKit Version 0.0.1)
+## Setting Up SoundKit_SB
+(Guide Is Currently Based Off Of SoundKit Version 0.0.1)
 ### 1. Download and extract [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)
 - Make sure the path you extract this tool into has no spaces in any folder names. For example:
 - "D:\MyGames\StellarBladeStuff\soundKit_SB_v#.#.#" is good to go.
