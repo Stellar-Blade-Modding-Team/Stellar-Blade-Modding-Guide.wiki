@@ -197,11 +197,20 @@ On the screenshot here, we can see the sRGB is well checked, and “Compression 
 
 ### • Normal map
 
-![Normal](https://github.com/user-attachments/assets/5b0a70f6-b600-4acb-9622-739f1390b597)
+Normal maps will end with “_N”. This map contains height data, it will give an illusion of depth by deviating light. 
+This map only uses 2 channels, the Red and Green ones, the blue is not used. Most of the time blue will be 100% that’s why we see normal maps purple, sometimes it’s 0% that's why it can also be seen yellow in certain engines.
+
+
+Normal maps can be inverted, because OpenGL and DirectX read the green channel differently, UE uses **DirectX**. So if your normal map has been made for OpenGL engines, you can check “**Flip green channel**” in the advanced tab. You can show the advanced tab with the small down arrow under the “sRGB” box.
+
+99% of the time Unreal understands well the imported texture is a normal map and will automatically change the settings, but in the case it does not, you can change it by yourself. 
+Set the “**Compression Settings**” to “**Normalmap**”.
+It will compress the texture in BC5, which is a compression type specific for normal maps that doesn’t store the blue channel (since it doesn’t contain any data we need). This compression setting will turn off sRGB automatically.
 
 ![UE_Normals](https://github.com/user-attachments/assets/1fbdf7a3-100b-4cdd-a497-be0344047e94)
 
-Normal maps will use DXT5 compression (which is automatically not sRGB). 
+Note: I’ve made a mistake here in image, Normalmap are stored in BC5 not DXT5 
+
 
 ### • ORM map
 
