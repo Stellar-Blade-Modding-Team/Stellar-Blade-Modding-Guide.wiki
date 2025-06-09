@@ -238,6 +238,8 @@ In FModel you can check what compression type a texture uses, and if sRGB is on 
 
 When double clicking on a texture.uasset file, you will see those informations as shown on the following screenshots.
 
+> *example CH_P_EVE_09_MAP01_D
+
 ![Capture](https://github.com/user-attachments/assets/fbe32425-a5ff-4383-94b3-291abaefc2e5)
 
 Some diffuse/albedo maps use DXT1 compression type, some others use DXT5. DXT5 allows better overall quality and a gradient alpha channel, which means it can be semi-transparent, while DXT1 alpha pixels are white or black (cannot be gray).
