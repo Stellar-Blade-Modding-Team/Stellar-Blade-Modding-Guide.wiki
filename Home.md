@@ -19,7 +19,7 @@ Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team
 
 [Misberave](https://github.com/Misberave) 
 
-[Tobi Rama]https://github.com/BruhLookAtThis
+[Tobi Rama](https://github.com/BruhLookAtThis)
 
 [WTails](https://github.com/WTails)
 
