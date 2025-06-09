@@ -62,9 +62,10 @@ Below will be the written version of this same guide.
 - If you successfully opened the Terminal, you should see an Option "0" under "CORE FUNCTIONS". 
 - At the bottom of the Terminal, it says "Please select an option". Type "0" here. then press Enter.
 - This will take you to a screen with some instructions to prepare game files for extraction. 
-- > **(I am currently in the midst of adding sub-options to this screen, I will update this guide when that is finished)**
+> **(I am currently in the midst of adding sub-options to this screen, I will update this guide when that is finished)**
 - Navigate to your Stellar Blade game folder, then look for the "Paks" folder in there.
 - This can be easily found by opening Steam, right clicking the Stellar Blade game, going to "Manage", and clicking "Browse Local Files".
 - The game's folder will popup. From here, go to "SB>Content". Here you will see the "Paks" folder.
 - Make sure there are **NO** mods in this folder. It must only contain the base game files.
-- **(Only exception is if you are specifically trying to extract sound files from an already-made mod (This should work in theory, havent tested it myself though)**
+> **(Only exception is if you are specifically trying to extract sound files from an already-made mod (This should work in theory, havent tested it myself though)**
+- H
