@@ -45,7 +45,8 @@ An new rising website Developer and UE Modder who provided github guideline.
 
 A casual UE Modder who provided and scripted overall documents and designer of headlines.
 
-Addtional Credits to our server member for their bugg solution researches and useful info delivers :🥇 
+
+Additional Credits to our server member for their bugg solution researches and useful info delivers :🥇 
 
 -_**Insider**_
 
