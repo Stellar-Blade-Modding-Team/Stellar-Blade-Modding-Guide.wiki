@@ -93,3 +93,5 @@ Below will be the written version of this same guide.
 - Now that you got the gist, let's move on to actually converting these uasset/uexps into listenable .wav files
 
 ## Converting Game Files Into .Wav Files
+
+### (To Be Continued, Watch The Video Tutorial In The Meantime)
