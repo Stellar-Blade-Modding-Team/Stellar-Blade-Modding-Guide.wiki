@@ -20,7 +20,7 @@ Click "Save" in PrimaryAssetLabel window.
 
 Click "Save All" in UE.
 
-### WARNING: You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(skeleton mesh) ,Physicsasset and Animation Blue Prints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset in UE or leave it be.
+### WARNING: You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(Skeleton mesh) ,PhysicsAsset and Animation Blueprints. If you didn't work on any materials in UE then don't assign it either. If you didn't make your own physic then you can delete the PhysicsAsset in UE or leave it be.
 
 > Skeleton Mesh(purple) : Assign
 
