@@ -35,14 +35,14 @@ Click "Save all" in PrimaryAssetLabel window.
 
 ## Step 2(Optional): Assign to Chunk
 
-Alternatively you can still do manual chunk ID assigning even after PAL for ensure you don't encounter random error if happens.
+Alternatively you can still do manual chunk ID assigning even after finishing PrimaryAssetLabel for ensure you won't encounter random error if it happens.
 
 Right click on your modified asset> Assign Action> Assign to Chunk> set a number that's the same as in your PrimaryAssetLabel> Save all
 
 ![Capture1](https://github.com/user-attachments/assets/cc12f4be-2355-46e0-83a9-5ba7e7d1f414)
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
 
-Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), Physicsasset, textures and AnimBP. Physicsasset is not necessary for assign if you didn't swap any suits. If you haven't modified material assets then don't assign it either.
+Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), Physicsasset, textures and AnimBP. It's not necessary to assign Physicsasset if you didn't swap any suits or related modification with it. If you haven't modified material assets then don't assign it either.
 
 > Skeleton Mesh(purple) : Assign
 
