@@ -19,17 +19,31 @@ Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team
 
 [Misberave](https://github.com/Misberave) 
 
+An experienced UE modder who documented on most sections.
+
 [Tobi Rama](https://github.com/BruhLookAtThis)
+
+An experienced UE modder who documented on Audio section.
 
 [WTails](https://github.com/WTails)
 
+To be edited.
+
 [FrancisLouis](https://github.com/FrancisLouiss)
+
+An expericend UE modder who provided image for guideline.
 
 [koenji](https://github.com/koenjicode)
 
+An experienced UE modder & Researcher who provided resolution of known bugs.
+
 [Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)
 
+An new rising website developer and UE modder who provided github guideline.
+
 [Heuwu 말차빙수](https://github.com/StellarBladeModding)
+
+A casual UE modder.
 
 Addtional Credits to our server member for their bugg solution researches and useful info delivers :🥇 
 
