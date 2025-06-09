@@ -127,11 +127,11 @@ You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skele
 
 This contents skeleton name and filepath information. Rename your skeleton in UE to what been said there and move it to it's correct folder.
 
-### Inspect Physicsasset info
+### Inspect PhysicsAsset info
 
 ![Capture](https://github.com/user-attachments/assets/2437efa8-c3cc-4f31-9196-b2c0f35abf66)
 
-Click on the model.uasset in FMODEL and you should be able to find Physicassset in the output window. You can also do Ctrl+F and search Physic to navigate to the related info.
+Click on the model.uasset in FMODEL and you should be able to find PhysicsAssset in the output window. You can also do Ctrl+F and search Physic to navigate to the related info.
 
 > Ctrl+F >Type Physic and search
 
