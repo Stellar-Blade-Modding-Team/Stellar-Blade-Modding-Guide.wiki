@@ -46,7 +46,7 @@ A new uprising website Developer and UE Modder who provided guidelines of github
 A casual UE Modder and 3D Artist who provided and scripted overall documents and designer of headlines.
 
 
-🥇Additional Credits to our server member for their bug solution researches and useful infos :🥇 
+🥇Additional Credits to our community member for their bug solution researches and useful infos :🥇 
 
 • -_**Insider**_
 
