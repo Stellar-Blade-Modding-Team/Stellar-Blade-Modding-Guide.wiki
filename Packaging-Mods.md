@@ -36,7 +36,7 @@ Click "Save All" in UE.
 
 ## Step 2(Optional): Assign to Chunk
 
-Alternatively you can still do manual chunk ID assigning even after finishing PrimaryAssetLabel for ensure you won't encounter random error if it happens.
+Alternatively you can still do manual chunk ID assigning even after finishing PrimaryAssetLabel to ensure you won't encounter random error if it happens.
 
 Right click on your modified asset> Assign Action> Assign to Chunk> set a number that's the same as in your PrimaryAssetLabel> Save all
 
