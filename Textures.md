@@ -203,7 +203,7 @@ On the screenshot here we can see the sRGB is well checked and “Compression Se
 
 ![Capture](https://github.com/user-attachments/assets/635026e7-143d-4b3b-ba6d-4ddc1024b707)
 
-You should also set the texture group correctly. For character texture it should be set to "Character" instead of "World". This improves the texture and how the mips are generated and optimizes it for characters (objects that are usually always close to the screen). This rule applies to all the related textures such as character normal, character specular respectively. 
+You should also set the texture group correctly. For character texture it should be set to "Character" instead of "World". This improves the texture and how the mips are generated and optimizes it for characters (objects that are usually always close to the screen). This rule applies to all the related textures such as CharacterNormalmap, CharacterSpecular respectively. 
 
 If you're modding a sword then texture group should be set to the "weapon". Weapons usually are already quite small on the screen compared to the character so higher compression usually doesn't make a difference.
 
