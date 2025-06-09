@@ -223,9 +223,7 @@ Normal maps can be inverted, because OpenGL and DirectX read the green channel d
 Set the “**Compression Settings**” to “**Normalmap**”.
 It will compress the texture in BC5 which is a compression type specific for normal maps that doesn’t store the blue channel (since it doesn’t contain any data we need). This compression setting will turn off sRGB automatically.
 
-![UE_Normals](https://github.com/user-attachments/assets/1fbdf7a3-100b-4cdd-a497-be0344047e94)
-
-Note: I’ve made a mistake here in image, Normalmap are stored in BC5 not DXT5 
+![UE_Normals](https://github.com/user-attachments/assets/648a4713-5201-44b3-a32e-6fe521b7ee21)
 
 
 ### • ORM map
