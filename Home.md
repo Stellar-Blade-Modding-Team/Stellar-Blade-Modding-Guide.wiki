@@ -49,7 +49,7 @@ Addtional Credits to our server member for their bugg solution researches and us
 
 -_**Insider**_
 
-A helpful UE Modder who provide legacy solution on bug fixing.
+A helpful UE Modder who provided legacy solution for known bugs.
 
 -_**Minervha**_
 
