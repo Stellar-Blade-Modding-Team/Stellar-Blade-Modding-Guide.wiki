@@ -35,3 +35,20 @@ Below will be the written version of this same guide.
 - In here, on the left side under "General", you will see "Experimental". Click it.
 - Under "User Interface", you will see "Allow ChunkID Assignment". Make sure it is checked.
 - Now close this Editor Preferences window.
+- Now go to "Edit" again, but this time click "Project Settings".
+- Under "Project" click "Packaging"
+- Make sure "Use Pak file", "Use Io Store", and "Generate Chunks" are checked.
+- At the top, in the search bar, type "Cook Everything".
+- You should see a setting that says "Cook Everything In the Content Directory".
+- Make sure this is checked.
+- Then, in the search bar, type "Additional".
+- You should see a setting that says "Additional Asset Directories To Cook"
+- Click the "+" next to this setting, and type "L10N" in the text field that appears.
+- Once this is done, you can close this Project Settings window, and minimize the whole Unreal Engine window.
+
+## Setting Up SoundKit_SB
+### 1. Download and extract [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)
+- Make sure the path you extract this tool into has no spaces in any folder names. For example:
+- "D:\MyGames\StellarBladeStuff\soundKit_SB_v#.#.#" is good to go
+- "D:\MyGames\Stellar Blade Stuff\soundKit_SB_v#.#.#" is **NOT** good, because "Stellar Blade Stuff" has spaces in it's name.
+- Inside of the soundKit_SB_v#.#.# folder, you will see an "SMT_SB" folder. Go in there.
