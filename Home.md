@@ -39,7 +39,7 @@ An experienced UE Modder & Researcher who provided the best resolutions of known
 
 -_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_
 
-An new rising website developer and UE modder who provided github guideline.
+An new rising website Developer and UE Modder who provided github guideline.
 
 -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
