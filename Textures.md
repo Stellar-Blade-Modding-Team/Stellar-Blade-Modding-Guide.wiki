@@ -131,7 +131,7 @@ You can extract all game textures in different format with FModel. In the end UE
 
 Your custom textures or extracted game textures might not comes as TGA format by default. 
 
-It's not necessary to import textures as TGA in UE, You can import in whatever you want, aslong as the image format corresponding to your needs (.jpg can't contain alpha channel) but .png will do the job. It doesn't matter because UE will convert all the texture into .dds with specific format compression (DXT1/3/5 accordingly to the need). But here we just do TGA as example for how to convert texture formats.
+It's not necessary to import textures as TGA in UE, You can import in whatever you want, aslong as the image format corresponding to your needs (.jpg can't contain alpha channel) but .png will do the job. It doesn't matter because UE will convert all the texture into .dds with specific format compression (DXT1/3/5 accordingly to the need). But here we just do TGA as example for learning how to convert texture formats.
 
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can cover that part later.
 
