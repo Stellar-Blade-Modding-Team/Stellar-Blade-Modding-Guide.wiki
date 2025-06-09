@@ -168,7 +168,11 @@ Heres an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-M
 
 There are two different ways you can import your textures in UE.
 
-### • Method A: Reimport with saved setting
+### • Method A: Raw import without saved setting
+
+Simply drag your renamed custom texture and drop in UE and manually change the setting yourself. Alternatively you can rename imported texture in UE as well.
+
+### • Method B: Reimport with saved setting
 
 Drag and drop the original in game texture into the correct sub folder it belongs to in UE. Save your project.
 Upon replacing the original texture with your custom/modified game texture that contents the same name, simply move your texture to where the previously imported original texture located on your disk and overwrite.
@@ -177,10 +181,6 @@ Then Go back to UE window
 > Right click on the texture > Reimport
 
 This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location on your disk so you don't have to find it and drop back to UE every time you done new texture editing with support of the "reimport" feature.
-
-### • Method B: Raw import without saved setting
-
-Simply drag your renamed custom texture and drop in UE and manually change the setting yourself. Alternatively you can rename imported texture in UE as well.
 
 At last don't forget to save in UE.
 
