@@ -46,7 +46,7 @@ Below will be the written version of this same guide.
 - Click the "+" next to this setting, and type "L10N" in the text field that appears.
 - Once this is done, you can close this Project Settings window, and minimize the whole Unreal Engine window.
 
-## Setting Up SoundKit_SB
+## Setting Up SoundKit_SB (Guide Is Currently Based Off Of SoundKit Version 0.0.1)
 ### 1. Download and extract [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)
 - Make sure the path you extract this tool into has no spaces in any folder names. For example:
 - "D:\MyGames\StellarBladeStuff\soundKit_SB_v#.#.#" is good to go.
