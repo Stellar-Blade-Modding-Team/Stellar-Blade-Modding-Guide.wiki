@@ -29,7 +29,7 @@ Click "Save all" in PrimaryAssetLabel window.
 
 > AnimBP(orange): Assign 
 
-> PhysicAsset(yellow): Assign if necessary.
+> PhysicsAsset(yellow): Assign if necessary.
 
 > Material(ball shaped objects in UE):Assign only if modified.
 
@@ -52,7 +52,7 @@ Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), Physicsasset,
 
 > AnimBP(orange): No need to assign if already added in PrimaryAssetLabel.
 
-> PhysicAsset(yellow): No need to assign if already added in PrimaryAssetLabel.
+> PhysicsAsset(yellow): No need to assign if already added in PrimaryAssetLabel.
 
 > Material(ball shaped objects in UE): Assign only if modified. No need to assign if already added in PrimaryAssetLabel.
 
