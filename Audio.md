@@ -27,4 +27,11 @@ Below will be the written version of this same guide.
 - Then, next to the "Folder" section, you will see a "Project Name" section.
 - Type "SB" in here.
 - Then press "Create Project"
-### 6. 
+### 6. Here, Unreal Engine will open it's workspace window
+- At the bottom right-ish, you should see "View Options". Click It.
+- Make sure "Show Localized Content" is checked.
+- Now go to "Edit" on the top right of the window.
+- Here, you will see "Editor Preferences". Click it.
+- In here, on the left side under "General", you will see "Experimental". Click it.
+- Under "User Interface", you will see "Allow ChunkID Assignment". Make sure it is checked.
+- Now close this Editor Preferences window.
