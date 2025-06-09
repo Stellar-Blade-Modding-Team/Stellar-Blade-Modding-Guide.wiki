@@ -122,7 +122,7 @@ You can preview texture in app by simply clicking on the texture.uasset. There y
 ![Capture2](https://github.com/user-attachments/assets/f5160f04-23f7-4605-9344-61a2f8cc7acd)
 
 
-If a texture isn't located in the same subfolder of the model, It could be a shared texture that been located in a different subfolder under another ID's.
+If a texture isn't located under the same ID's of the model, It could be a shared texture that been located in a different subfolder under another ID's.
 Click the model.uasset itself in app and find where the texture located in the output window. Example in [Model Preview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#previewing-and-exporting)
 
 You can extract all game textures in different format with FModel. In the end UE will convert them into .dds with BC/DXT compression. However .jpg is the least recommended.
