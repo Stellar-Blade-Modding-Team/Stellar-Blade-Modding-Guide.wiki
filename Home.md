@@ -27,7 +27,7 @@ An experienced UE Modder who mainly scripted document on Audio section.
 
 • -_[WTails](https://github.com/WTails)_
 
-To be edited.
+An experienced UE Modder who provided image and useful tips for documents.
 
 • -_[FrancisLouis](https://github.com/FrancisLouiss)_
 
