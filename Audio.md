@@ -5,7 +5,7 @@ Work in pogress.
 A [video tutorial for modding audio](https://www.youtube.com/watch?v=06ep83RM37I) is available for those that prefer visual guides. 
 Below will be the written version of this same guide.
 
-## Setting up Unreal Engine (Skip To #6 If You Setup UE Already)
+## Setting up Unreal Engine (Skip To #6 If You Setup UE 4.26.2 Already)
 ### 1. Download and install the [Epic Games Launcher](https://store.epicgames.com/en-US/download).
 ### 2. Once installed, open the Epic Games Launcher.
 - On the left, click on the Unreal Engine section.
