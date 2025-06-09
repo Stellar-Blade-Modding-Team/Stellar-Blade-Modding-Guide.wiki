@@ -16,7 +16,7 @@ Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit A
 
 ![Capture](https://github.com/user-attachments/assets/39820308-f1d8-4fff-b718-ee4835af1aee)
 
-Click "+" buttom to add each imported assets you need.
+Click "+" button under Explicit Assets section to add each imported assets you need.
 
 Click "Save" in PrimaryAssetLabel window.
 
