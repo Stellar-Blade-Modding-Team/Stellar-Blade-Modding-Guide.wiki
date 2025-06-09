@@ -19,7 +19,7 @@ Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team
 
 [Misberave](https://github.com/Misberave) 
 
-An experienced UE modder who documented on most sections and designer of Wiki page headline.
+An experienced UE modder who documented on most sections and designer of Wiki page's headline wallpaper.
 
 [Tobi Rama](https://github.com/BruhLookAtThis)
 
