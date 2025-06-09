@@ -44,7 +44,7 @@ It is used for emissive effect on model. Strength of the effect can be adjusted 
 ### DetailMask Map
 > *Suffix example CH_P_EVE_09_Body_DetailMask
 
-It uses alpha to define the areas but not the colors. Make it black in all channel will bypass the in game runtime color pattern. Uses RGBA channels as mask to color different areas (don't know for what purpose yet).
+It uses RGBA channels as mask to color different areas (don't know for what purpose yet). It uses alpha to define the areas but not the colors.
 
 ## • Head Mesh
 
