@@ -29,6 +29,10 @@ An experienced UE Modder who mainly scripted document on Audio section.
 
 An experienced UE Modder who provided images and useful tips for documents.
 
+• -_[Kiyopon](https://github.com/orgs/Stellar-Blade-Modding-Team/people/Kiyopon46)_
+
+An passionate UE modder who provided feedbacks of bugs and errors.
+
 • -_[FrancisLouis](https://github.com/FrancisLouiss)_
 
 An experienced UE Modder who provided images and useful tips for documents.
@@ -43,7 +47,7 @@ A new uprising website Developer and UE Modder who provided guidelines of github
 
 • -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
-A casual UE Modder and 3D Artist who provided and scripted overall documents and designer of headlines.
+An casual UE Modder and 3D Artist who provided and scripted overall documents and designer of headlines.
 
 
 🥇Additional Credits to our community member for their bug solution researches and useful infos :🥇 
