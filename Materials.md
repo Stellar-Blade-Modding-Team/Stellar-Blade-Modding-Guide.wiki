@@ -30,7 +30,7 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 ![Screenshot_1618](https://github.com/user-attachments/assets/56c94b1c-4918-4ed8-b676-d726d8719d4c)
 
-## Step 3: Creating Dummy Material Instance
+## Step 3: Creating Dummy Materials
 
 ### OPTION 1 - Use for MIs which have static flags:
 
