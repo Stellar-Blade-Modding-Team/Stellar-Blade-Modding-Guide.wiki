@@ -46,7 +46,7 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 You can now change the textures or other params of your MI and include the modded MI in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
-Never include any dummy MMs in the chunk for your mod. 
+## Never include any dummy MMs in the chunk for your mod:
 
 The dummy material hooks up all the parameters in the instance as nodes which feed into an adder, so that you can create instances of that material (e.g. MIs), which have those fields available for you to mod.  
 
