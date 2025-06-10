@@ -54,8 +54,8 @@ In packaging section :
 
 > Tog on "Use Iostore"
 
-> Tog on "Cook Everything in the project content directory(ignore list of maps below)
-"
+> Tog on "Cook Everything in the project content directory(ignore list of maps below)"
+
 -_Tips: If you wanna zoom in image, right click on image and open image in new tab._
 
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
