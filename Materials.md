@@ -10,21 +10,27 @@ We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI 
 
 # Workflow in UE
 
+-_This workflow is based on having Json2DA plugin installed for your Uproject._
+
 ## Required Plugin
 
 [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
+
+## Step 1: Installing plugin
 
 Move the (branch = ff7rebirth_ue426) into your Content/Python directory.
 
 ![Screenshot_1617](https://github.com/user-attachments/assets/c6f6406f-073c-4fa1-9fe7-1160368e1e81)
 
-## Uproject setting:
+## Step 2: Uproject setting
 
 First make sure you have finished the step of [Creating UE Project](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) for your audio mod.
 
 In Unreal editor we need to enable the **Python script editor plugin** and **Editor scripting utilities plugin**.
 
 ![Screenshot_1618](https://github.com/user-attachments/assets/56c94b1c-4918-4ed8-b676-d726d8719d4c)
+
+## Step 3: Creating Dummy Material Instance
 
 ## OPTION 1 - Use for MIs which have static flags:
 
