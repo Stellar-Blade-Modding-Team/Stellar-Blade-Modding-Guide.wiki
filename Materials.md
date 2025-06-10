@@ -26,8 +26,6 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 ## OPTION 1 - Use for MIs which have static flags:
 
-![Screenshot_1619](https://github.com/user-attachments/assets/414a33da-b019-4655-a7f6-ccf9f189045a)
-
 1) Create a Material (not an MI), and name it with the same name as the original game MI whose properties you want to inherit. We will call it MI_Source , but its name and directory must exactly match the original game MI whose properties you want.
 
 2) Right-click on the MI_Source material, and select scripted actions->Import MI JSON 2 MM and select your MI JSON.
@@ -53,6 +51,8 @@ Never include any dummy MMs in the chunk for your mod.
 The dummy material hooks up all the parameters in the instance as nodes which feed into an adder, so that you can create instances of that material (e.g. MIs), which have those fields available for you to mod.  
 
 > *example MA_CH_P_EVE_09 
+
+![Screenshot_1619](https://github.com/user-attachments/assets/414a33da-b019-4655-a7f6-ccf9f189045a)
 
 It's a dummy material created by scripted actions->Import MI JSON 2 MM and selecting  MI_CH_P_EVE_09_Suit.json .  
 
