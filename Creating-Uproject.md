@@ -54,10 +54,13 @@ In packaging section :
 
 > Tog on "Use Iostore"
 
+> Tog on "Cook Everything in the project content directory(ignore list of maps below)
+"
 -_Tips: If you wanna zoom in image, right click on image and open image in new tab._
 
 ![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
 
+![Capture](https://github.com/user-attachments/assets/18ac964b-3d4b-4e3d-8f6a-7a3e4c695708)
 
 Tog on Allow chunk ID assignment feature in editor preferences. This will allow you to do manual Chunk ID assignment for your asset in UE.
 
