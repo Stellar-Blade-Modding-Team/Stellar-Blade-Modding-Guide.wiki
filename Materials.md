@@ -34,7 +34,7 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 4) Right-click on MI_Target, select scripted actions->Import JSON 2 MI and select your MI JSON.
 
-5) Only include MI_Target in your chunk.  DO NOT INCLUDE THE DUMMY MATERIAL (e.g., MI_Source) in your chunk.
+5) Only include MI_Target in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (e.g., MI_Source) in your chunk.
 
 ## OPTION 2 - It should work without modifying any meshes, but may have issues if the MI has static flags:
 
