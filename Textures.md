@@ -205,7 +205,7 @@ You should also set the texture group correctly.
 
 ![Capture](https://github.com/user-attachments/assets/635026e7-143d-4b3b-ba6d-4ddc1024b707)
 
-For character texture it should be set to "Character" instead of "World". This improves the texture and how the mips are generated and optimizes it for characters (objects that are usually always close to the screen). This rule applies to all the related textures such as CharacterNormalmap, CharacterSpecular respectively. 
+For character texture it should be set to "Character" instead of "World". This improves the texture and how the mipmaps are generated and optimizes it for characters (objects that are usually always close to the screen). This rule applies to all the related textures such as CharacterNormalmap, CharacterSpecular respectively. 
 
 If you're modding a sword then texture group should be set to the "weapon". Weapons usually are already quite small on the screen compared to the character so higher compression usually doesn't make a difference.
 
@@ -251,7 +251,7 @@ Subsurface Scattering simulates how light penetrates a surface (like how light g
 
 In FModel you can check what compression type a texture uses, and if sRGB is on or off.
 
-When double clicking on a texture.uasset file, you will see those informations as shown on the following screenshots.
+When double clicking on a texture.uasset file, you will see those information as shown on the following screenshots.
 
 > *example CH_P_EVE_09_MAP01_D
 
