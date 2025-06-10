@@ -1,8 +1,53 @@
 # Overview
-Work in progress.
 
-# Previewing 
-Work in progress.
+In this document we will be scripting how to import MIs(Material Instance) and dummy MMs(Master Material).
+
+Appreciate Modder peek6 for providing source document and tips.
+
+# Previewing and exporting
+
+We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI JSONs.
+
+## Required Tool
+
+[](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
+
+Move the (branch = ff7rebirth_ue426) into your Content/Python directory.
+
+![Screenshot_1617](https://github.com/user-attachments/assets/c6f6406f-073c-4fa1-9fe7-1160368e1e81)
 
 # Workflow in UE
-Work in progress.
+
+First make sure you have finished [Creating UE Project](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) for your audio mod.
+
+In Unreal editor we need to enable the **python script editor plugin** and **editor scripting utilities plugin**.
+
+![Screenshot_1618](https://github.com/user-attachments/assets/56c94b1c-4918-4ed8-b676-d726d8719d4c)
+
+## OPTION 1 - use for MIs which have static flags:
+
+![Screenshot_1619](https://github.com/user-attachments/assets/414a33da-b019-4655-a7f6-ccf9f189045a)
+
+1) Create a Material (not an MI), and name it with the same name as the original game MI whose properties you want to inherit. We will call it MI_Source , but its name and directory must exactly match the original game MI whose properties you want.
+
+2) Right-click on the MI_Source material, and select scripted actions->Import MI JSON 2 MM and select your MI JSON.
+
+3) Create an instance of MI_Source and give it the name of the MI you want to replace, which I will call MI_Target. If you are not modding a mesh, then the MI_Target name and directory must exactly match the original game MI pointed to by the mesh, but if that's already the MI you used in step (1) as MI_Source, then you need to change the name of the target MI and mod the mesh to point to your new target MI.
+
+4) Right-click on MI_Target, select scripted actions->Import JSON 2 MI and select your MI JSON.
+
+5) Only include MI_Target in your chunk.  DO NOT INCLUDE THE DUMMY MATERIAL (e.g., MI_Source) in your chunk.
+
+## OPTION 2 - should work without modifying any meshes, but may have issues if the MI has static flags:
+
+1) Create the parent master material for your MI, and make an instance of it.  Name them as in the original game.
+
+2) Right-click on the master material asset, select scripted actions->Import MI JSON 2 MM and select your MI JSON.
+
+3) Right-click on the MI asset, select scripted actions->Import JSON 2 MI and again select your MI JSON.
+
+You can now change the textures or other params of your MI and include the modded MI in your chunk.
+
+Never include any dummy MMs in the chunk for your mod. 
+
+Next we will move to step of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
