@@ -18,6 +18,8 @@ Move the (branch = ff7rebirth_ue426) into your Content/Python directory.
 
 ![Screenshot_1617](https://github.com/user-attachments/assets/c6f6406f-073c-4fa1-9fe7-1160368e1e81)
 
+## Uproject setting:
+
 First make sure you have finished the step of [Creating UE Project](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) for your audio mod.
 
 In Unreal editor we need to enable the **Python script editor plugin** and **Editor scripting utilities plugin**.
