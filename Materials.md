@@ -46,7 +46,7 @@ In Unreal editor we need to enable the **python script editor plugin** and **edi
 
 3) Right-click on the MI asset, select scripted actions->Import JSON 2 MI and again select your MI JSON.
 
-You can now change the textures or other params of your MI and include the modded MI in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods).
+You can now change the textures or other params of your MI and include the modded MI in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
 Never include any dummy MMs in the chunk for your mod. 
 
