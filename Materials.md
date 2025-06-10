@@ -10,7 +10,7 @@ We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI 
 
 ## Required Tool
 
-[](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
+[Json2DA](https://github.com/peek6/Json2DA)](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
 
 Move the (branch = ff7rebirth_ue426) into your Content/Python directory.
 
