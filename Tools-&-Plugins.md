@@ -21,10 +21,11 @@ Recommented Tools and Plugins for Stellar Blade modding.
 
 • [Recompiled Kawaii Physic Addon 1.11](https://github.com/Shad0wrend/KawaiiPhysics-v1.11.0-UE_4.26.2) (for Stellar Blade)
 
-
 • [Custom Unreal Engine 4.26 (Stellar Blade)](https://github.com/a5tronomy/ue4-stellarblade) (wait for update, use epic launcher version for now)
 
 • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)
+
+• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
 
 ## Texture Editing and Converting:
 
@@ -32,3 +33,6 @@ Recommented Tools and Plugins for Stellar Blade modding.
 
 • [Photoshop Intel Texture Works Plugin (DDS Format Support)](https://github.com/GameTechDev/Intel-Texture-Works-Plugin)
 
+## Audio modding related:
+
+• [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)
