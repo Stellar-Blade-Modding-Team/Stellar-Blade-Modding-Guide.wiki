@@ -6,7 +6,6 @@ A [video tutorial for modding audio](https://www.youtube.com/watch?v=06ep83RM37I
 Below will be the written version of this same guide.
 
 ## Setting up Unreal Engine 
-(Skip To #6 If You Setup UE 4.26.2 Already)
 ### 1. Follow the steps [from this page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) before continuing
 
 ### 2. Open your Unreal Engine project
