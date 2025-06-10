@@ -8,7 +8,7 @@ Appreciate Modder peek6 for providing source document and tips.
 
 We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI JSONs.
 
-## Required Tool
+## Required Plugin
 
 [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
 
