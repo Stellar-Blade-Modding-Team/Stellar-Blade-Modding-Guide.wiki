@@ -32,7 +32,7 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 ## Step 3: Creating Dummy Material Instance
 
-## OPTION 1 - Use for MIs which have static flags:
+### OPTION 1 - Use for MIs which have static flags:
 
 1) Create a Material (not an MI), and name it with the same name as the original game MI whose properties you want to inherit. We will call it MI_Source , but its name and directory must exactly match the original game MI whose properties you want.
 
@@ -44,7 +44,7 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 5) Only include MI_Target in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (e.g., MI_Source) in your chunk.
 
-## OPTION 2 - It should work without modifying any meshes, but may have issues if the MI has static flags:
+### OPTION 2 - It should work without modifying any meshes, but may have issues if the MI has static flags:
 
 1) Create the parent master material for your MI, and make an instance of it.  Name them as in the original game.
 
