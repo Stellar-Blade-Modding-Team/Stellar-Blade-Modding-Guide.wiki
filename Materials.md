@@ -18,7 +18,7 @@ Move the (branch = ff7rebirth_ue426) into your Content/Python directory.
 
 # Workflow in UE
 
-First make sure you have finished [Creating UE Project](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) for your audio mod.
+First make sure you have finished the step of [Creating UE Project](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) for your audio mod.
 
 In Unreal editor we need to enable the **python script editor plugin** and **editor scripting utilities plugin**.
 
