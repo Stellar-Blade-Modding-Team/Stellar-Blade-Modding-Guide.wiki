@@ -9,7 +9,7 @@ Below will be the written version of this same guide.
 (Skip To #6 If You Setup UE 4.26.2 Already)
 ### 1. Follow the steps [from this page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) before continuing
 
-### 2. Here, Unreal Engine will open it's workspace window
+### 2. Open your Unreal Engine project
 - At the bottom right-ish, you should see "View Options". Click It.
 - Make sure "Show Localized Content" is checked.
 - Now go to "Edit" on the top right of the window, and click "Project Settings".
