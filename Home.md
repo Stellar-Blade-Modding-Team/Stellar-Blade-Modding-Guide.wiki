@@ -25,6 +25,10 @@ One experienced UE modder who scripted document on most sections and designer of
 
 One experienced UE Modder who provided supports and useful tips to improve documents.
 
+• -_**[peek6](https://github.com/peek6)**_
+
+One experienced UE Modder who provided source document and tips on Materials section.
+
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
 One experienced UE Modder who mainly scripted document on Audio section.
@@ -64,8 +68,5 @@ One helpful UE Modder who provided the legacy solution for known bugs.
 
 One experienced UE Modder who provided useful knowledges on Textures section.
 
-• -_**[peek6](https://github.com/peek6)**_
-
-One experienced UE Modder who provided source document and tips on Materials section.
 
 More to be added.
