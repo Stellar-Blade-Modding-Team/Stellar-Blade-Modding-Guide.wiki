@@ -50,4 +50,8 @@ You can now change the textures or other params of your MI and include the modde
 
 Never include any dummy MMs in the chunk for your mod. 
 
+The dummy material hooks up all the parameters in the instance as nodes which feed into an adder, so that you can create instances of that material (e.g. MIs), which have those fields available for you to mod.  I attached an example:  MA_CH_P_EVE_09 is a dummy material created by  scripted actions->Import MI JSON 2 MM and selecting  MI_CH_P_EVE_09_Suit.json .   It is a dummy; if you include it in your mod's chunk, it will crash the game.  But now, you can create an instance from it (e.g., an MI) called MI_CH_P_EVE_09_Suit and now run  scripted actions->Import JSON 2 MI  , again selecting MI_CH_P_EVE_09_Suit.json , which will populate all those parameters with specific textures, etc.  You can now modify that MI and point it to your own custom textures, for example, and include the MI in your chunk.
+
+You can also replace an MI with your own custom MI which points to a different parent (e.g., a different dummy MM) having different properties.  For example, if you have an MI for an opaque material and you want to make it semi-sheer.  You can find a sheer material and corresponding MI, create a dummy MM and MI from it, and use that sheer MI instead of the original opaque one, pointing it to whatever textures you want.
+
 Next we will move on to the step of [Installing Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods)
