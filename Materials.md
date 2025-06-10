@@ -8,6 +8,8 @@ Appreciate Modder [peek6](https://github.com/peek6) for providing source documen
 
 We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI JSONs.
 
+# Workflow in UE
+
 ## Required Plugin
 
 [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
@@ -15,8 +17,6 @@ We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI 
 Move the (branch = ff7rebirth_ue426) into your Content/Python directory.
 
 ![Screenshot_1617](https://github.com/user-attachments/assets/c6f6406f-073c-4fa1-9fe7-1160368e1e81)
-
-# Workflow in UE
 
 First make sure you have finished the step of [Creating UE Project](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) for your audio mod.
 
