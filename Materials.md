@@ -26,7 +26,7 @@ Move the (branch = ff7rebirth_ue426) into your Content/Python directory.
 
 First make sure you have finished the step of [Creating UE Project](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) for your audio mod.
 
-In Unreal editor we need to enable the **Python script editor plugin** and **Editor scripting utilities plugin**.
+In Unreal editor we need to enable the **Python script editor plugin** and **Editor scripting utilities plugin** for Json2DA to be functioning.
 
 ![Screenshot_1618](https://github.com/user-attachments/assets/56c94b1c-4918-4ed8-b676-d726d8719d4c)
 
