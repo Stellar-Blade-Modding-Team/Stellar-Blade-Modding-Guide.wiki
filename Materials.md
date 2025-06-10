@@ -56,7 +56,7 @@ The dummy material hooks up all the parameters in the instance as nodes which fe
 
 It's a dummy material created by scripted actions->Import MI JSON 2 MM and selecting  MI_CH_P_EVE_09_Suit.json .  
 
-Since it's a dummy,If you include it in your mod's chunk, it will crash the game.  But now, you can create an instance from it (e.g., an MI) called MI_CH_P_EVE_09_Suit and now run  scripted actions->Import JSON 2 MI, again selecting MI_CH_P_EVE_09_Suit.json , which will populate all those parameters with specific textures etc. You can now modify that MI and point it to your own custom textures and include the MI in your chunk.
+Since it's a dummy,If you include it in your mod's chunk, it will crash the game.  But now, you can create an instance from it (e.g., an MI) called MI_CH_P_EVE_09_Suit and now run scripted actions->Import JSON 2 MI> again selecting MI_CH_P_EVE_09_Suit.json, which will populate all those parameters with specific textures etc. You can now modify that MI and point it to your own custom textures and include the MI in your chunk.
 
 You can also replace an MI with your own custom MI which points to a different parent (e.g., a different dummy MM) having different properties. For example, if you have an MI for an opaque material and you want to make it semi-sheer. You can find a sheer material and corresponding MI, create a dummy MM and MI from it, and use that sheer MI instead of the original opaque one, pointing it to whatever textures you want.
 
