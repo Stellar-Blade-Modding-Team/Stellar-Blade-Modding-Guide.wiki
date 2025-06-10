@@ -31,11 +31,11 @@ In Project Setting window:
 
 > Select a location for your project to be stored on your disk.
 
-> Name the project anything you like. 
+> Name the project anything you like. Here we just name it "SB" as example.
 
 ![grafik](https://github.com/user-attachments/assets/d9f55052-f288-4a32-820d-06d5556da1c6)
 
-Since the "project name has to match what the game use or crash" rule only applies if your mod was packaged with Unrealpak, naming it "SB" is unnecessary. Here we just name it "SB" as example.
+
 
 Click Create Project and wait for the project to be loaded.
 
