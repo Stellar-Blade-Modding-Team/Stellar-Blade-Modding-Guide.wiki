@@ -64,4 +64,8 @@ One helpful UE Modder who provided the legacy solution for known bugs.
 
 One experienced UE Modder who provided useful knowledges on Textures section.
 
+• -_**[peek6](https://github.com/peek6)**_
+
+One experienced UE Modder who provided source document and tips on Material section.
+
 More to be added.
