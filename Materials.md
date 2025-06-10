@@ -24,7 +24,7 @@ In Unreal editor we need to enable the **python script editor plugin** and **edi
 
 ![Screenshot_1618](https://github.com/user-attachments/assets/56c94b1c-4918-4ed8-b676-d726d8719d4c)
 
-## OPTION 1 - use for MIs which have static flags:
+## OPTION 1 - Use for MIs which have static flags:
 
 ![Screenshot_1619](https://github.com/user-attachments/assets/414a33da-b019-4655-a7f6-ccf9f189045a)
 
@@ -38,7 +38,7 @@ In Unreal editor we need to enable the **python script editor plugin** and **edi
 
 5) Only include MI_Target in your chunk.  DO NOT INCLUDE THE DUMMY MATERIAL (e.g., MI_Source) in your chunk.
 
-## OPTION 2 - should work without modifying any meshes, but may have issues if the MI has static flags:
+## OPTION 2 - It should work without modifying any meshes, but may have issues if the MI has static flags:
 
 1) Create the parent master material for your MI, and make an instance of it.  Name them as in the original game.
 
