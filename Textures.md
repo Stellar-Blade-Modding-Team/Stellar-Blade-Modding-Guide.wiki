@@ -247,7 +247,7 @@ Subsurface Scattering simulates how light penetrates a surface (like how light g
 
 ![Capture22222](https://github.com/user-attachments/assets/00844d99-751c-45ae-98c9-d15b10ab23f5)
 
-## Inspecting Texture info
+## Inspect Texture info
 
 In FModel you can check what compression type a texture uses, and if sRGB is on or off.
 
