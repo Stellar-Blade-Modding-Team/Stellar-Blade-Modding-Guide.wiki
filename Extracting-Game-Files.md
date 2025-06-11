@@ -14,7 +14,7 @@
 ### **Step 1: Input AES Key**
 
 > [!TIP] 
-> Skip this step if game doesn't requires it.
+> Skip this step if game doesn't requires it for Fmodel.
 
 Launch Fmodel on your device.
 
