@@ -66,7 +66,7 @@ Tog on Allow chunk ID assignment feature in editor preferences. This will allow 
 
 > Edit> Editor Preference> search chunk in search-bar> General Experimental > Tog on "Allow Chunk ID Assignment"
 
-![image](https://github.com/user-attachments/assets/82d3d050-d744-4a2f-b015-4d4ac891f790)
+![Capture11](https://github.com/user-attachments/assets/39c3f20e-394d-44f5-91ee-58d3a8f320fe)
 
 Next you want to delete existed StarterContent in project:
 
