@@ -343,13 +343,13 @@ https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
 
 If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of [packaging mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), It might leads to ragdoll bug and being invisible most time in game.
 
-What you need to do to fix this bug is to go in your Uproject and find your PhysicAsset:
+What you need to do to fix this bug is to go in your Uproject and find your PhysicSAsset:
 
-> Click and open it> select all of the constraints (green circles on top left)> set the physics type to "kinematic"
+> Click and open PhysicsAsset> Select all of the constraints (green circles on top left)> Set the physics type to "kinematic"
 
 ![image](https://github.com/user-attachments/assets/b0f9600f-11d6-471f-9bc1-09e91da33447)
 
-This will prevent it from ragdoll after PhysicAsset assigned in PrimaryAssetLabel.
+This will prevent it from ragdoll after PhysicAsset assigned in PrimaryAssetLabel. Make sure its assigned in your skeleton mesh as well.
 
 ## Known issue of missing physic after import & solution:
 
