@@ -58,7 +58,7 @@ In packaging section :
 
 -_Tips: If you wanna zoom in image, right click on image and open image in new tab._
 
-![image](https://github.com/user-attachments/assets/3f03f401-2742-4b9b-a40e-f042c3184e91)
+![Capture2](https://github.com/user-attachments/assets/89d6e63a-6499-42c7-a419-c23f052c2c20)
 
 ![Capture](https://github.com/user-attachments/assets/18ac964b-3d4b-4e3d-8f6a-7a3e4c695708)
 
