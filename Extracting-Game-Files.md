@@ -81,7 +81,7 @@ If you want to extract any contents you looking for:
 
 Go back to step 3 and find where your extracted file are located.
 
-> [!TIP] 
+> [!WARNING]
 > Make sure your Fmodel is always updated to the latest version to avoid unknown errors.
 
 
