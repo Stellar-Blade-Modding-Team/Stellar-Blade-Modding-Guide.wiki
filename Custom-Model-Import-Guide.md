@@ -32,7 +32,7 @@ We will replace Planet Dive Suit (7th) for tutorial.
 
 Important file types:
 
-We have already addressed most file types in previous pages for model and textures. Here is a short introduction of every file types. Each file has its own color as mark under the preview to define their types in UE.
+We have already addressed most file types in previous pages for model and textures. Here is a short introduction of every file types. Each file has its own color as marker under preview to define their types in UE.
 
 • Skeleton Mesh (Purple): Your main model with vertices ,polygons. 
 
