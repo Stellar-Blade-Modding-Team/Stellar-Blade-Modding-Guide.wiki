@@ -36,7 +36,7 @@ Click "Save All" in UE.
 
 > PhysicsAsset(yellow): Assign if customized.
 
-> Material(ball shaped objects in UE):Assign only if modified.
+> Material(green):Assign only if modified.
 
 ## Step 2(Optional): Assign to Chunk
 
@@ -59,7 +59,7 @@ Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), textures and 
 
 > PhysicsAsset(yellow): No need to assign if already added in PrimaryAssetLabel.
 
-> Material(ball shaped objects in UE): Assign only if modified. No need to assign if already added in PrimaryAssetLabel.
+> Material(green): Assign only if modified. No need to assign if already added in PrimaryAssetLabel.
 
 Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
 
