@@ -54,7 +54,7 @@ Once model is imported in your blender scene, you will see the object carries th
 
 > *example CH_P_EVE_09_LOD0_Skeleton > Armature
 
-You can make any edits on the imported model in blender. However for the purpose of verifying if your model is successfully imported in game, we suggest  you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform.
+You can make any edits on the imported model in blender. However for the purpose of verifying if your model is successfully imported in game, we suggest  you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform on your model.
 
 Once your finished mesh editing, It's time to export.
 
