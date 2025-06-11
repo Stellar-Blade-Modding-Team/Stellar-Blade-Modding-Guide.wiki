@@ -13,7 +13,14 @@ Before you import your own custom model in blender scene, make sure you have imp
 
 We will replace Planet Dive Suit (7th) for tutorial.
 
-> CH_P_EVE_09
+Body:
+
+> CH_P_EVE_09 
+
+Head:
+
+> 
+
 
 ### Step1: Importing custom model
 
