@@ -89,7 +89,8 @@ This will ensure blender only export fbx file for the selected objects from the 
 
 # Importing to UE
 
-First make sure you completed the step of [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
+> [!NOTE]
+> First make sure you completed the step of [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
 
 Once it's done, you need to start building folder structure inside your Uproject. Right click on Content folder and start creating new sub folders each by each. The structure has to follow what the game file uses for your imported asset to be loaded up in game.
 
