@@ -11,6 +11,10 @@ Make sure you already have your target model on your disk by following [Extracti
 
 Before you import your own custom model in blender, make sure you have imported your target model from the game in blender scene for replacement by following [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender).
 
+We will replace Planet Dive Suit (7th) for tutorial.
+
+> CH_P_EVE_09
+
 ### Step1: Importing custom model
 
 ### Step2: Posing custom model
