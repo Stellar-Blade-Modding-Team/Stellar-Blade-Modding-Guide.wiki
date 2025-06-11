@@ -345,7 +345,7 @@ If you have PhysicsAssset renamed correctly according to Fmodel and added it in 
 
 ### Method 1: Kinematic Physic (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx))
 
-The bug has been confirmed as to tied with "Physic Type" setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicSAsset:
+The bug has been confirmed as to be tied with "Physic Type" setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicSAsset:
 
 > Click and open PhysicsAsset> Select all of the constraints (green circles on top left)> Set the physics type to "kinematic"
 
