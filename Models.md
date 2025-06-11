@@ -361,7 +361,7 @@ Imported model with missing physic in game:
 
 https://github.com/user-attachments/assets/f34b9a65-9551-40ed-a9b5-9c05413fb551
 
-The model might missing some part of physics after importing to game since a lot part of the physic are using chaoscloth even the weight missing part of the mesh is rigged. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
+The model might missing some part of physics after importing to game since some part of the model are using chaoscloth for physic. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
 
 The part of the missing physic might already have been rigged. However,being rigged doesn't mean that dev can't use chaos cloth with it.
 
