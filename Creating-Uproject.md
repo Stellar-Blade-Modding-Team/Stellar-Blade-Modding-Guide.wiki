@@ -41,7 +41,7 @@ Click Create Project and wait for the project to be loaded.
 
 ## Step 3: Project Settings
 
-Once the uproject window is loaded you need to change two settings inside Project Settings.
+Once the uproject window is loaded you need to change few settings inside Project Settings.
 
 > Go Edit > Project settings
 
