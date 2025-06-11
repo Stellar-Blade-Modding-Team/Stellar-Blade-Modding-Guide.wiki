@@ -343,7 +343,7 @@ https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
 
 If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of [packaging mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), It might leads to ragdoll bug and being invisible most of time after model sunk underground in game.
 
-### Bug Solution: Kinematic Physic (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx))
+### Method 1: Kinematic Physic (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx))
 
 The bug has been confirmed as to tied with "Physic Type" setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicSAsset:
 
@@ -369,7 +369,9 @@ The part of the missing physics might already have been rigged. However, being r
 
 ![image2](https://github.com/user-attachments/assets/f09777b5-7295-495b-ae4b-d4d6c0bbc0dd)
 
-To bring the missing physic back, you'll have to weight-paint that part of the mesh with this UE inbuild "Acitive Cloth Paint" feature. 
+### Method 1: Active Cloth Paint
+
+To bring the physic back from missing, you'll have to weight-paint that part of the mesh with this UE inbuild "Acitive Cloth Paint" feature. 
 
 ![image3](https://github.com/user-attachments/assets/8f9875ed-2c5f-4b5e-b4f7-6b208b581fe9)
 
