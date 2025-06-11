@@ -5,7 +5,7 @@
 
 • [FModel](https://github.com/4sval/FModel)
 
-• AES key: None yet (Might change on Release)
+• AES key: Not Required.
 
 • Mapping file (.usmap): [Full released Usmap](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/4.26.2-0%2B%2B%2BUE4%2BRelease-4.26-SB.usmap)
 
@@ -14,7 +14,7 @@
 ### **Step 1: Input AES Key**
 
 > [!TIP] 
-> Skip this step if game doesn't requires it for Fmodel.
+> Skip this step for Stellar blade since the game doesn't requires it for Fmodel.
 
 Launch Fmodel on your device.
 
