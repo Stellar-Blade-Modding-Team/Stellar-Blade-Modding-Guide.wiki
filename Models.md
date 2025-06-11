@@ -375,7 +375,8 @@ https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
 > Double Click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your renamed AnimBP
 
-Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) to create PrimaryAssetLabel and add the AnimBP in the list.
+> [!NOTE]
+> Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) to create PrimaryAssetLabel and add the AnimBP in the list.
 
 Click "Save all" and Package project.
 
