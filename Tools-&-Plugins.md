@@ -28,6 +28,8 @@
 
 • [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
 
+• [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade)
+
 ## Texture Editing and Converting:
 
 • [Photoshop](https://www.adobe.com/products/photoshop.html)
