@@ -334,7 +334,7 @@ If done correctly, the problematic bones that fix themselves in the character se
 
 https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
-## Known issue of ragdoll bug  & solution:
+## Known issue of ragdoll bug  & solution (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx)):
 
 
 https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
