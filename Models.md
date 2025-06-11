@@ -241,7 +241,7 @@ If you wanna skip the tutorial below, you can download completed AnimBP.uasset f
 
 ![NVIDIA_Overlay_Ygxk8B2Uy7](https://github.com/user-attachments/assets/eb8a1990-6f35-468d-9e86-80143a6dcff7)
 
-> Launch your Uproject> Right click on browser> Click "Show in explorer"
+> Launch your Uproject> Right click on any asset> Click "Show in explorer"
 
 ![image22](https://github.com/user-attachments/assets/51cc587b-019f-4aef-b0dd-0ba178e5e949)
 
