@@ -233,7 +233,7 @@ This is where we can use our own Animation Blueprint in the process to correct s
 
 If you wanna skip the tutorial below, you can download completed AnimBP.uasset from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/CH_P_EVE_InvertFix_AnimBP.uasset):
 
-> Extra the animBP.uasset file from zip> move it to Unreal Projects/YourProjectname/Content/Art/Character/PC/CH_P_EVE_09/
+> Extra the animBP.uasset file from downloaded.zip> move it to Unreal Projects/YourProjectname/Content/Art/Character/PC/CH_P_EVE_09/
 
 ![NVIDIA_Overlay_Ygxk8B2Uy7](https://github.com/user-attachments/assets/eb8a1990-6f35-468d-9e86-80143a6dcff7)
 
