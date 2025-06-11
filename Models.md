@@ -19,7 +19,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 # Importing to Blender
 > [!NOTE]
-> keep in mind that psk format still works but we will be mainly using uemodel format as example for this guide.
+> Keep in mind that psk format still works but we will be mainly using uemodel format as example for this guide.
 
 ## Required plugins
 [Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)
