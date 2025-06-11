@@ -11,7 +11,7 @@ Make sure you already have your target model on your disk by following [Extracti
 
 Before you import your own custom model in blender scene, make sure you have imported your target model from the game in blender for replacement by following [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender).
 
-We will replace Planet Dive Suit (7th) for tutorial. We will also include Eve's head mesh in blender for reference so your custom model for body replacement wont clip with her head.
+We will replace Planet Dive Suit (7th) for tutorial. We will also include Eve's head mesh in blender for reference so your custom model for body replacement wont clip with her head. Unless you want to make head accessories or hats, you will also need her hair mesh for reference but we will skip it this time.
 
 Body:
 
