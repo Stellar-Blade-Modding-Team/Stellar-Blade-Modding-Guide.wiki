@@ -12,7 +12,8 @@ Keep only the following options togged on.
 
 ![Capture2](https://github.com/user-attachments/assets/660653ad-6009-4baa-a57e-f836b6584609)
 
--_Tips: You can go back to Epic launcher and change these options anytime._
+> [!TIP] 
+> You can go back to Epic launcher and change these options anytime.
 
 After installing is completed you can launch the UE.
 
@@ -57,7 +58,8 @@ In packaging section :
 
 > Tog on "Cook Everything in the project content directory(ignore list of maps below)"
 
--_Tips: If you wanna zoom in image, right click on image and open image in new tab._
+> [!TIP]
+> If you wanna zoom in image, right click on image and open image in new tab.
 
 ![Capture2](https://github.com/user-attachments/assets/89d6e63a-6499-42c7-a419-c23f052c2c20)
 
