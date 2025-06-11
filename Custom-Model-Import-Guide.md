@@ -59,7 +59,8 @@ Important file types:
 
 ## Preparation in UE
 
-Finish your Uproject setting by following [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
+> [!NOTE]
+> Finish your Uproject setting by following [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
 
 ### Step 1: Import custom model
 
