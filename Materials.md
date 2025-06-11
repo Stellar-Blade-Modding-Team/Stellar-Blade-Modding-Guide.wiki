@@ -11,7 +11,7 @@ We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI 
 # Workflow in UE
 
 > [!NOTE]
-> This workflow is based on having Json2DA plugin installed for your Uproject._
+> This workflow is based on having Json2DA plugin installed for your Uproject.
 
 ## Required Plugin
 
