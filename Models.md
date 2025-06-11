@@ -294,7 +294,9 @@ Double click on your Skeleton Mesh.
 
 ![Capture3](https://github.com/user-attachments/assets/0b94dedf-2e32-499e-8efe-79b0c32a8cff)
 
-Click Save all.
+Click "Save" in AnimBP setting.
+
+Click "Save all" in UE.
 
 If done correctly your bones should be inverted back in-game.
 
@@ -322,6 +324,8 @@ A method of correcting this effect when the game is now paused has been figured 
 The goal is to make it toggle between 0 or 1 (No Flip or Flip) depending on if the game is paused.
 If your Select Node says Index set False to be 1.0 and keep True to be 0.0.
 However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
+
+Click "Save" in AnimBP setting.
 
 Click "Save all".
 
