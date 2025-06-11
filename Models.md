@@ -182,7 +182,9 @@ Click "Save All" once done.
 
 Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
-## Known issue of inverted bone with incorrect flipped weight & solution:
+# Known Issues
+
+## Inverted bone with incorrect flipped weight & solution:
 
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
@@ -334,7 +336,7 @@ If done correctly, the problematic bones that fix themselves in the character se
 
 https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
-## Known issue of ragdoll bug with PhysicsAsset & solution: 
+## Ragdoll bug with PhysicsAsset & solution: 
 
 
 https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
@@ -353,7 +355,8 @@ The bug has been confirmed as to be tied with "Physic Type" setting in PhysicsAs
 
 This will prevent it from ragdoll after PhysicsAsset assigned in PrimaryAssetLabel. Make sure its assigned in your skeleton mesh as well.
 
-## Known issue of missing physics after import & solution:
+
+## Missing physics after import & solution:
 
 Original unmodded model before import in game :
 
