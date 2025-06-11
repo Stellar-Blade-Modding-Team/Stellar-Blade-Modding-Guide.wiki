@@ -13,19 +13,19 @@ Work in progress.
 
 Important file types:
 
-We have already addressed most file types in previous pages for model and textures. Here is a short introduction of every file types. 
+We have already addressed most file types in previous pages for model and textures. Here is a short introduction of every file types. Each file has its own color as mark under the preview to define their types in UE.
 
-• Skeleton Mesh(Purple in UE): Your main model with vertices ,polygons. 
+• Skeleton Mesh (Purple): Your main model with vertices ,polygons. 
 
-• Skeleton(Blue in UE): Your models skeleton with bones that works as dominant factors of model's movements and scales. 
+• Skeleton (Blue): Your models skeleton with bones that works as dominant factors of model's movements and scales. 
 
-• Materials(Green in UE): Your models material that contents info of how its gonna look when comes to textures in game. 
+• Materials (Green): Your models material that contents info of how its gonna look when comes to textures in game. 
 
-• Textures(Red in UE): Your models texture that contents its native look such as base color, normal, roughness and MORE. 
+• Textures (Red): Your models texture that contents its native look such as base color, normal, roughness and MORE. 
 
-• Animation Blueprints(Orange in UE): Inbuild data for UE games control the animation of your Skeletal Mesh during simulation or gameplay. 
+• Animation Blueprints (Orange): Inbuild data for UE games control the animation of your Skeletal Mesh during simulation or gameplay. 
 
-• PhysicsAssets(Yellow in UE): Inbuild datas for UE games which control the physic of your Skeletal Mesh during simulation in game. 
+• PhysicsAsset (Yellow): Inbuild datas for UE games which control the physic of your Skeletal Mesh during simulation in game. 
 
 
 
