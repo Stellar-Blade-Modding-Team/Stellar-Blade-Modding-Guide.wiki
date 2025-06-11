@@ -118,7 +118,7 @@ Keep the import setting window as what the image showed below:
 
 >  Click "Import All"
 
-There should be your model(skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
+There should be your model (skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
 
 ## Asset Inspection
 
