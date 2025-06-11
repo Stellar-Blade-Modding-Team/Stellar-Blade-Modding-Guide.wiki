@@ -13,7 +13,7 @@ Work in progress.
 
 Important file types:
 
-We have already addressed most file types in previous pages for model and textures. But we will make it clear here again.
+We have already addressed most file types in previous pages for model and textures. Here is a short introduction of every file types. 
 
 • Skeleton Mesh: Your main model with vertices ,polygons. -Purple in UE
 
