@@ -182,12 +182,13 @@ You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P
 
 ![Capture5](https://github.com/user-attachments/assets/01fde17f-3a96-4430-be4d-6dd37a6cd887)
 
-
-Inspect any possible spelling errors on names or filepath mistakes for everything in UE before you continue. 
+> [!WARNING]
+> Inspect any possible spelling errors on names or filepath mistakes for everything in UE before you continue. 
 
 Click "Save All" once done.
 
-Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+> [!NOTE]
+> Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
 # Known Bugs and Issues
 
