@@ -8,7 +8,8 @@ We will be scripting the basic guide of import any in game meshes back to the ga
 
 # Previewing and Exporting
 
-Follow the [Extraction tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips) to find and preview your targeted mesh you planned to modify and export it from Fmodel. 
+> [!NOTE]
+> Follow the [Extraction tips](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files#extraction-tips) to find and preview your targeted mesh you planned to modify and export it from Fmodel. 
 
 For previewing, simply double click on the uasset that's for the model inside the subfolder it located. A 3D Viewer window inside Fmodel will be opened and you can inspect the model.uasset details.
 
