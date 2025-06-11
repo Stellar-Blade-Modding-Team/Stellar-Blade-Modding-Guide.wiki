@@ -375,7 +375,7 @@ To bring the physic back from missing, you'll have to weight-paint that part of 
 
 ![image3](https://github.com/user-attachments/assets/8f9875ed-2c5f-4b5e-b4f7-6b208b581fe9)
 
-By weight painting on the part that has physics missing , it means the new physic in game wont have the same result as what the original physic game has on your mesh.
+By weight painting on the part that has physics missing , it means the new physics you made wont have the same result as what the original physic game has on your mesh.
 
 However, we are still looking for better solution on this bug. Stay tuned.
 
