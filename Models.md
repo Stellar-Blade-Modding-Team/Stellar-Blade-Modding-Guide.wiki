@@ -255,7 +255,7 @@ Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-M
 
 Click "Save all" and Package project.
 
-Now we will go through process of creating fixed Animation Blueprint ourself for people who wanna make it themselves.
+Now we will go through process of creating fixed Animation Blueprint for people who wanna make it themselves.
 
 ### Step 1: Create Animation Blueprint
 
