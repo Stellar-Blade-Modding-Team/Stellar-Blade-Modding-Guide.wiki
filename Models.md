@@ -231,9 +231,9 @@ If we're making a custom outfit, we don't really need the animation blueprint th
 
 This is where we can use our own Animation Blueprint in the process to correct some errors that are currently happening with the Stellar Blade Pipeline.
 
-If you wanna skip the tutorial below, you can download completed AnimBP.uasset and use it for your Uproject.
+If you wanna skip the tutorial below, you can download completed AnimBP.uasset from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/CH_P_EVE_InvertFix_AnimBP.uasset):
 
-Extra the .uasset file from zip and move it to Unreal Projects/YourProjectname/Content/Art/Character/PC/CH_P_EVE_09/
+> Extra the animBP.uasset file from zip> move it to Unreal Projects/YourProjectname/Content/Art/Character/PC/CH_P_EVE_09/
 
 ![NVIDIA_Overlay_Ygxk8B2Uy7](https://github.com/user-attachments/assets/eb8a1990-6f35-468d-9e86-80143a6dcff7)
 
@@ -241,9 +241,18 @@ Extra the .uasset file from zip and move it to Unreal Projects/YourProjectname/C
 
 ![image22](https://github.com/user-attachments/assets/51cc587b-019f-4aef-b0dd-0ba178e5e949)
 
+Find the AnimBP in UE and move it to right folder.
+
 Rename the AnimBP in UE to what it suppose to be called which reference for your Skeleton Mesh.
 
 ![NVIDIA_Overlay_YKwbMpwjlm](https://github.com/user-attachments/assets/07e045c2-b201-45c4-b45a-a8c673a51175)
+
+> Click your Skeleton Mesh in UE> Find Post process animation blueprint and select the renamed animBP
+
+> Create PrimaryAssetLabel and add the animBP in the list.
+
+Click "Save all" and Package project.
+
 
 ### Step 1: Create Animation Blueprint
 
