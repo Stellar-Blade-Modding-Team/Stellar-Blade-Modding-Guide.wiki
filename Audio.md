@@ -4,7 +4,7 @@ Work in pogress.
 # Workflow
 
 > [!TIP]
-> A [video tutorial for modding audio](https://www.youtube.com/watch?v=06ep83RM37I) is available for those that prefer visual guides. 
+> You can follow this [video tutorial for modding audio](https://www.youtube.com/watch?v=06ep83RM37I) which is available for those that prefer visual guides. 
 Below will be the written version of this same guide.
 
 ## Setting up Unreal Engine 
