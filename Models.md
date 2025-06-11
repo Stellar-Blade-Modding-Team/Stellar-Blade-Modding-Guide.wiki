@@ -373,7 +373,7 @@ https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
 ![image22](https://github.com/user-attachments/assets/51cc587b-019f-4aef-b0dd-0ba178e5e949)
 
-> Find the AnimBP in UE and move it to right folder>
+> Find the AnimBP in UE and move it to Blueprints folder>
 
 > Rename the AnimBP in UE to what it supposes to be called which reference for your Skeleton Mesh
 
