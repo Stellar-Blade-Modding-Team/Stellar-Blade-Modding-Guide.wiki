@@ -1,4 +1,6 @@
-We will manually use Fmodel since its required for uemodel format mesh extraction. It will also work for most file type extraction.
+> [!NOTE]
+> We will manually use Fmodel since its required for uemodel format mesh extraction. It will also work for most file type extraction.
+
 ## **Required Extraction Tools** 
 
 • [FModel](https://github.com/4sval/FModel)
