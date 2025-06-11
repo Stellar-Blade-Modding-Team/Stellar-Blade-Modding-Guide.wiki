@@ -1,4 +1,5 @@
-There are two methods to package mods, cooking for windows and then use retoc to create the mod archives, or package directly as archives from the engine.
+> [!NOTE]
+> There are two methods to package mods, cooking for windows and then use retoc to create the mod archives, or package directly as archives from the engine.
 For Stellar Blade we currently only use the Packaging process until Retoc will work with the game.
 
 ## Step 1: PrimaryAssetLabel
@@ -24,7 +25,8 @@ Click "Save" in PrimaryAssetLabel window.
 
 Click "Save All" in UE.
 
-### WARNING: You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(Skeleton mesh) and Animation Blueprints. If you didn't work on any materials in UE then don't assign it either. If you didn't need a custom PhysicsAsset then you can delete the PhysicsAsset in UE or leave it as not assigned.
+> [!WARNING]
+> You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(Skeleton mesh) and Animation Blueprints. If you didn't work on any materials in UE then don't assign it either. If you didn't need a custom PhysicsAsset then you can delete the PhysicsAsset in UE or leave it as not assigned.
 
 > Skeleton Mesh(purple) : Assign
 
@@ -47,7 +49,8 @@ Right click on your modified asset> Assign Action> Assign to Chunk> set a number
 ![Capture](https://github.com/user-attachments/assets/422cc160-c96a-4549-8c74-3daca4d00e2c)
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
 
-Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), textures and AnimBP. It's not necessary to assign PhysicsAsset if you didn't swap any models or have it customized. If you haven't modified material assets then don't assign it either.
+> [!TIP]
+> Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), textures and AnimBP. It's not necessary to assign PhysicsAsset if you didn't swap any models or have it customized. If you haven't modified material assets then don't assign it either.
 
 > Skeleton Mesh(purple) : Assign
 
