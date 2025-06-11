@@ -5,7 +5,8 @@
 
 Gratefully appreciate supports by Modder **Minervha** for providing useful information on textures.
 
-You can also check our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Texture Mod video tutorial](https://www.youtube.com/watch?v=luQeGkxQdj4) for texture import.
+> [!TIP]
+> You can also check our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Texture Mod video tutorial](https://www.youtube.com/watch?v=luQeGkxQdj4) for texture import.
 
 # Texture Types 
 
