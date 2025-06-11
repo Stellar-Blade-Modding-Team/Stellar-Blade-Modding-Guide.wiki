@@ -2,12 +2,17 @@
 
 This document is scripted for people who already finished the guide of [Model Import](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models) for in game model. Now its time to learn how to import your custom model into the game.
 
-
+Make sure you already have your target model on your disk by following [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files).
 
 
 # Workflow in blender
 
-Work in progress.
+## Preparation In Blender
+
+Before you import your own custom model in blender, make sure you have imported your target model in blender scene for replacement by following [Importing to blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender)
+
+
+
 
 # Workflow in UE
 
@@ -33,5 +38,5 @@ Finish your Uproject setting by following [Creating Uproject](https://github.com
 
 
 
-
+Work in progress.
 
