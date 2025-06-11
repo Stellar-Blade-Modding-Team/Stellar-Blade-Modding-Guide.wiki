@@ -2,7 +2,8 @@
 Models from Stellar blade and other game's extracted mesh assets plays the main role of mesh modding. As one of the most popular section of modding category, you will need to understand the princple of model import and learn the basic of how to use blender and UE.
 We will be scripting the basic guide of import any in game meshes back to the game.
 
-If you completed this guide, you can nagaviate to [Custom Model Import Guide](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Import-Guide) for advanced rigging tutorial.
+> [!TIP]
+> If you completed this guide, you can nagaviate to [Custom Model Import Guide](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Import-Guide) for advanced rigging tutorial.
 
 # Previewing and Exporting
 
@@ -15,7 +16,8 @@ For previewing, simply double click on the uasset that's for the model inside th
 ![Capture](https://github.com/user-attachments/assets/2d33aa7c-09d8-48a4-818f-391276195fca)
 
 # Importing to Blender
--_Tips: keep in mind that psk format still works but we will be mainly using uemodel format as example for this guide._
+> [!NOTE]
+> keep in mind that psk format still works but we will be mainly using uemodel format as example for this guide.
 
 ## Required plugins
 [Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)
@@ -68,9 +70,10 @@ Disable "add leaf bones" in Armature section and change other settings as the im
 
 If there's no other objects aside your game model in the blender scene, you can export it right away but make sure the name is identical as what the model.uasset uses.
 
-> *example CH_P_EVE_09.fbx
+*example CH_P_EVE_09.fbx
 
 IF you have other objects exists in the scene you must delete those before processing this step.
+
 
 ### Selective Export:
 Alternatively you can also do selective export in blender.
