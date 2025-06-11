@@ -101,7 +101,7 @@ Keep the import setting window as what the image showed below:
 
 Keep in mind that if its your first time import Fbx in UE there won't be any existed skeleton in the option to assign because you first need a mesh in unreal for the skeleton to be generated. You can continue without skeleton in option menu for the first time.
 
-If it's for head mesh import from Stellar Blade you need to have "Import morph Targets" option togged on or the shapekey on head mesh will be missing(static facial animation in game).
+For head mesh import from Stellar Blade you need to have "Import morph Targets" option togged on or the shapekeys on head mesh will be missing during import in UE (static facial animation in game).
 
 ![Capture2](https://github.com/user-attachments/assets/a413d322-8c6d-4fd9-8cba-be7eac01bcc3)
 
