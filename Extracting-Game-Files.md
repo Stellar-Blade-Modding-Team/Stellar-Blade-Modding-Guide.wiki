@@ -12,7 +12,7 @@ We will manually use Fmodel since its required for uemodel format mesh extractio
 ### **Step 1: Input AES Key**
 
 > [!TIP] 
-> skip this step if game doesn't requires it._
+> Skip this step if game doesn't requires it.
 
 Launch Fmodel on your device.
 
