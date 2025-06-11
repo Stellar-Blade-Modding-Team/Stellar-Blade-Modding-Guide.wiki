@@ -245,9 +245,7 @@ If you don't want to create fixed AnimBP yourself, you can download the fixed An
 
 ![image22](https://github.com/user-attachments/assets/51cc587b-019f-4aef-b0dd-0ba178e5e949)
 
-Find the AnimBP in UE and move it to right folder.
-
-Rename the AnimBP in UE to what it suppose to be called which reference for your Skeleton Mesh.
+Find the AnimBP in UE and move it to right folder. Rename the AnimBP in UE to what it supposes to be called which reference for your Skeleton Mesh.
 
 ![NVIDIA_Overlay_YKwbMpwjlm](https://github.com/user-attachments/assets/07e045c2-b201-45c4-b45a-a8c673a51175)
 
