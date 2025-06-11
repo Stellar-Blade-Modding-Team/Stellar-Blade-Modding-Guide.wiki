@@ -334,9 +334,10 @@ If done correctly, the problematic bones that fix themselves in the character se
 
 ### Video Guide Version by [koenji](https://github.com/koenjicode)
 
-> [!NOTE] The list of the Transform Modify Bone List would be the same as above.
+> [!NOTE] 
+> The list of the Transform Modify Bone List would be the same as above.
 
--_The Select Node being used is the Wild Card Select Node which is just called Select (not Select Float)_
+> The Select Node being used is the Wild Card Select Node which is just called Select (not Select Float)_
 
 
 https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
