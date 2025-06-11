@@ -327,7 +327,7 @@ However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
 
 Click "Save" in AnimBP setting.
 
-Click "Save all".
+Click "Save all" in UE.
 
 If done correctly, the problematic bones that fix themselves in the character select screen will not be flipped when the game is not paused, and be flipped when the game is paused.
 
