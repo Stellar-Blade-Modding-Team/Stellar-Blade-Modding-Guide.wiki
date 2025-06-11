@@ -7,7 +7,7 @@ Make sure you already have your target model on your disk by following [Extracti
 
 # Workflow in blender
 
-## Preparation In Blender
+## Preparation in Blender
 
 Before you import your own custom model in blender, make sure you have imported your target model from the game in blender scene for replacement by following [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender).
 
