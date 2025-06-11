@@ -231,33 +231,6 @@ If we're making a custom outfit, we don't really need the animation blueprint th
 
 This is where we can use our own Animation Blueprint in the process to correct some errors that are currently happening with the Stellar Blade Pipeline.
 
-### Install fixed AnimBP for your project:
-
-If you don't want to create fixed AnimBP yourself, you can download the fixed AnimBP.uasset from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/CH_P_EVE_InvertFix_AnimBP.uasset).
-
-> Extra the AnimBP.uasset file from downloaded.zip> 
-
-> Move it to Unreal Projects/YourProjectname/Content/Art/Character/PC/CH_P_EVE_09/
-
-![NVIDIA_Overlay_Ygxk8B2Uy7](https://github.com/user-attachments/assets/eb8a1990-6f35-468d-9e86-80143a6dcff7)
-
-> Launch your Uproject> Right click on any asset> Click "Show in Explorer"
-
-![image22](https://github.com/user-attachments/assets/51cc587b-019f-4aef-b0dd-0ba178e5e949)
-
-> Find the AnimBP in UE and move it to right folder>
-
-> Rename the AnimBP in UE to what it supposes to be called which reference for your Skeleton Mesh
-
-![NVIDIA_Overlay_YKwbMpwjlm](https://github.com/user-attachments/assets/07e045c2-b201-45c4-b45a-a8c673a51175)
-
-> Double Click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your renamed AnimBP
-
-Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) to create PrimaryAssetLabel and add the animBP in the list.
-
-Click "Save all" and Package project.
-
-Now we will go through the process of creating fixed Animation Blueprint for people who wanna make it themselves.
 
 ### Step 1: Create Animation Blueprint
 
@@ -367,6 +340,33 @@ If done correctly, the problematic bones that fix themselves in the character se
 
 
 https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
+
+### Install fixed AnimBP for your project:
+
+If you don't want to create fixed AnimBP yourself, you can download the fixed AnimBP.uasset from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/CH_P_EVE_InvertFix_AnimBP.uasset).
+
+> Extra the AnimBP.uasset file from downloaded.zip> 
+
+> Move it to Unreal Projects/YourProjectname/Content/Art/Character/PC/CH_P_EVE_09/
+
+![NVIDIA_Overlay_Ygxk8B2Uy7](https://github.com/user-attachments/assets/eb8a1990-6f35-468d-9e86-80143a6dcff7)
+
+> Launch your Uproject> Right click on any asset> Click "Show in Explorer"
+
+![image22](https://github.com/user-attachments/assets/51cc587b-019f-4aef-b0dd-0ba178e5e949)
+
+> Find the AnimBP in UE and move it to right folder>
+
+> Rename the AnimBP in UE to what it supposes to be called which reference for your Skeleton Mesh
+
+![NVIDIA_Overlay_YKwbMpwjlm](https://github.com/user-attachments/assets/07e045c2-b201-45c4-b45a-a8c673a51175)
+
+> Double Click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your renamed AnimBP
+
+Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) to create PrimaryAssetLabel and add the animBP in the list.
+
+Click "Save all" and Package project.
+
 
 ## Ragdoll bug with PhysicsAsset & solution: 
 
