@@ -1,7 +1,9 @@
+> [!IMPORTANT]
+> Once the progression is done for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), We need to install the packaged mod files.
+
 ## Step 1: Find Your Mod
 
-> [!NOTE]
-> Once the progression is done for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), relocate to your output folder. 
+Relocate to your output folder. 
 
 You will find the chunk-assigned results in:
 
