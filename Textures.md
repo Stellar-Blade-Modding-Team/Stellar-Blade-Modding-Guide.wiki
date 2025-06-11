@@ -286,7 +286,8 @@ Some diffuse/albedo maps use DXT1 compression type, some others use DXT5. DXT5 a
 
 ## For in game UI
 
-Some in game UI are stored as textures in game files. You can follow the same instruction above when trying to replace it. Just make sure you found the texture.uasset in the right filepath and import it to UE.
+> [!NOTE]
+> Some in game UI are stored as textures in game files. You can follow the same instruction above when trying to replace it. Just make sure you found the texture.uasset in the right filepath and import it to UE.
 
 > *example Keylcon_DualSense_Gamepad_FaceButtom_Top
 
