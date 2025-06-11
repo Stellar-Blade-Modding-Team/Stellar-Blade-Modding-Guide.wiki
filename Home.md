@@ -25,6 +25,10 @@ One experienced UE modder who scripted document on most sections and designer of
 
 One experienced UE Modder who provided supports and useful tips to improve documents.
 
+• -_[Last_Ghost](https://github.com/P-LastGhost)_
+
+One experienced UE Modder and youtuber known for his video tutorial across different games.
+
 • -_**[peek6](https://github.com/peek6)**_
 
 One experienced UE Modder who provided source document and tips on Materials section.
