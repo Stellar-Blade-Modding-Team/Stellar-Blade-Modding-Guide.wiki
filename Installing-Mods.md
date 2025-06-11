@@ -19,7 +19,8 @@ There should be total 3 files which are:
 
 > pakchunk[YourChunkID]-WindowsNoEditor.ucas
 
-What you found are the pakchunks you set up with UE which are the completed mod files.
+> [!NOTE]
+> What you found are the pakchunks you set up with UE which are the completed mod files.
 
 ## Step 2: Rename Your Mod
 Rename the files in your favor with _P at the end of its name, for all 3 files. This action will cause the game to load mod files and assign it into your Game Directory.
