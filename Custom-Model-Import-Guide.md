@@ -17,7 +17,7 @@ We have already addressed most file types in previous pages for model and textur
 
 • Skeleton Mesh: Your main model with vertices ,polygons. -Purple in UE
 
-• Skeleton: Your models skeleton that works as main part of its movements and scales. -Blue in UE
+• Skeleton: Your models skeleton with bones that works as dominant factors of model's movements and scales. -Blue in UE
 
 • Materials: Your models material that contents info of how its gonna look when comes to textures in game. -Green in UE
 
