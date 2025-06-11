@@ -75,7 +75,7 @@ Disable "add leaf bones" in Armature section and change other settings as the im
 
 If there's no other objects aside your game model in the blender scene, you can export it right away but make sure the name is identical as what the model.uasset uses.
 
-*example CH_P_EVE_09.fbx
+> *example CH_P_EVE_09.fbx
 
 IF you have other objects exists in the scene you must delete those before processing this step.
 
