@@ -19,7 +19,7 @@ Body:
 
 Head:
 
-> 
+> CH_P_EVE_Face_Jali3
 
 
 ### Step1: Importing custom model
