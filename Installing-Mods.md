@@ -1,7 +1,7 @@
 ## Step 1: Find Your Mod
 
 > [!NOTE]
-> Once the progression is done for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), locate to your output folder. 
+> Once the progression is done for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), relocate to your output folder. 
 
 You will find the chunk-assigned results in:
 
