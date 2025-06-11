@@ -27,6 +27,11 @@ We have already addressed most file types in previous pages for model and textur
 
 • PhysicsAsset (Yellow): Inbuild datas for UE games which control the physic of your Skeletal Mesh during simulation in game. 
 
+## Preparation in UE
+
+Finish your Uproject setting by following [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
+
+
 
 
 
