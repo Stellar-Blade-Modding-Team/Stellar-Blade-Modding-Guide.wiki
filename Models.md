@@ -195,7 +195,8 @@ Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Mo
 
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
-For stellar blade eve's body models, no matter you export the asset as in .uemodel or .psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
+> [!NOTE]
+> For stellar blade eve's body models, no matter you export the asset as in .uemodel or .psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
 
 There are two methods that's been found by our community which would solve this problem.
 
@@ -231,7 +232,8 @@ The result would be both mesh parts with the combined vertex weight assigned wil
 
 ### Method 2: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
 
-Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
+> [!NOTE]
+> Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
 
 In Stellar Blade, Post Process Animation Blueprint are used in Skeletal Meshes primarily for simulating cloth like physics with a plugin called Kawaii Physics.
 If we're making a custom outfit, we don't really need the animation blueprint that is running in the original outfit (unless we're rigging directly to those bones that are being simulated by Kawaii Physics). Additionally we can still use things like NVCloth for creating actual cloth physics anyway.
@@ -352,7 +354,8 @@ https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
 ### Install fixed AnimBP for your project:
 
-If you don't want to create fixed AnimBP yourself, you can download the fixed AnimBP.uasset from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/CH_P_EVE_InvertFix_AnimBP.uasset).
+> [!NOTE]
+> If you don't want to create fixed AnimBP yourself, you can download the fixed AnimBP.uasset from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/CH_P_EVE_InvertFix_AnimBP.uasset).
 
 > Extra the AnimBP.uasset file from downloaded.zip> 
 
@@ -383,8 +386,8 @@ Click "Save all" and Package project.
 https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
 
 
-
-If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of [packaging mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), It might leads to ragdoll bug and being invisible most of time after model sunk underground in game.
+> [!NOTE]
+> If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of [packaging mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), It might leads to ragdoll bug and being invisible most of time after model sunk underground in game.
 
 ### Method 1: Kinematic Physic (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx))
 
