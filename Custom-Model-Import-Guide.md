@@ -25,7 +25,7 @@ We have already addressed most file types in previous pages for model and textur
 
 • Animation Blueprints: Inbuild data for UE games control the animation of your Skeletal Mesh during simulation or gameplay. -Orange in UE
 
-• PhysicsAssets: Inbuild dataS for UE games control the physic of your Skeletal Mesh during simulation in game. -Yellow in UE
+• PhysicsAssets: Inbuild datas for UE games which control the physic of your Skeletal Mesh during simulation in game. -Yellow in UE
 
 
 
