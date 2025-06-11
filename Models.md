@@ -182,7 +182,7 @@ Click "Save All" once done.
 
 Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
-# Known Issues
+# Known Bugs and Issues
 
 ## Inverted bone with incorrect flipped weight & solution:
 
