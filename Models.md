@@ -334,7 +334,7 @@ If done correctly, the problematic bones that fix themselves in the character se
 
 https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
-## Known issue of ragdoll bug  & solution (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx)):
+## Known issue of ragdoll bug  & solution: :
 
 
 https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
@@ -342,6 +342,8 @@ https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
 
 
 If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of [packaging mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), It might leads to ragdoll bug and being invisible most of time after model sunk underground in game.
+
+Solution found by [Code Breaker Umbra](https://github.com/xCode-Breakerx)):
 
 What you need to do to fix this bug is to go in your Uproject and find your PhysicSAsset:
 
