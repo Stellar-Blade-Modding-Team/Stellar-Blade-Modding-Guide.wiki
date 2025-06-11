@@ -389,7 +389,7 @@ Click "Save" in PhysicsAsset setting.
 
 Click "Save all" in UE.
 
-This will prevent it from ragdoll after PhysicsAsset assigned in PrimaryAssetLabel. Make sure its assigned in your skeleton mesh as well.
+This will prevent it from ragdoll after PhysicsAsset assigned in PrimaryAssetLabel. Make sure its assigned in your Skeleton Mesh as well.
 
 
 ## Missing physics after import & solution:
