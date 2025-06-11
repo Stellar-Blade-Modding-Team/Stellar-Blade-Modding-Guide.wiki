@@ -334,7 +334,44 @@ If done correctly, the problematic bones that fix themselves in the character se
 
 https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
+## Known issue of ragdoll bug  & solution:
 
+
+https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
+
+
+
+If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of packaging mods. It might leads to ragdoll bug and being invisible most time in game.
+What you need to do to fix this bug is to go in your Uproject, find your PhysicAsset. 
+
+![image](https://github.com/user-attachments/assets/b0f9600f-11d6-471f-9bc1-09e91da33447)
+
+> Click and open it> select all of the constraints (green circles on top left)> set the physics type to "kinematic"
+
+
+This will prevent it from ragdoll after PhysicAsset assigned in PrimaryAssetLabel.
+
+## Known issue of missing physic after import & solution:
+
+Original unmodded model before import in game :
+
+https://github.com/user-attachments/assets/d730d351-ec56-42f1-a89b-afc71f8c8be1
+
+Imported model with missing physic in game:
+
+https://github.com/user-attachments/assets/f34b9a65-9551-40ed-a9b5-9c05413fb551
+
+The model might missing some part of physics after importing to game since a lot part of the physic are using chaoscloth even the weight missing part of the mesh is rigged. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
+
+![image2](https://github.com/user-attachments/assets/f09777b5-7295-495b-ae4b-d4d6c0bbc0dd)
+
+To bring the missing physic back , you'll jave to paint that part of the mesh with this inbuilded UE feature. 
+
+![image3](https://github.com/user-attachments/assets/8f9875ed-2c5f-4b5e-b4f7-6b208b581fe9)
+
+By weight painting on the part that has physic missing means it wont have the same resolut as what the original physic game has on your mesh.
+
+However We are still looking for better solution on this bug. stay tuned.
 
 
 
