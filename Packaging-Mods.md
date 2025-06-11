@@ -8,15 +8,13 @@ You can create it in the folder where your model is for easier review, but techn
 
 > Click Add/Import> Miscellaneous> Date Asset >PrimaryAssetLabel
 
-![452870140-39820308-f1d8-4fff-b718-ee4835af1aee2](https://github.com/user-attachments/assets/150e2bd9-d58b-447a-b7ee-cb56f36431c7)
-
 Set priority to 1 ( default value 0 is proved to be working but just in case)
 
 Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID: 96
 
 Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit Assets" like this:
 
-![Capture](https://github.com/user-attachments/assets/39820308-f1d8-4fff-b718-ee4835af1aee)
+![452870140-39820308-f1d8-4fff-b718-ee4835af1aee2](https://github.com/user-attachments/assets/150e2bd9-d58b-447a-b7ee-cb56f36431c7)
 
 Click "+" button under Explicit Assets section to add each imported assets you need.
 
