@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Once the progression is done for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), We need to install the packaged mod files to your game.
+> Once the progression is done for [Mod Packaging](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), We need to install the packaged mod files to for the game.
 
 ## Step 1: Find Your Mod
 
