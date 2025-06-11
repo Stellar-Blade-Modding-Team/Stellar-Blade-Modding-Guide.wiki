@@ -70,7 +70,7 @@ If there's no other objects aside your game model in the blender scene, you can 
 
 > *example CH_P_EVE_09.fbx
 
- IF you have other objects exists in the scene you must delete those before processing this step.
+IF you have other objects exists in the scene you must delete those before processing this step.
 
 ### Selective Export:
 Alternatively you can also do selective export in blender.
@@ -334,7 +334,7 @@ If done correctly, the problematic bones that fix themselves in the character se
 
 ### Video Guide Version by [koenji](https://github.com/koenjicode)
 
--_Tips: The list of the Transform Modify Bone List would be the same as above._
+> [!NOTE] The list of the Transform Modify Bone List would be the same as above.
 
 -_The Select Node being used is the Wild Card Select Node which is just called Select (not Select Float)_
 
