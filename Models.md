@@ -359,7 +359,7 @@ Original unmodded model before import in game :
 
 https://github.com/user-attachments/assets/d730d351-ec56-42f1-a89b-afc71f8c8be1
 
-Imported model with missing physic in game:
+Imported model with missing physics on cloth in game:
 
 https://github.com/user-attachments/assets/f34b9a65-9551-40ed-a9b5-9c05413fb551
 
