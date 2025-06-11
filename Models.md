@@ -300,7 +300,7 @@ If done correctly your bones should be inverted back in-game.
 
 ### Step 3: Fixing The Bones For the Pause Menu 
 
-In the Pause Menu some bones may be flipped, around, most notably Dm-R-Breast-Point. 
+In the Pause Menu some bones may be flipped around, most notably Dm-R-Breast-Point. 
 A method of correcting this effect when the game is now paused has been figured out.
 
 ![Capture](https://github.com/user-attachments/assets/e8e84830-e40c-4728-bb1b-8af275e5f4a3)
@@ -323,7 +323,7 @@ The goal is to make it toggle between 0 or 1 (No Flip or Flip) depending on if t
 If your Select Node says Index set False to be 1.0 and keep True to be 0.0.
 However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
 
-Click Save all.
+Click "Save all".
 
 If done correctly, the problematic bones that fix themselves in the character select screen will not be flipped when the game is not paused, and be flipped when the game is paused.
 
@@ -352,6 +352,10 @@ The bug has been confirmed as to be tied with "Physic Type" setting in PhysicsAs
 > Click and open PhysicsAsset> Select all of the constraints (green circles on top left)> Set the physics type to "kinematic"
 
 ![image](https://github.com/user-attachments/assets/b0f9600f-11d6-471f-9bc1-09e91da33447)
+
+Click "Save" in PhysicsAsset setting.
+
+Click "Save all" in UE.
 
 This will prevent it from ragdoll after PhysicsAsset assigned in PrimaryAssetLabel. Make sure its assigned in your skeleton mesh as well.
 
