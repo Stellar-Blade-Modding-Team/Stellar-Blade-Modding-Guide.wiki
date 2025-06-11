@@ -1,6 +1,7 @@
 # Overview
 
-Textures plays a big role for in game meshes. It can be from any custom models or some edits with the game texture you try to import back to Stellar Blade. It's also for in game UI mods since a lot UI and background papers are basically textures. We will cover details of how to covert and import it to UE with information of each texture types.
+> [!IMPORTANT]
+> Textures plays a big role for in game meshes. It can be from any custom models or some edits with the game texture you try to import back to Stellar Blade. It's also for in game UI mods since a lot UI and background papers are basically textures. We will cover details of how to covert and import it to UE with information of each texture types.
 
 Gratefully appreciate supports by Modder **Minervha** for providing useful information on textures.
 
@@ -8,7 +9,8 @@ You can also check our wiki team member [Last_Ghost](https://github.com/P-LastGh
 
 # Texture Types 
 
-In this part we will be mainly scripting description of different types of character model textures that's been used in the game. It will be needed for custom texture import and editing in Stellar Blade. 
+> [!NOTE]
+> In this part we will be mainly scripting description of different types of character model textures that's been used in the game. It will be needed for custom texture import and editing in Stellar Blade. 
 
 
 ## • Body Mesh
@@ -107,7 +109,7 @@ Similar to ORM map with Red channel = Ambient Occlusion ? (TBD), Green = Roughne
 
 For weapon vfx.
 
-Notes: More to be added.
+More to be added.
 
 # Previewing and Exporting
 We will need [FModel](https://github.com/4sval/FModel) for preview and export textures.
@@ -133,7 +135,7 @@ You can extract all game textures in different format with FModel. In the end UE
 
 Your custom textures or extracted game textures might not comes as TGA format by default. 
 
-It's not necessary to import textures as TGA in UE, You can import in whatever you want, aslong as the image format corresponding to your needs (.jpg can't contain alpha channel) but .png will do the job. It doesn't matter because UE will convert all the texture into .dds with specific format compression (DXT1/3/5 accordingly to the need). But here we just do TGA as example for learning how to convert texture formats.
+It's not necessary to import textures as TGA in UE, You can import in whatever you want, as long as the image format corresponding to your needs (.jpg can't contain alpha channel) but .png will do the job. It doesn't matter because UE will convert all the texture into .dds with specific format compression (DXT1/3/5 accordingly to the need). But here we just do TGA as example for learning how to convert texture formats.
 
 We will use [Photoshop](https://www.adobe.com/products/photoshop.html) as example since its the most popular image editing app. You can also build your own with substance painter but we can cover that part later.
 
@@ -166,7 +168,7 @@ Before you import anything in UE, you need to build the folder structure in UE t
 
 > Copy (Ctrl+C) the name of folder or write it yourself> Click on folders name in UE and Paste (Ctrl+V) 
 
-Heres an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) of the Uproject output from Model document.
+Here's an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) of the Uproject output from Model document.
 
 There are two different ways you can import your textures in UE.
 
@@ -288,7 +290,8 @@ Find the corresponded texture.uasset in Fmodel and export > Convert to TGA forma
 
 Go back to previous step above for texture editing and importing to UE.
 
-Next we will move on to the step of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+> [!NOTE]
+> Next we will move on to the step of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
 
 
