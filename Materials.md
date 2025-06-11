@@ -64,7 +64,7 @@ The dummy material hooks up all the parameters in the instance as nodes which fe
 ![Screenshot_1619](https://github.com/user-attachments/assets/414a33da-b019-4655-a7f6-ccf9f189045a)
 
 > [!NOTE]
-> It's a dummy material created by scripted actions->Import MI JSON 2 MM and selecting  MI_CH_P_EVE_09_Suit.json .  
+> It's a dummy material created by Scripted Actions->Import MI JSON 2 MM and selecting  MI_CH_P_EVE_09_Suit.json .  
 
 Since it's a dummy, If you include it in your mod's chunk, it will crash the game.  But now, you can create an instance from it (e.g., an MI) called MI_CH_P_EVE_09_Suit and now run scripted actions->Import JSON 2 MI> again selecting MI_CH_P_EVE_09_Suit.json, which will populate all those parameters with specific textures etc. You can now modify that MI and point it to your own custom textures and include the MI in your chunk.
 
