@@ -249,9 +249,9 @@ Rename the AnimBP in UE to what it suppose to be called which reference for your
 
 ![NVIDIA_Overlay_YKwbMpwjlm](https://github.com/user-attachments/assets/07e045c2-b201-45c4-b45a-a8c673a51175)
 
-Double Click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your renamed AnimBP> Save All
+> Double Click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your renamed AnimBP> Save All
 
-> Create PrimaryAssetLabel and add the animBP in the list.
+Create PrimaryAssetLabel and add the animBP in the list.
 
 Click "Save all" and Package project.
 
