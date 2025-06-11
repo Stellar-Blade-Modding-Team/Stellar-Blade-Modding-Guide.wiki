@@ -57,7 +57,11 @@ We have already addressed most file types in previous pages for model and textur
 
 Finish your Uproject setting by following [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
 
+### Step 1: Import custom model
 
+### Step 2: 
+
+### Step 3:
 
 Work in progress.
 
