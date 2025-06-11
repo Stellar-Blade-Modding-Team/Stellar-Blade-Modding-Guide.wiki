@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!IMPORTANT]
 > We will manually use Fmodel since its required for uemodel format mesh extraction. It will also work for most file type extraction.
 
 ## **Required Extraction Tools** 
