@@ -101,6 +101,10 @@ Keep the import setting window as what the image showed below:
 
 Keep in mind that if its your first time import Fbx in UE there won't be any existed skeleton in the option to assign because you first need a mesh in unreal for the skeleton to be generated. You can continue without skeleton in option menu for the first time.
 
+If its for head import from stellar blade you need to have morph option togged on or the shapekey will be missing (static facial animation)
+
+![Capture2](https://github.com/user-attachments/assets/a413d322-8c6d-4fd9-8cba-be7eac01bcc3)
+
 >  Click "Import All"
 
 There should be your model(skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
