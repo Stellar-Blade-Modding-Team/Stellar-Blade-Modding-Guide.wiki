@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!IMPORTANT]
 > To make a mod for Stellar Blade you need to make an Unreal Engine Project (.uproj).
 
 ## Step 1: Installing Unreal Engine 
