@@ -233,7 +233,7 @@ This is where we can use our own Animation Blueprint in the process to correct s
 
 ### Install fixed AnimBP for your project:
 
-If you wanna skip the tutorial below, you can download completed AnimBP.uasset from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/CH_P_EVE_InvertFix_AnimBP.uasset).
+If you don't want to create fixed AnimBP yourself, you can download the fixed AnimBP.uasset from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/CH_P_EVE_InvertFix_AnimBP.uasset).
 
 > Extra the AnimBP.uasset file from downloaded.zip> 
 
