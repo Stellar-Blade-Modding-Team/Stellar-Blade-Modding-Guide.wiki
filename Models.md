@@ -369,7 +369,7 @@ The part of the missing physics might already have been rigged. However, being r
 
 ![image2](https://github.com/user-attachments/assets/f09777b5-7295-495b-ae4b-d4d6c0bbc0dd)
 
-### Method 1: Active Cloth Paint
+### Method 1: Activate Cloth Paint
 
 To bring the physic back from missing, you'll have to weight-paint that part of the mesh with this UE inbuild "Acitive Cloth Paint" feature. 
 
