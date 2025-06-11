@@ -351,7 +351,7 @@ What you need to do to fix this bug is to go in your Uproject and find your Phys
 
 This will prevent it from ragdoll after PhysicAsset assigned in PrimaryAssetLabel. Make sure its assigned in your skeleton mesh as well.
 
-## Known issue of missing physic after import & solution:
+## Known issue of missing physics after import & solution:
 
 Original unmodded model before import in game :
 
@@ -361,9 +361,9 @@ Imported model with missing physic in game:
 
 https://github.com/user-attachments/assets/f34b9a65-9551-40ed-a9b5-9c05413fb551
 
-The model might missing some part of physics after importing to game since some part of the model are using chaoscloth for physic. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
+The model might missing some part of physics after importing to game since some part of the model are using chaoscloth for physics. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
 
-The part of the missing physic might already have been rigged. However,being rigged doesn't mean that dev can't use chaos cloth with it.
+The part of the missing physics might already have been rigged. However, being rigged doesn't mean that game devs can't use chaoscloth with it.
 
 ![image2](https://github.com/user-attachments/assets/f09777b5-7295-495b-ae4b-d4d6c0bbc0dd)
 
@@ -371,7 +371,7 @@ To bring the missing physic back, you'll have to weight-paint that part of the m
 
 ![image3](https://github.com/user-attachments/assets/8f9875ed-2c5f-4b5e-b4f7-6b208b581fe9)
 
-By weight painting on the part that has physic missing , it means the new physic in game wont have the same result as what the original physic game has on your mesh.
+By weight painting on the part that has physics missing , it means the new physic in game wont have the same result as what the original physic game has on your mesh.
 
 However, we are still looking for better solution on this bug. Stay tuned.
 
