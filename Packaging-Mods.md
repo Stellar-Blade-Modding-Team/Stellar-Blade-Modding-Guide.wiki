@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!IMPORTANT]
 > There are two methods to package mods, cooking for windows and then use retoc to create the mod archives, or package directly as archives from the engine.
 For Stellar Blade we currently only use the Packaging process until Retoc will work with the game.
 
@@ -77,4 +77,5 @@ To automate this process of packaging and [installing](https://github.com/Stella
 
 Alternatively we might add more details of Installation if later when Custom Engine is updated for Stellar Blade. Stay Tuned. For now you can use the [Epic Launcher version](https://store.epicgames.com/en-US/download) for the entire mod packaging process.
 
-Next we will move on to the step of [Installing Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods)
+> [!NOTE]
+> Next we will move on to the step of [Installing Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods)
