@@ -345,13 +345,13 @@ If you have PhysicsAssset renamed correctly according to Fmodel and added it in 
 
 ### Method 1: Kinematic Physic (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx))
 
-The bug has been confirmed as to be tied with "Physic Type" setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicSAsset:
+The bug has been confirmed as to be tied with "Physic Type" setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicsAsset:
 
 > Click and open PhysicsAsset> Select all of the constraints (green circles on top left)> Set the physics type to "kinematic"
 
 ![image](https://github.com/user-attachments/assets/b0f9600f-11d6-471f-9bc1-09e91da33447)
 
-This will prevent it from ragdoll after PhysicAsset assigned in PrimaryAssetLabel. Make sure its assigned in your skeleton mesh as well.
+This will prevent it from ragdoll after PhysicsAsset assigned in PrimaryAssetLabel. Make sure its assigned in your skeleton mesh as well.
 
 ## Known issue of missing physics after import & solution:
 
