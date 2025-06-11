@@ -5,7 +5,7 @@ This document is scripted for people who already finished the guide of [Model Im
 Make sure you already have your target model on your disk by following [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files).
 
 
-# Workflow in blender
+# Workflow in Blender
 
 ## Preparation in Blender
 
