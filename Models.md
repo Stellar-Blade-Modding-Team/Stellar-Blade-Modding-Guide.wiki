@@ -353,7 +353,7 @@ If you have PhysicsAssset renamed correctly according to Fmodel and added it in 
 
 The bug has been confirmed as to be tied with "Physic Type" setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicsAsset:
 
-> Click and open PhysicsAsset> Select all of the constraints (green circles on top left)> Set the physics type to "kinematic"
+> Click and open PhysicsAsset> Select all of the constraints (green circles on top left)> >Find "Physic" tab on the right> Set the physics type to "kinematic"
 
 ![image](https://github.com/user-attachments/assets/b0f9600f-11d6-471f-9bc1-09e91da33447)
 
