@@ -336,6 +336,7 @@ If done correctly, the problematic bones that fix themselves in the character se
 
 > [!NOTE] 
 > The list of the Transform Modify Bone List would be the same as above.
+
 > [!IMPORTANT]
 > The Select Node being used is the Wild Card Select Node which is just called Select (not Select Float)_
 
