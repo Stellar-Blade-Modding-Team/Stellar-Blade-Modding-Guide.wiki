@@ -416,7 +416,8 @@ Imported model with missing physics on cloth in game:
 
 https://github.com/user-attachments/assets/f34b9a65-9551-40ed-a9b5-9c05413fb551
 
-The model might missing some part of physics after importing to game since some part of the model are using chaoscloth for physics. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
+> [!NOTE]
+> The model might missing some part of physics after importing to game since some part of the model are using chaoscloth for physics. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
 
 The part of the missing physics might already have been rigged. However, being rigged doesn't mean that game devs can't use chaoscloth with it.
 
