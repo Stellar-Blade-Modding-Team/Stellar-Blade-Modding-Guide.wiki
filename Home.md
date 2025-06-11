@@ -19,7 +19,7 @@ This guide will be continually updating after game releases.
 
 • -_[Misberave](https://github.com/Misberave)_
 
-One experienced UE modder who provided contents on many sections and designer of Wiki page's headline wallpapers.
+One experienced UE modder who provided supports on many sections and designer of Wiki page's headline wallpapers.
 
 • -_[Code Breaker Umbra](https://github.com/xCode-Breakerx)_
 
