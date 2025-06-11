@@ -8,6 +8,8 @@ You can create it in the folder where your model is for easier review, but techn
 
 > Click Add/Import> Miscellaneous> Date Asset >PrimaryAssetLabel
 
+![image3](https://github.com/user-attachments/assets/9b487a0c-e8ea-47da-86ae-ac7a0a4083b6)
+
 Set priority to 1 ( default value 0 is proved to be working but just in case)
 
 Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID: 96
