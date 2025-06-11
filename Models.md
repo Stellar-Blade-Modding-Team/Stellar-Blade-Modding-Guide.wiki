@@ -253,7 +253,7 @@ Rename the AnimBP in UE to what it suppose to be called which reference for your
 
 > Double Click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your renamed AnimBP
 
-Follow this [page]((https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) to create PrimaryAssetLabel and add the animBP in the list.
+Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) to create PrimaryAssetLabel and add the animBP in the list.
 
 Click "Save all" and Package project.
 
