@@ -8,7 +8,7 @@ You can create it in the folder where your model is for easier review, but techn
 
 > Click Add/Import> Miscellaneous> Date Asset >PrimaryAssetLabel
 
-![image3](https://github.com/user-attachments/assets/9b487a0c-e8ea-47da-86ae-ac7a0a4083b6)
+![image34](https://github.com/user-attachments/assets/95b7ddd8-0bc8-4959-ba1c-450abff26173)
 
 Set priority to 1 ( default value 0 is proved to be working but just in case)
 
