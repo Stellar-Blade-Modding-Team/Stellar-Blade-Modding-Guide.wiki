@@ -44,7 +44,7 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 Inside the new window the General Scale should have been 1 if you done everything correct in the previous step.
 
- Click Import model.
+Click "Import Model".
 
 ## Step 3: Mesh Export
 
@@ -338,7 +338,7 @@ If done correctly, the problematic bones that fix themselves in the character se
 > The list of the Transform Modify Bone List would be the same as above.
 
 > [!IMPORTANT]
-> The Select Node being used is the Wild Card Select Node which is just called Select (not Select Float)_
+> The Select Node being used is the Wild Card Select Node which is just called Select (not Select Float)
 
 
 https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
