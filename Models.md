@@ -341,7 +341,7 @@ https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
 
 
 
-If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of [packaging mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), It might leads to ragdoll bug and being invisible most time in game.
+If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of [packaging mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), It might leads to ragdoll bug and being invisible most of time in game.
 
 What you need to do to fix this bug is to go in your Uproject and find your PhysicSAsset:
 
