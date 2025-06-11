@@ -163,7 +163,9 @@ You can rename your custom texture to what the targeted original game texture's 
 > Copy (Ctrl+C) the name from this texture >Paste (Ctrl+V) it to your custom texture which corresponded to it's texture type
 
 # Importing to UE
-Before you import anything in UE, you need to build the folder structure in UE that corresponded to what you saw in fmodel for the texture you replacing. Names of sub folders in UE must be identical as the game has or it won't work. 
+
+> [!NOTE]
+> Before you import anything in UE, you need to build the folder structure in UE that corresponded to what you saw in fmodel for the texture you replacing. Names of sub folders in UE must be identical as the game has or it won't work. 
 
 > *example CH_P_EVE_09_Map01_D
 
