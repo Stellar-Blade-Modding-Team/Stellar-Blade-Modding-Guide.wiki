@@ -1,8 +1,10 @@
 # Overview
 
-In this section we will have  most in game model ID's documented. It will be used for asset searching. Each character section will be scripted with in game names for their own outfits and appearances.
+> [!IMPORTANT]
+> In this section we will have  most in game model ID's documented. It will be used for asset searching. Each character section will be scripted with in game names for their own outfits and appearances.
 
-Tips for asset searching: 
+> [!TIP]
+> Shortcut for asset searching: 
 
 In [FModel](https://github.com/4sval/FModel)
 
