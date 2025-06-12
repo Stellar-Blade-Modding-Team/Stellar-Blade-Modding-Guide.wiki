@@ -169,8 +169,11 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_35
 ### Raven Suit
 > CH_P_EVE_11
+### Office Style
+> CH_P_EVE_37
 ### Crew Style
-> CH_P_EVE_37 
+> CH_P_EVE_37_TypeB
+ 
 ### Black Kunoichi
 > CH_P_EVE_16
 ### White Kunoichi
