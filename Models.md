@@ -441,5 +441,10 @@ By weight painting on the part that has physics missing, it means the new physic
 However, we are still looking for better solution on this bug. Stay tuned.
 
 
+## Pose mode bug with model explosion & solution: 
+
+https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
+
+To be edited.
 
 
