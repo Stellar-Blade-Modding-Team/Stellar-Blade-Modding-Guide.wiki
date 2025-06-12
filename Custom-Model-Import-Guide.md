@@ -140,7 +140,7 @@ Each material will reference certain textures and that's the ones you need to re
 > [!NOTE]
 > For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath in UE according to Fmodel.
 
-You will now have the Skeleton Mesh, Skeleton, Materials, and Physics Asset ready for packaging. As mentioned earlier during the [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue), process to Unreal Engine, simply rename each asset based on its name in FModel. Then, move each asset into the appropriate folder within UE. 
+You will now have the Skeleton Mesh, Skeleton, Materials, and Physics Asset ready for packaging. As mentioned earlier during the [Import process to Unreal Engine](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue), simply rename each asset based on its name in FModel. Then, move each asset into the appropriate folder within UE. 
 
 > [!WARNING]
 > You need to create animBP to fix flipping weight bugs. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-animation-blueprints-fix-found-by-koenji)
