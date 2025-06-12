@@ -319,7 +319,7 @@ All available suits and costumes in game for NPC character Adam.
 ### Emile's head
 > CH_NPC_Adam_Nier_01
 ### I Am Not Santa
-> ID
+> CH_NPC_Adam_Christmas_01 
 
 ## • NPC Drone
 All appearances in game for playable character Eve's Drone buddy.
