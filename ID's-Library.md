@@ -320,6 +320,8 @@ All available suits and costumes in game for NPC character Adam.
 > CH_NPC_Adam_Nier_01
 ### I Am Not Santa
 > CH_NPC_Adam_Christmas_01 
+### Elder Naytiba Adam
+> CH_M_NA_55
 
 ## • NPC Drone
 All appearances in game for playable character Eve's Drone buddy.
