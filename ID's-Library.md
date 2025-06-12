@@ -114,9 +114,9 @@ All available suits and costumes in game for playable character Eve.
 ### Comfort Force
 > CH_P_EVE_39 
 ### Planet Dive Suit (3rd)
-> ID
+> CH_P_EVE_14
 ### Planet Dive Suit (3rd) V2
-> ID
+> CH_P_EVE_14
 ### Daily Sailor
 > CH_P_EVE_05
 ### Comfort Sailor
