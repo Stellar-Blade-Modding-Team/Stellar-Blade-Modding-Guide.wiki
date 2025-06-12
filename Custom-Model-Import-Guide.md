@@ -34,7 +34,7 @@ Head:
 ### Step 4: Rigging custom model
 
 
-## Head Rigging Tutorial
+### Head Rigging Tutorial
 
 
 ### Step 5: Materials for custom model
