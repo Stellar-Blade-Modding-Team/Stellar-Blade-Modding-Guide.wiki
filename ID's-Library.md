@@ -285,11 +285,11 @@ All available suits and costumes in game for NPC character Lilly.
 ### Artemis
 > CH_NPC_01
 ### Stargazer coat
-> ID
+> CH_NPC_Lilly_DX
 ### Rainy Day
-> ID
-### Showering day
-> ID
+> CH_NPC_Lily_02_TypeB 
+### Shower day
+> CH_NPC_Lily_TypeC
 ### Off Duty
 > ID
 ### Day Off
