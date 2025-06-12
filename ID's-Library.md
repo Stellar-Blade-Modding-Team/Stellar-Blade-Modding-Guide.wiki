@@ -240,13 +240,12 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_63
 
 
-
+### Santa Dress
+> CH_P_EVE_Christmas_01 
 ### Photogenic
 > CH_P_EVE_DX
 ### Telegenic
 >  CH_P_EVE_DX_TypeB 
-### Santa Dress
-> CH_P_EVE_Christmas_01 
 ### Angelic Rose Nano Suit
 > CH_P_EVE_Fusion
 ### Iberis' Costume
