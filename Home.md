@@ -72,5 +72,9 @@ One helpful UE Modder who provided the legacy solution for known bugs.
 
 One experienced UE Modder who provided useful knowledges on Textures section.
 
+• -_**Jelly**_
+
+One passionated UE Modder who provided support on collecting ID's.
+
 
 More to be added.
