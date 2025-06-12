@@ -281,9 +281,9 @@ All available suits and costumes in game for playable character Eve.
 
 ## • NPC Lilly
 All available suits and costumes in game for NPC character Lilly.
-> CH_NPC_01
+
 ### Artemis
-> ID
+> CH_NPC_01
 ### Stargazer coat
 > ID
 ### Rainy Day
