@@ -248,7 +248,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_Christmas_01 
 ### Angelic Rose Nano Suit
 > CH_P_EVE_Fusion
-
+### Iberis' Costume
+> CH_P_EVE_IberisCos
 
 ### YoRHa Uniform No. 2 Type B
 > CH_P_EVE_Nier_01
