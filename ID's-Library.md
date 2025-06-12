@@ -66,9 +66,9 @@ All available suits and costumes in game for playable character Eve.
 ### Junk Engineer
 > ID
 ### Black full dress
-> ID
+> CH_P_EVE_23
 ### White full dress
-> ID
+> CH_P_EVE_22
 ### Holliday Rabbit
 > CH_P_EVE_28
 ### Holliday Bunny
