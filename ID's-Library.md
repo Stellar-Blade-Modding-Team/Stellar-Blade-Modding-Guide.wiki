@@ -102,9 +102,9 @@ All available suits and costumes in game for playable character Eve.
 ### Air Ace
 > CH_P_EVE_21 
 ### Daily Knit Dress
-> ID
+> CH_P_EVE_32
 ### Comfort Knit Dress
-> ID
+> CH_P_EVE_32
 ### Daily Mascot
 > CH_P_EVE_18
 ### Comfort Mascot
