@@ -37,7 +37,7 @@ Head:
 
 Once rigging is done for your custom mesh, you need to inspect it's materials for your custom model.
 
-The material names that you see in material property in blender shouldn't matter in unreal. What matter is what materials you assign in unreal directly. Now, it's very convenient that the material slot names match from the get go so that when you import your mesh in UE, it automatically creates the materials with the correct name and you only have to move them to the correct folder.
+The material names that you see in material property in blender shouldn't matter in unreal. What matter is what materials you assign in unreal directly. Now, it's very convenient that the material slot names match from the get go so that when you import your mesh in UE, it automatically creates the material assets with the correct name and you only have to move them to the correct folder.
 
 It is recommended to use the same materials as the base outfit you're replacing to avoid conflicting with other mods or other outfits, but you're technically not restricted to do that.
 
