@@ -92,7 +92,7 @@ All available suits and costumes in game for playable character Eve.
 ### Fluffy Bear
 > CH_P_EVE_45
 ### Pink Bear
-> ID
+> CH_P_EVE_45
 ### Wasteland Adventurer
 > CH_P_EVE_24
 ### Wasteland Explorer
