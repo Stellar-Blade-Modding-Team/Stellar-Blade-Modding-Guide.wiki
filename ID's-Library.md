@@ -50,9 +50,9 @@ All available suits and costumes in game for playable character Eve.
 ### Orca Pathfinder
 > CH_P_EVE_15
 ### Cybernetic Dress
-> ID
+> CH_P_EVE_31 
 ### Cybernetic Suit
-> ID
+> CH_P_EVE_31 
 ### Prototype Planet Dive Suit
 > CH_P_EVE_14
 ### Prototype Planet Dive Suit V2
