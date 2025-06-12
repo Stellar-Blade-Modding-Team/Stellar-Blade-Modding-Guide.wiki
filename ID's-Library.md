@@ -30,15 +30,15 @@ All available suits and costumes in game for playable character Eve.
 ### Emerald Fashion
 > ID
 ### Stargazer Suit
-> ID
+> CH_P_EVE_29_TypeB
 ### Planet Dive Suit (2nd)
 > ID
 ### Planet Dive Suit (2nd) V2
 > ID
 ### Keyhole Suit
-> ID
+> CH_P_EVE_29
 ### Keyhole Dress
-> ID
+> CH_P_EVE_29_TypeC 
 ### Peony
 > ID
 ### Orca Explorer
