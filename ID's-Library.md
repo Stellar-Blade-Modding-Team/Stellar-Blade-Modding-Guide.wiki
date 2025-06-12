@@ -132,7 +132,7 @@ All available suits and costumes in game for playable character Eve.
 ### La Vie en Rose
 > ID
 ### Ocean Maid
-> ID
+> CH_P_EVE_27
 ### Planet Dive Suit (6th)
 > ID
 ### Planet Dive Suit (6th) V2
