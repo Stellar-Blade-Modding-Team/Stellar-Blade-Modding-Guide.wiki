@@ -115,7 +115,7 @@ If you already renamed material slots of your custom model following by what tar
 
 ![Capture2](https://github.com/user-attachments/assets/878c0f97-fd43-4962-93af-b311d9b4b2d9)
 
-If your custom model has its own material slot name from blender for example "Apple", this means when the custom model is imported in UE, the material MI_CH_P_EVE_09_Suit would not have been created, instead you'd have a material called "apple".
+If your custom model has its own material slot name from blender for example "Apple", this means when the custom model is imported in UE, the material MI_CH_P_EVE_09_Suit would not have been created, instead you'd have a material called "Apple".
 
 Because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as Material.
 
