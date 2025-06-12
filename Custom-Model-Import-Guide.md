@@ -109,21 +109,21 @@ The new material names will be synced with what they were named in blender upon 
 You will see each material has a "Slot Name": the material slot name from blender.
 These are not actual material names for your asset.
 
-If you already renamed material slots of your custom model following by what target model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the "Slot Name" to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
-
 ![Capture](https://github.com/user-attachments/assets/0fcdd846-45b8-4e50-9cb4-adf030462a2f)
 
-If your custom model has its own material slot name from blender for example "Apple", this means when the custom model is imported in UE, the material MI_CH_P_EVE_09_Suit would not have been created, instead you'd have a material called "Apple".
+If you already renamed material slots of your custom model following by what target model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the "Slot Name" to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
 
 ![Capture3](https://github.com/user-attachments/assets/9500cd09-ed92-4487-af24-49b1c8fdb19a)
 
-If you didn't have MI_CH_P_EVE_09_Suit imported with your model, you need to click on the "Apple" material and rename it.
+If your custom model has its own material slot name from blender for example "Apple", this means when the custom model is imported in UE, the material MI_CH_P_EVE_09_Suit would not have been created. Instead you'd have a material called "Apple".
 
 ![Capture232](https://github.com/user-attachments/assets/87b1829e-f7f8-4cab-9145-05f6d07f4a79)
 
-If you have MI_CH_P_EVE_09_Suit mat already imported in UE ,because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as Material.
+If you didn't have MI_CH_P_EVE_09_Suit imported with your model, you need to click on the "Apple" material and rename it.
 
 ![Capture2](https://github.com/user-attachments/assets/878c0f97-fd43-4962-93af-b311d9b4b2d9)
+
+If you have MI_CH_P_EVE_09_Suit mat already imported in UE, because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as Material.
 
 That means we can have like 100 material in UE with random Slot Name, but select actual material for each of these to be applied in game.
 
