@@ -140,7 +140,7 @@ All available suits and costumes in game for playable character Eve.
 ### Punk Top
 > CH_P_EVE_07
 ### Punk Style
-> 
+> ID
 ### Motivation
 > ID
 ### Resonance
