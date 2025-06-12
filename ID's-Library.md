@@ -309,9 +309,9 @@ All available suits and costumes in game for NPC character Adam.
 ### Stargazer Wear
 > ID
 ### Junk Man
-> ID
-### Legman
-> ID
+> CH_NPC_Adam_02
+### Ragman
+> CH_NPC_Adam_02_TypeB
 ### Chameleon
 > ID
 ### Nightjar
