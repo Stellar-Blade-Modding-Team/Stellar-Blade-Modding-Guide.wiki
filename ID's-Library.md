@@ -205,6 +205,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_34
 ### Planet Diving Suit (Capitan) (Tachy Suit)
 > CH_P_EVE_10
+### Ocean Maid and Type B
+> CH_P_EVE_27
 
 ### Scarlet Costume
 > CH_P_EVE_Nikke_01 
