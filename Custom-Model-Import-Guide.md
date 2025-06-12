@@ -132,7 +132,7 @@ That means we can have like 100 material in UE with random Slot Name, but select
 
 Each material will reference certain textures and that's the ones you need to replace (you can inspect what textures each material uses in FModel).
 
-### Step 2: Matching asset information in UE
+### Step 2: Make it match in UE
 
 > [!NOTE]
 > For your imported textures in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and complete settings with each texture for the custom model. 
