@@ -17,10 +17,7 @@ Double click on the uasset you looking for. Fmodel will navigate you to the subf
 ## • Main Character Eve
 All available suits and costumes in game for playable character Eve.
 
-### Skin Suit
-> CH_P_EVE_InnerSuit
-### Skin Suit (Blue)
-> CH_P_EVE_InnerSuit1
+
 
 ### Four Seconds Biker
 > CH_P_EVE_02
@@ -250,6 +247,10 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_Fusion
 ### Iberis' Costume
 > CH_P_EVE_IberisCos
+### Skin Suit
+> CH_P_EVE_InnerSuit
+### Skin Suit (Blue)
+> CH_P_EVE_InnerSuit1
 ### Crimson Wings
 > CH_P_EVE_OneMillion_01
 ### Rael's Outfit
