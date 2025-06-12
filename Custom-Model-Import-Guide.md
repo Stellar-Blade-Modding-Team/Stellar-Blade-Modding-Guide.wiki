@@ -35,6 +35,25 @@ Head:
 
 ### Step5: Exporting custom model
 
+Once rigging is done for your custom mesh, you need to inspect it's materials for your custom model.
+
+The material names that you see in material property in blender shouldn't matter in unreal. What matter is what materials you assign in unreal directly. Now, it's very convenient that the material slot names match from the get go so that when you import your mesh in UE, it automatically creates the materials with the correct name and you only have to move them to the correct folder.
+
+It is recommended to use the same materials as the base outfit you're replacing to avoid conflicting with other mods or other outfits, but you're technically not restricted to do that.
+
+You cannot exceed the number of materials that are used in game, this material isn't the "slot" you see in material property in blender but what the targeted model uses for it's texture sets.
+
+For easier understanding, EVE09 has 7 material slots in blender, but these material slots doesn't mean they have 7 different set of textures. It can be that it has two material slots that share the same textures. When it comes to replacing, your custom mesh can contain as many material slots you want, as long the total texture sets it's containing are not more than what EVE09 can have.
+
+That means you can separate your mesh into 100 pieces for 100 material slots, as long they are not using more than what eve09 can have for texture sets.
+
+If its more than what total texture sets EVE09 contains, you need to merge textures for your custom mesh to not exceed the total count of texture sets your targeted model can use.
+
+> [!NOTE]
+> Alternatively with custom material you can break this rule but we can cover that later.
+
+
+
 Work in progress.
 
 
