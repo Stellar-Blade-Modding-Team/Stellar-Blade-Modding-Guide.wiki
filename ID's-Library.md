@@ -128,7 +128,7 @@ All available suits and costumes in game for playable character Eve.
 ### Black Wave
 > CH_P_EVE_06
 ### Wild Wave
-> ID
+> CH_P_EVE_06_TypeB
 ### Cybernetic Bondage
 > CH_P_EVE_19
 ### Automatic Bondage
@@ -146,7 +146,7 @@ All available suits and costumes in game for playable character Eve.
 ### Punk Top
 > CH_P_EVE_07
 ### Punk Style
-> CH_P_EVE_07
+> CH_P_EVE_07_Type_B
 ### Motivation
 > CH_P_EVE_25
 ### Resonance
