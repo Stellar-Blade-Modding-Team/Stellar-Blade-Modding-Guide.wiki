@@ -133,22 +133,22 @@ But each material will reference certain textures and that's the ones you need t
 
 However this does not apply when you created custom materials, which we will cover later.
 
+### Step 2: Matching asset information in UE
+
 > [!NOTE]
 > For your imported textures in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and complete settings with each texture for the custom model. 
 
 > [!NOTE]
-> For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath according to Fmodel.
+> For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath in UE according to Fmodel.
 
-
-You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset prepared to be packaged .As mentioned earlier from [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
+You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset prepared to be packaged. As mentioned earlier from [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
 
 > [!WARNING]
 > You need to create animBP to fix flipping weight bugs. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-animation-blueprints-fix-found-by-koenji)
 
 
-### Step 2: 
+### Step 3: Packaging your Custom Model MoD
 
-### Step 3:
+Once all your asset information and filepath are matched with Fmodel, you can start cooking your mod by following steps from [Packging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
-Work in progress.
 
