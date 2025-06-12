@@ -66,6 +66,10 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_14
 ### Prototype Planet Diving Suit 
 > CH_P_EVE_14
+### Orca Engineer
+> CH_P_EVE_15 
+### Orca Techie
+> CH_P_EVE_15_V02_TypeB
 ### Orca Explorer
 > CH_P_EVE_15
 ### Orca Pathfinder
@@ -239,10 +243,7 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_63
 
 
-### Orca Engineer
-> ID
-### Orca Techi
-> ID
+
 ### Photogenic
 > CH_P_EVE_DX
 ### Telegenic
