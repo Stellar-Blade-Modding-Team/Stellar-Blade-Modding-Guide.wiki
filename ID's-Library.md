@@ -260,7 +260,7 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_Nier_01
 ### YoRHa Uniform 1
 > CH_P_EVE_Nier_02 
-### YoRHa Unofficial Ceremonial Uniform
+### YoRHa Unofficial Ceremonial Attire
 > CH_P_EVE_Nier_03
 ### YoRHa Type A No. 2
 > CH_P_EVE_Nier_04
