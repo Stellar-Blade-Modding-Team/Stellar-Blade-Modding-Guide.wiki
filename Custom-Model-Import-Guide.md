@@ -43,13 +43,19 @@ The material names that you see in material property in blender shouldn't matter
 
 It is recommended to use the same materials as the target model you're replacing to avoid conflicting with other mods or other outfits, but you're technically not restricted to do that.
 
-Be aware that the target model you want to replace has a limited number of texture slots available. Make sure your mod does not exceed this limit when adding and replacing the game textures.
+Be aware that the target model you want to replace has a limited number of texture slots available. When adding or replacing textures in your mod, ensure you do not exceed this limit. 
+
+Typically but not always: each material uses one diffuse texture, one normal map, and potentially one ORM texture (occlusion, roughness, metallic).
+
+![Capture](https://github.com/user-attachments/assets/cc162075-5b03-48a6-a266-f50a2cf80659)
+
+Before proceeding, inspect the target model you're replacing using FModel to determine how many textures are available for modification. When baking and preparing your own textures, stay within this limit to avoid issues.
 
 For easier understanding, EVE09 has 7 material slots in blender, but these material slots doesn't mean they have 7 different set of textures. It can be that it has two material slots that share the same texture slots. When it comes to replacing, your custom mesh can contain as many material slots you want, as long the total texture slots it's containing are not more than what EVE09 can have.
 
 That means you can separate your mesh into 100 pieces for 100 material slots, as long they are not using more than what eve09 can have for texture slots.
 
-If its more than what total texture sets EVE09 contains, you need to merge textures for your custom mesh to not exceed the total count of texture slots your target model can use.
+If your mod requires more textures than the target model supports, consider merging some of them and adjusting your UVs accordingly. 
 
 ### Step 6: Exporting custom model
 
