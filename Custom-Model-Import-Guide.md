@@ -127,7 +127,9 @@ If you have MI_CH_P_EVE_09_Suit mat already imported in UE, because you know tha
 
 That means we can have like 100 material in UE with random Slot Name, but select actual material for each of these to be applied in game.
 
-You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset.
+Keep in mind that these material asset are more about saying " this material affects this part of the mesh" and the other materials for other parts etc.
+
+You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset. As mentioned earlier from Importing in UE page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
 
 ### Step 2: 
 
