@@ -62,7 +62,7 @@ All available suits and costumes in game for playable character Eve.
 ### Four Seconds Biker
 > CH_P_EVE_02
 ### Daily Denim
-> ID
+> CH_P_EVE_04
 ### Four Seconds Denim
 > CH_P_EVE_04_TypeB
 ### Junk mechanic
