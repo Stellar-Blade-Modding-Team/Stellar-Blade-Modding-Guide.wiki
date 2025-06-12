@@ -444,8 +444,8 @@ All available other NPCs in the game.
 > CH_NPC_Dororong
 ### VIP Guard
 > CH_NPC_VIPGuard
-### XionElder
-> CH_NPC_Xion Elder
+### Xion Elder
+> CH_NPC_XionElder
 ### Xion Guard
 > CH_NPC_XionGuard
 ### Mann
