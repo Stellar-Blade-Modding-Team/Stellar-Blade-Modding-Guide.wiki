@@ -307,7 +307,7 @@ All available suits and costumes in game for NPC character Adam.
 ### Sewer Rat
 > CH_NPC_Adam_01
 ### Stargazer Wear
-> ID
+> CH_NPC_Adam_DX
 ### Junk Man
 > CH_NPC_Adam_02
 ### Ragman
