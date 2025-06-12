@@ -42,9 +42,9 @@ All available suits and costumes in game for playable character Eve.
 ### Peony
 > ID
 ### Orca Explorer
-> ID
+> CH_P_EVE_15
 ### Orca Pathfinder
-> ID
+> CH_P_EVE_15
 ### Cybernetic Dress
 > ID
 ### Cybernetic Suit
