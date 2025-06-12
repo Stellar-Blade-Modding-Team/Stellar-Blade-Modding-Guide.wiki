@@ -146,7 +146,7 @@ You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset prepared t
 > You need to create animBP to fix flipping weight bugs. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-animation-blueprints-fix-found-by-koenji)
 
 
-### Step 3: Packaging your Custom Model MoD
+### Step 3: Packaging your Custom Model MOD
 
 Once all your asset names and filepath are matched in UE according to Fmodel, you can start cooking your mod by following steps from [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
