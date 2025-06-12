@@ -148,6 +148,6 @@ You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset prepared t
 
 ### Step 3: Packaging your Custom Model MoD
 
-Once all your asset names and filepath are matched in UE according to Fmodel, you can start cooking your mod by following steps from [Packging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+Once all your asset names and filepath are matched in UE according to Fmodel, you can start cooking your mod by following steps from [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
 
