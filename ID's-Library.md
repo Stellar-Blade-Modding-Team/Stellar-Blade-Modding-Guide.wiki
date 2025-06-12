@@ -155,6 +155,10 @@ All available suits and costumes in game for playable character Eve.
 > ID
 ### Orca Techi
 > ID
+### Orca Pathfinder
+> CH_P_EVE_42
+### Orca Exploration Suit
+> CH_P_EVE_42
 ### Black Rose
 > CH_P_EVE_20
 ### Angelic Rose
