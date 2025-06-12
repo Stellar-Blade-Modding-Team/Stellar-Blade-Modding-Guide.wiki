@@ -78,9 +78,9 @@ All available suits and costumes in game for playable character Eve.
 ### Holliday Bunny
 > CH_P_EVE_28NH
 ### Racers High
-> ID
+> CH_P_EVE_41
 ### Speeders High
-> ID
+> CH_P_EVE_41
 ### Cyber Magician
 > CH_P_EVE_40
 ### Cyber ​​Trickster
