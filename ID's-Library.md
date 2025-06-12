@@ -126,7 +126,7 @@ All available suits and costumes in game for playable character Eve.
 ### Wild Wave
 > ID
 ### Cybernetic Bondage
-> ID
+> CH_P_EVE_19
 ### Automatic Bondage
 > ID
 ### La Vie en Rose
