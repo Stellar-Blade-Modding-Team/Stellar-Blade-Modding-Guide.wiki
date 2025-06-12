@@ -96,7 +96,7 @@ All available suits and costumes in game for playable character Eve.
 ### Sky Ace
 > ID 
 ### Air Ace
-> CH_P_EVE_16
+> CH_P_EVE_09_V02
 ### Daily Knit Dress
 > ID
 ### Comfort Knit Dress
@@ -114,7 +114,7 @@ All available suits and costumes in game for playable character Eve.
 ### Planet Dive Suit (3rd) V2
 > ID
 ### Daily Sailor
-> ID
+> CH_P_EVE_05
 ### Comfort Sailor
 > ID
 ### Blue Monsoon
@@ -122,7 +122,7 @@ All available suits and costumes in game for playable character Eve.
 ### White Monsoon
 > ID
 ### Black Wave
-> ID
+> CH_P_EVE_06
 ### Wild Wave
 > ID
 ### Cybernetic Bondage
@@ -138,9 +138,9 @@ All available suits and costumes in game for playable character Eve.
 ### Planet Dive Suit (6th) V2
 > CH_P_EVE_08
 ### Punk Top
-> ID
+> CH_P_EVE_07
 ### Punk Style
-> ID
+> 
 ### Motivation
 > ID
 ### Resonance
