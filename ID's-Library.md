@@ -131,8 +131,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_06_TypeB
 ### Cybernetic Bondage
 > CH_P_EVE_19
-### Automatic Bondage
-> ID
+### Autonetic Bondage
+> CH_P_EVE_19_TypeB
 ### La Vie en Rose
 > CH_P_EVE_20
 ### Ocean Maid
