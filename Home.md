@@ -35,7 +35,7 @@ One experienced UE Modder who provided source document and tips on Materials sec
 
 • -_**[HaiseSaeye](https://github.com/HaiseSaeye)**_
 
-One experienced UE Modder who provided huge supports on IDs Collecting.
+One experienced UE Modder who provided supports on IDs Collecting.
 
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
