@@ -145,7 +145,7 @@ As mentioned earlier during the [Import process to Unreal Engine](https://github
 > [!WARNING]
 > You need to create Animation Blueprints to fix flipping weight bugs. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-animation-blueprints-fix-found-by-koenji)
 
-You will now have the Textures, Skeleton Mesh, Skeleton, Materials, Animation Blueprints and Physics Asset ready for packaging.
+You will now have the Textures, Skeleton Mesh, Skeleton, Animation Blueprints and Physics Asset ready for packaging.
 
 
 ### Step 3: Packaging your Custom Model MOD
