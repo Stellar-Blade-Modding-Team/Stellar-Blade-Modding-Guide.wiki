@@ -133,9 +133,16 @@ But each material will reference certain textures and that's the ones you need t
 
 However this does not apply when you created custom materials, which we will cover later.
 
-For your imported texture in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and finish setting for each textures of your custom model. 
+> > [!NOTE]
+> For your imported textures in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and complete settings with each texture for the custom model. 
 
-You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset. As mentioned earlier from [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
+For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the step of [Asset inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath according to Fmodel.
+
+
+You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset prepared to be packaged .As mentioned earlier from [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
+
+> [!WARNING]
+> You need to create animBP to fix flipping weight bugs. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-animation-blueprints-fix-found-by-koenji)
 
 
 ### Step 2: 
