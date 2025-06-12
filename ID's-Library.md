@@ -194,13 +194,13 @@ All available suits and costumes in game for playable character Eve.
 ### Santa Dress
 > ID
 ### YoRHa Uniform No. 2 Type B
-> ID
+> CH_P_EVE_Nier_01
 ### YoRHa Uniform 1
-> ID
+> CH_P_EVE_Nier_02 
 ### YoRHa Unofficial Ceremonial Uniform
-> ID
+> CH_P_EVE_Nier_03
 ### YoRHa Type A No. 2
-> ID
+> CH_P_EVE_Nier_04
 ### Moutan Peony
 > CH_P_EVE_34
 
