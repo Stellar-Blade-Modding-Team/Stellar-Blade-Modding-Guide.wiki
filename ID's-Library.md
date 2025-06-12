@@ -341,7 +341,7 @@ All appearances in game for playable character Eve's Drone buddy.
 ### Rudolph pack
 > ID
 
-## • Other NPCs and Monsters
+## • Other NPCs
 All available other NPCs in the game.
 
 ### Soldier
@@ -364,6 +364,8 @@ All available other NPCs in the game.
 > CH_NPC_Tachy
 ### DORO
 > CH_NPC_Dororong
+
+## • Monsters
 
 ### Monster Raven
 > CH_M_MA_53
