@@ -19,11 +19,11 @@ All available suits and costumes in game for playable character Eve.
 
 ### Skin Suit
 > CH_P_EVE_InnerSuit
-### Planet Dive Suit (7th)
+### Planet Diving Suit (7th)
 > CH_P_EVE_09
-### Planet Dive Suit (7th) V2
+### Planet Diving Suit (7th) V2
 > CH_P_EVE_09_TypeB
-### Planet Dive Suit (7th) V3
+### Planet Diving Suit (7th) V3
 > CH_P_EVE_09_TypeC 
 ### Red Passion
 > CH_P_EVE_26
@@ -31,9 +31,9 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_26
 ### Stargazer Suit
 > CH_P_EVE_29_TypeB
-### Planet Dive Suit (2nd)
+### Planet Diving Suit Suit (2nd)
 > CH_P_EVE_30 
-### Planet Dive Suit (2nd) V2
+### Planet Diving Suit Suit (2nd) V2
 > CH_P_EVE_30 
 ### Keyhole Suit
 > CH_P_EVE_29
@@ -53,9 +53,9 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_31 
 ### Cybernetic Suit
 > CH_P_EVE_31 
-### Prototype Planet Dive Suit
+### Prototype Planet Diving Suit 
 > CH_P_EVE_14
-### Prototype Planet Dive Suit V2
+### Prototype Planet Diving Suit V2
 > CH_P_EVE_08
 ### Daily Biker
 > CH_P_EVE_03
@@ -139,9 +139,9 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_27
 ### Planet Diving Suit (Capitan) (Tachy Suit)
 > CH_P_EVE_10
-### Planet Dive Suit (6th)
+### Planet Diving Suit (6th)
 > ID
-### Planet Dive Suit (6th) V2
+### Planet Diving Suit (6th) V2
 > CH_P_EVE_08
 ### Punk Top
 > CH_P_EVE_07
