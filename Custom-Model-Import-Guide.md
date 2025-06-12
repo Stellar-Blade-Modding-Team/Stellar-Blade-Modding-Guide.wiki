@@ -25,15 +25,15 @@ Head:
 > CH_P_EVE_Face_Jali3
 
 
-### Step1: Importing custom model
+### Step 1: Importing custom model
 
-### Step2: Posing custom model
+### Step 2: Posing custom model
 
-### Step3: Sculpting custom model
+### Step 3: Sculpting custom model
 
-### Step4: Rigging custom model
+### Step 4: Rigging custom model
 
-### Step5: Materials for custom model
+### Step 5: Materials for custom model
 
 Once rigging is done for your custom mesh, you need to inspect it's materials for your custom model.
 
@@ -51,7 +51,7 @@ That means you can separate your mesh into 100 pieces for 100 material slots, as
 
 If its more than what total texture sets EVE09 contains, you need to merge textures for your custom mesh to not exceed the total count of texture sets your targeted model can use.
 
-### Step6: Exporting custom model
+### Step 6: Exporting custom model
 
 > [!NOTE]
 > Alternatively with custom material you can break this rule but we can cover that later.
