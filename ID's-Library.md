@@ -253,6 +253,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_IberisCos
 ### Crimson Wings
 > CH_P_EVE_OneMillion_01
+### Rael's Outfit
+> CH_P_EVE_RoyalGuard_01
 
 ### YoRHa Uniform No. 2 Type B
 > CH_P_EVE_Nier_01
