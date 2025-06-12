@@ -137,6 +137,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_20
 ### Ocean Maid
 > CH_P_EVE_27
+### Planet Diving Suit (Capitan) (Tachy Suit)
+> CH_P_EVE_10
 ### Planet Dive Suit (6th)
 > ID
 ### Planet Dive Suit (6th) V2
@@ -206,10 +208,7 @@ All available suits and costumes in game for playable character Eve.
 ### YoRHa Type A No. 2
 > CH_P_EVE_Nier_04
 
-### Planet Diving Suit (Capitan) (Tachy Suit)
-> CH_P_EVE_10
-### Ocean Maid and Type B
-> CH_P_EVE_27
+
 
 ### Scarlet Costume
 > CH_P_EVE_Nikke_01 
