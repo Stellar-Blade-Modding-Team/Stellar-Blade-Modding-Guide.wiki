@@ -62,7 +62,7 @@ If your mod requires more textures than the target model supports, consider merg
 
 ### Step 6: Exporting custom model
 
-
+Exporting your custom model from blender would be the same as what been mentioned earlier in Model page. Follow the export setting from [Mesh Export](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#step-3-mesh-export).
 
 
 Work in progress.
