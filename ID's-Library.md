@@ -313,9 +313,9 @@ All available suits and costumes in game for NPC character Adam.
 ### Ragman
 > CH_NPC_Adam_02_TypeB
 ### Chameleon
-> ID
-### Nightjar
-> ID
+> CH_NPC_Adam_03
+### Nighthawk
+> CH_NPC_Adam_03_TypeB
 ### Emile's head
 > CH_NPC_Adam_Nier_01
 ### I Am Not Santa
