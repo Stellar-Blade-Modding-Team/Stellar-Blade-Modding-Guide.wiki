@@ -110,9 +110,9 @@ All available suits and costumes in game for playable character Eve.
 ### Comfort Mascot
 > CH_P_EVE_18
 ### Daily Force
-> ID
+> CH_P_EVE_39 
 ### Comfort Force
-> ID
+> CH_P_EVE_39 
 ### Planet Dive Suit (3rd)
 > ID
 ### Planet Dive Suit (3rd) V2
