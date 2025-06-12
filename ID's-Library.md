@@ -82,9 +82,9 @@ All available suits and costumes in game for playable character Eve.
 ### Cyber ​​Trickster
 > ID
 ### Sporty Yellow
-> ID
+> CH_P_EVE_17
 ### Sporty Energy
-> ID
+> CH_P_EVE_17
 ### Fluffy Bear
 > CH_P_EVE_45
 ### Pink Bear
@@ -162,11 +162,11 @@ All available suits and costumes in game for playable character Eve.
 ### Red Pearl
 > ID
 ### Raven Suit
-> ID
+> CH_P_EVE_11
 ### Crew Style
 > ID
 ### Black Kunoichi
-> ID
+> CH_P_EVE_16
 ### White Kunoichi
 > CH_P_EVE_16
 ### Midsummer Alice
@@ -203,6 +203,9 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_Nier_04
 ### Moutan Peony
 > CH_P_EVE_34
+### Planet Diving Suit (Capitan) (Tachy Suit)
+> CH_P_EVE_10
+
 ### Scarlet Costume
 > CH_P_EVE_Nikke_01 
 ### Dorothy Costume
