@@ -120,7 +120,7 @@ All available suits and costumes in game for playable character Eve.
 ### Daily Sailor
 > CH_P_EVE_05
 ### Comfort Sailor
-> ID
+> CH_P_EVE_05
 ### Blue Monsoon
 > CH_P_EVE_43
 ### White Monsoon
