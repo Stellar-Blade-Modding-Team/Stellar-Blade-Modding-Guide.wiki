@@ -71,8 +71,6 @@ Exporting your custom model from blender would be the same as what been mentione
 
 
 
-Work in progress.
-
 
 # Workflow in UE
 
