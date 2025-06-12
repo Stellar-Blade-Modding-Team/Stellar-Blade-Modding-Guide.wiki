@@ -90,9 +90,9 @@ All available suits and costumes in game for playable character Eve.
 ### Pink Bear
 > ID
 ### Wasteland Adventurer
-> ID
+> CH_P_EVE_24
 ### Wasteland Explorer
-> ID
+> CH_P_EVE_24
 ### Sky Ace
 > CH_P_EVE_21 
 ### Air Ace
