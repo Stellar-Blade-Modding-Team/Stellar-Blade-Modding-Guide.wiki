@@ -117,7 +117,11 @@ If your custom model has its own material slot name from blender for example "Ap
 
 ![Capture3](https://github.com/user-attachments/assets/9500cd09-ed92-4487-af24-49b1c8fdb19a)
 
-Because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as Material.
+If you didn't have MI_CH_P_EVE_09_Suit imported with your model, you need to click on the "Apple" material and rename it.
+
+![Capture232](https://github.com/user-attachments/assets/87b1829e-f7f8-4cab-9145-05f6d07f4a79)
+
+If you have MI_CH_P_EVE_09_Suit mat already imported in UE ,because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as Material.
 
 ![Capture2](https://github.com/user-attachments/assets/878c0f97-fd43-4962-93af-b311d9b4b2d9)
 
