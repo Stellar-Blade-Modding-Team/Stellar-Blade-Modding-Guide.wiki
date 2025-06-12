@@ -203,6 +203,19 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_Nier_04
 ### Moutan Peony
 > CH_P_EVE_34
+### Scarlet Costume
+> CH_P_EVE_Nikke_01 
+### Dorothy Costume
+> CH_P_EVE_Nikke_02
+### Rapi Costume
+> CH_P_EVE_Nikke_03
+### Anis Costume
+> CH_P_EVE_Nikke_04
+### Modernia Costume
+> CH_P_EVE_Nikke_05
+### Alice Costume 
+> CH_P_EVE_Nikke_06
+
 
 ## • NPC Lilly
 All available suits and costumes in game for NPC character Lilly.
