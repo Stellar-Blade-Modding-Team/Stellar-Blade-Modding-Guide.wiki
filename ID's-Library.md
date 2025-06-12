@@ -267,15 +267,15 @@ All available suits and costumes in game for playable character Eve.
 
 ### Scarlet Costume
 > CH_P_EVE_Nikke_01 
-### Dorothy Costume
+### Elegant Dress (Dorothy)
 > CH_P_EVE_Nikke_02
-### Rapi Costume
+### Elysion Combat Uniform (Rapi)
 > CH_P_EVE_Nikke_03
-### Anis Costume
+### Never Look Back (Anis)
 > CH_P_EVE_Nikke_04
-### Modernia Costume
+### Missing Link (Modernia)
 > CH_P_EVE_Nikke_05
-### Alice Costume 
+### Cooling Suit (Alice)
 > CH_P_EVE_Nikke_06
 
 
