@@ -82,9 +82,9 @@ All available suits and costumes in game for playable character Eve.
 ### Speeders High
 > ID
 ### Cyber Magician
-> ID
+> CH_P_EVE_40
 ### Cyber ​​Trickster
-> ID
+> CH_P_EVE_40
 ### Sporty Yellow
 > CH_P_EVE_17
 ### Sporty Energy
@@ -187,7 +187,7 @@ All available suits and costumes in game for playable character Eve.
 ### Four Seconds Destroyed Denim
 > ID
 ### Cyber ​​Illusionist
-> ID
+> CH_P_EVE_40
 ### Wave Oblique Monokini
 > ID
 ### Wave Diver Bikini
