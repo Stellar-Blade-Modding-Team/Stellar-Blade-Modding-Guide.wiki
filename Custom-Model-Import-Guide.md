@@ -127,9 +127,11 @@ If you have MI_CH_P_EVE_09_Suit mat already imported in UE, because you know tha
 
 That means we can have like 100 material in UE with random Slot Name, but select actual material for each of these to be applied in game.
 
-Keep in mind that these material asset are more about saying " this material affects this part of the mesh" and the other materials for other parts etc. Materials in UE are just dummy files to be referenced in the mesh, since we don't package them we don't need to edit them at all
-but each material will reference certain textures and that's the ones you need to replace (you can check in FMdel what textures each material uses).
+> [!NOTE]
+> Keep in mind that these material assets are more about saying" this material affects this part of the mesh" and the other materials for other parts etc. Materials in UE are just dummy files to be referenced in the mesh, since we don't package them we don't need to edit them at all.
+But each material will reference certain textures and that's the ones you need to replace (you can inspect what textures each material uses in FModel).
 
+However this does not apply when its custom material, which we will cover later.
 
 You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset. As mentioned earlier from [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
 
