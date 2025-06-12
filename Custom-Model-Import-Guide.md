@@ -100,7 +100,7 @@ what happens is the following:
 
 You imported your custom mesh in your project.
 
-You select "create materials" and it will create the material assets for the custom mesh.
+By default your importing setting already selected "create materials" and it will create the material assets for the custom mesh.
 
 The new material names will be synced with what they were named in blender upon import.
 
