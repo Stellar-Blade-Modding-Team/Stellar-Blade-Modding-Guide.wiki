@@ -113,6 +113,7 @@ These are not actual material names for your asset.
 
 If you already renamed material slots of your custom model following by what target model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the "Slot Name" to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
 
+You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset.
 
 ### Step 2: 
 
