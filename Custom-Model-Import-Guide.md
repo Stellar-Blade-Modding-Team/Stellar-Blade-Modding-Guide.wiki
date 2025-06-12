@@ -109,15 +109,15 @@ The new material names will be synced with what they were named in blender upon 
 You will see each material has a "Slot Name": the material slot name from blender.
 These are not actual material names for your asset.
 
-![Capture](https://github.com/user-attachments/assets/0fcdd846-45b8-4e50-9cb4-adf030462a2f)
-
 If you already renamed material slots of your custom model following by what target model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the "Slot Name" to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
 
-![Capture2](https://github.com/user-attachments/assets/878c0f97-fd43-4962-93af-b311d9b4b2d9)
+![Capture](https://github.com/user-attachments/assets/0fcdd846-45b8-4e50-9cb4-adf030462a2f)
 
 If your custom model has its own material slot name from blender for example "Apple", this means when the custom model is imported in UE, the material MI_CH_P_EVE_09_Suit would not have been created, instead you'd have a material called "Apple".
 
 Because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as Material.
+
+![Capture2](https://github.com/user-attachments/assets/878c0f97-fd43-4962-93af-b311d9b4b2d9)
 
 That means we can have like 100 material in UE with random Slot Name, but select actual material for each of these fpr it be applied in game.
 
