@@ -201,7 +201,9 @@ All available suits and costumes in game for playable character Eve.
 ### Wave Diver Bikini
 > ID
 ### Four Seconds Everyday Wear
-> ID
+> CH_P_EVE_50
+### Four Seconds Essential Wear
+> CH_P_EVE_50
 ### Neurolink Skin
 > ID
 ### Four Seconds Black Denim
