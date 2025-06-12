@@ -32,9 +32,9 @@ All available suits and costumes in game for playable character Eve.
 ### Stargazer Suit
 > CH_P_EVE_29_TypeB
 ### Planet Dive Suit (2nd)
-> ID
+> CH_P_EVE_30 
 ### Planet Dive Suit (2nd) V2
-> ID
+> CH_P_EVE_30 
 ### Keyhole Suit
 > CH_P_EVE_29
 ### Keyhole Dress
