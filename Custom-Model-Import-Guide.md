@@ -123,7 +123,7 @@ If you didn't have MI_CH_P_EVE_09_Suit imported with your model, you need to cli
 
 ![Capture2](https://github.com/user-attachments/assets/878c0f97-fd43-4962-93af-b311d9b4b2d9)
 
-If you have MI_CH_P_EVE_09_Suit mat already imported in UE, because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as Material.
+If you have MI_CH_P_EVE_09_Suit mat already imported in UE, because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as an existed Material for it.
 
 That means we can have like 100 material in UE with random Slot Name, but select actual material for each of these to be applied in game.
 
