@@ -142,9 +142,9 @@ All available suits and costumes in game for playable character Eve.
 ### Punk Style
 > ID
 ### Motivation
-> ID
+> CH_P_EVE_25
 ### Resonance
-> ID
+> CH_P_EVE_25
 ### Orca Engineer
 > ID
 ### Orca Techi
