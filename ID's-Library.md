@@ -150,9 +150,9 @@ All available suits and costumes in game for playable character Eve.
 ### Orca Techi
 > ID
 ### Black Rose
-> ID
+> CH_P_EVE_20
 ### Angelic Rose
-> ID
+> CH_P_EVE_20
 ### Photogenic
 > ID
 ### Telegenic
