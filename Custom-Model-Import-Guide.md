@@ -43,7 +43,7 @@ The material names that you see in material property in blender shouldn't matter
 
 It is recommended to use the same materials as the base outfit you're replacing to avoid conflicting with other mods or other outfits, but you're technically not restricted to do that.
 
-You cannot exceed the number of materials that are used in game, this material isn't the "slot" you see in material property in blender but what the targeted model uses for it's texture sets.
+Be aware that the outfit you want to replace has a limited number of texture slots available. Make sure your mod does not exceed this limit when adding and replacing the game textures.
 
 For easier understanding, EVE09 has 7 material slots in blender, but these material slots doesn't mean they have 7 different set of textures. It can be that it has two material slots that share the same textures. When it comes to replacing, your custom mesh can contain as many material slots you want, as long the total texture sets it's containing are not more than what EVE09 can have.
 
