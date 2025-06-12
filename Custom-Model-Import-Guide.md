@@ -134,16 +134,18 @@ Each material will reference certain textures and that's the ones you need to re
 
 ### Step 2: Make it match in UE
 
+As mentioned earlier during the [Import process to Unreal Engine](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue), simply rename each asset based on its name in FModel. Then, move each asset into the appropriate folder within UE. 
+
 > [!NOTE]
 > For your imported textures in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and complete settings with each texture for the custom model. Then follow the steps of [Inspect Texture info](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#inspect-texture-info), make all textures matching it's names and filepath in UE according to Fmodel.
 
 > [!NOTE]
 > For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath in UE according to Fmodel.
 
-You will now have the Skeleton Mesh, Skeleton, Materials, and Physics Asset ready for packaging. As mentioned earlier during the [Import process to Unreal Engine](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue), simply rename each asset based on its name in FModel. Then, move each asset into the appropriate folder within UE. 
-
 > [!WARNING]
 > You need to create Animation Blueprints to fix flipping weight bugs. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-animation-blueprints-fix-found-by-koenji)
+
+You will now have the Skeleton Mesh, Skeleton, Materials, Animation Blueprints and Physics Asset ready for packaging.
 
 
 ### Step 3: Packaging your Custom Model MOD
