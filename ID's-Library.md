@@ -304,8 +304,8 @@ All available suits and costumes in game for NPC character Lilly.
 ## • NPC Adam
 All available suits and costumes in game for NPC character Adam.
 > CH_NPC_Adam
-### Rat
-> ID
+### Sewer Rat
+> CH_NPC_Adam_01
 ### Stargazer Wear
 > ID
 ### Junk Man
