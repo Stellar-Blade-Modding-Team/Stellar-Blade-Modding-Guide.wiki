@@ -137,7 +137,7 @@ However this does not apply when you created custom materials, which we will cov
 > For your imported textures in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and complete settings with each texture for the custom model. 
 
 > [!NOTE]
-> For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the step of [Asset inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath according to Fmodel.
+> For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath according to Fmodel.
 
 
 You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset prepared to be packaged .As mentioned earlier from [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
