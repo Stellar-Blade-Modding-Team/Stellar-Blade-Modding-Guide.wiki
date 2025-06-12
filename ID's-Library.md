@@ -249,6 +249,8 @@ All available suits and costumes in game for playable character Eve.
 >  CH_P_EVE_DX_TypeB 
 ### Santa Dress
 > CH_P_EVE_Christmas_01 
+### Fusion Tachy Mode
+> CH_P_EVE_Fusion
 
 
 ### YoRHa Uniform No. 2 Type B
