@@ -122,9 +122,9 @@ All available suits and costumes in game for playable character Eve.
 ### Comfort Sailor
 > ID
 ### Blue Monsoon
-> ID
+> CH_P_EVE_43
 ### White Monsoon
-> ID
+> CH_P_EVE_43
 ### Black Wave
 > CH_P_EVE_06
 ### Wild Wave
