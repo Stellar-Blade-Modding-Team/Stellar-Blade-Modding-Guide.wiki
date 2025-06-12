@@ -298,6 +298,8 @@ All available other NPCs in the game.
 > CH_NPC_SU
 ### NPC Tachy
 > CH_NPC_Tachy
+### DORO
+> CH_NPC_Dororong
 
 ### Monster Raven
 > CH_M_MA_53
