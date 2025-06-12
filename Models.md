@@ -153,7 +153,7 @@ Click on the model.uasset in Fmodel and you should be able to find PhysicsAssset
 ![Capture23](https://github.com/user-attachments/assets/0f69ad93-a980-4c0f-94ba-50a93a4ff8db)
 
 > [!WARNING]
-> If you are not planning to assign PhysicsAsset to PrimaryAssetLabel then don't rename it and leave it as named as CH_P_EVE_09_Physics
+> If you are not planning to assign PhysicsAsset in PrimaryAssetLabel then don't rename it and leave it as named as CH_P_EVE_09_Physics
 
 ### Inspect Materials info
 
