@@ -317,7 +317,7 @@ All available suits and costumes in game for NPC character Adam.
 ### Nightjar
 > ID
 ### Emile's head
-> ID
+> CH_NPC_Adam_Nier_01
 ### I Am Not Santa
 > ID
 
