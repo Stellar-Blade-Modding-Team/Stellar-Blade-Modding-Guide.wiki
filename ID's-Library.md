@@ -25,9 +25,9 @@ All available suits and costumes in game for playable character Eve.
 > ID
 ### Planet Dive Suit (7th) V3
 > ID
-### Red Fashion
+### Red Passion
 > CH_P_EVE_26
-### Emerald Fashion
+### Emerald Passion
 > CH_P_EVE_26
 ### Stargazer Suit
 > CH_P_EVE_29_TypeB
