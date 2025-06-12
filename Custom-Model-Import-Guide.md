@@ -106,7 +106,7 @@ The new material names will be synced with what they were named in blender upon 
 
 > [!NOTE]
 > Click your skeleton mesh and find material slots in Asset Details.  
-You will see each material has a "Slot Name": the material slot name from blender. 
+You will see each material has a "Slot Name": the material slot name from blender.
 These are not actual material names for your asset.
 
 ![Capture](https://github.com/user-attachments/assets/0fcdd846-45b8-4e50-9cb4-adf030462a2f)
