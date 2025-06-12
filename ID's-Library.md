@@ -70,9 +70,9 @@ All available suits and costumes in game for playable character Eve.
 ### White full dress
 > ID
 ### Holliday Rabbit
-> ID
+> CH_P_EVE_28
 ### Holliday Bunny
-> ID
+> CH_P_EVE_28NH
 ### Racers High
 > ID
 ### Speeders High
