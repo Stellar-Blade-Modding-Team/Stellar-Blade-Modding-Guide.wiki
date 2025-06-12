@@ -197,9 +197,9 @@ All available suits and costumes in game for playable character Eve.
 ### Cyber ​​Illusionist
 > CH_P_EVE_40
 ### Wave Oblique Monokini
-> ID
+> CH_P_EVE_62
 ### Wave Diver Bikini
-> ID
+> CH_P_EVE_63
 ### Four Seconds Everyday Wear
 > CH_P_EVE_50
 ### Four Seconds Essential Wear
