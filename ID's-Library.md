@@ -210,6 +210,13 @@ All available suits and costumes in game for playable character Eve.
 > ID
 ### Santa Dress
 > ID
+### Cyber Bunny
+> CH_P_EVE_47
+### Aqua Pearl
+> CH_P_EVE_49
+### White Pearl
+> CH_P_EVE_49
+
 ### YoRHa Uniform No. 2 Type B
 > CH_P_EVE_Nier_01
 ### YoRHa Uniform 1
