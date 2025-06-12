@@ -334,8 +334,8 @@ All appearances in game for playable character Eve's Drone buddy.
 > CH_NPC_Drone01_TypeB
 ### Stargazer Pack
 > CH_NPC_Drone02
-### Robear Pack
-> ID
+### Fluffy Bear Pack
+> CH_NPC_Drone_Bear 
 ### Lop Bunny Pack
 > CH_NPC_Drone03
 ### Dwarf Rabbit Pack
