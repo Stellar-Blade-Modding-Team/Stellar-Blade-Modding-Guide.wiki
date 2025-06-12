@@ -19,7 +19,8 @@ All available suits and costumes in game for playable character Eve.
 
 ### Skin Suit
 > CH_P_EVE_InnerSuit
-
+### Skin Suit (Blue)
+> CH_P_EVE_InnerSuit1
 
 ### Four Seconds Biker
 > CH_P_EVE_02
@@ -250,6 +251,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_Fusion
 ### Iberis' Costume
 > CH_P_EVE_IberisCos
+### Crimson Wings
+> CH_P_EVE_OneMillion_01
 
 ### YoRHa Uniform No. 2 Type B
 > CH_P_EVE_Nier_01
