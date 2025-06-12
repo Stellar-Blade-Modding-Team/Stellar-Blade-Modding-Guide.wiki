@@ -44,5 +44,5 @@ You can create a new subfolder inside of the Paks folder and name it ~mods. Move
 > D:\Steam\steamapps\common\StellarBladeDemo\SB\Content\Paks\ ~mods
 
 > [!CAUTION]
-> Don't install more than one mods that replaced the same asset in the game or it will conflict.
+> Don't install more multiple mods that replaced the same asset in the game or it will conflict.
 
