@@ -54,9 +54,9 @@ All available suits and costumes in game for playable character Eve.
 ### Prototype Planet Dive Suit V2
 > ID
 ### Daily Biker
-> ID
+> CH_P_EVE_03
 ### Four Seconds Biker
-> ID
+> CH_P_EVE_02
 ### Daily Denim
 > ID
 ### Four Seconds Denim
