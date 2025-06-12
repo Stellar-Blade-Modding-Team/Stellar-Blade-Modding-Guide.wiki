@@ -64,7 +64,7 @@ All available suits and costumes in game for playable character Eve.
 ### Daily Denim
 > ID
 ### Four Seconds Denim
-> ID
+> CH_P_EVE_04_TypeB
 ### Junk mechanic
 > CH_P_EVE_36
 ### Junk Engineer
