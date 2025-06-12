@@ -340,8 +340,8 @@ All appearances in game for playable character Eve's Drone buddy.
 > CH_NPC_Drone03
 ### Dwarf Rabbit Pack
 > CH_NPC_Drone03_TypeB
-### Ford 042 pack
-> ID
+### Pod 042 pack
+> CH_NPC_Drone_Nier
 ### Rudolph pack
 > CH_NPC_Drone_Christmas_01
 
