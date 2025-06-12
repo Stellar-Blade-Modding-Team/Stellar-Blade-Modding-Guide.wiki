@@ -78,7 +78,10 @@ One experienced UE Modder who provided useful knowledges on Textures section.
 
 • -_**Jelly**_
 
-One passionated UE Modder who provided support on collecting ID's.
+One passionate UE Modder who provided support on collecting ID's.
 
+• -_**OrisuB**_
+
+One passionate UE Modder who provided support on collecting ID's.
 
 More to be added.
