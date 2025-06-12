@@ -187,9 +187,9 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_46
 
 ### Midsummer Alice
-> ID
+> CH_P_EVE_61
 ### Midsummer Red Hood
-> ID
+> CH_P_EVE_60
 ### Neurolink Suit
 > CH_P_EVE_56
 ### Four Seconds Destroyed Denim
@@ -217,7 +217,10 @@ All available suits and costumes in game for playable character Eve.
 ### Neurocircuit Bondage
 > CH_P_EVE_54
 ### War Dress
-> ID
+> CH_P_EVE_59
+### War Suit
+> CH_P_EVE_59
+
 ### Santa Dress
 > ID
 ### Cyber Bunny
