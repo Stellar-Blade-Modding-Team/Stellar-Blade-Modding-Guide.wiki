@@ -33,6 +33,10 @@ One experienced UE Modder and youtuber known for his video tutorial across diffe
 
 One experienced UE Modder who provided source document and tips on Materials section.
 
+• -_**[HaiseSaeye](https://github.com/HaiseSaeye)**_
+
+One experienced UE Modder who provided huge supports on IDs Collecting.
+
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
 One experienced UE Modder who mainly scripted document on Audio section.
