@@ -33,7 +33,7 @@ Head:
 
 ### Step4: Rigging custom model
 
-### Step5: Exporting custom model
+### Step5: Materials for custom model
 
 Once rigging is done for your custom mesh, you need to inspect it's materials for your custom model.
 
@@ -48,6 +48,8 @@ For easier understanding, EVE09 has 7 material slots in blender, but these mater
 That means you can separate your mesh into 100 pieces for 100 material slots, as long they are not using more than what eve09 can have for texture sets.
 
 If its more than what total texture sets EVE09 contains, you need to merge textures for your custom mesh to not exceed the total count of texture sets your targeted model can use.
+
+### Step6: Exporting custom model
 
 > [!NOTE]
 > Alternatively with custom material you can break this rule but we can cover that later.
