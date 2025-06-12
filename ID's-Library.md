@@ -365,7 +365,7 @@ All available other NPCs in the game.
 ### DORO
 > CH_NPC_Dororong
 
-## • Monster
+## • Monsters
 
 ### Monster Raven
 > CH_M_MA_53
