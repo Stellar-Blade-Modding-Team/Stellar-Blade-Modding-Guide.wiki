@@ -41,6 +41,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_29_TypeC 
 ### Moutan Peony
 > CH_P_EVE_34
+### Black Lotus
+> CH_P_EVE_34
 ### Orca Explorer
 > CH_P_EVE_15
 ### Orca Pathfinder
