@@ -135,7 +135,7 @@ Each material will reference certain textures and that's the ones you need to re
 ### Step 2: Make it match in UE
 
 > [!NOTE]
-> For your imported textures in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and complete settings with each texture for the custom model. Then follow the steps of [Inspect Texture info](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#inspect-texture-info), make all textures matching the name and filepath in UE arrocing to Fmodel.
+> For your imported textures in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and complete settings with each texture for the custom model. Then follow the steps of [Inspect Texture info](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#inspect-texture-info), make all textures matching it's names and filepath in UE according to Fmodel.
 
 > [!NOTE]
 > For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath in UE according to Fmodel.
