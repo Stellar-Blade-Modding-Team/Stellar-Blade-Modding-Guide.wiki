@@ -323,23 +323,27 @@ All available suits and costumes in game for NPC character Adam.
 
 ## • NPC Drone
 All appearances in game for playable character Eve's Drone buddy.
-> CH_NPC_Drone
+
 ### Tactical Pack
-> ID
-### Stargazer Pack
-> ID
+> CH_NPC_Drone 
 ### Armored Pack
-> ID
+> CH_NPC_Drone01
 ### Iron Clad Pack
-> ID
+> CH_NPC_Drone01_TypeB
+### Stargazer Pack
+> CH_NPC_Drone02
 ### Robear Pack
 > ID
+### Lop Bunny Pack
+> CH_NPC_Drone03
 ### Dwarf Rabbit Pack
-> ID
+> CH_NPC_Drone03_TypeB
 ### Ford 042 pack
 > ID
 ### Rudolph pack
-> ID
+> CH_NPC_Drone_Christmas_01
+
+
 
 ## • Other NPCs
 All available other NPCs in the game.
