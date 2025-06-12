@@ -164,9 +164,9 @@ All available suits and costumes in game for playable character Eve.
 ### Telegenic
 > ID
 ### Black Pearl
-> ID
+> CH_P_EVE_35
 ### Red Pearl
-> ID
+> CH_P_EVE_35
 ### Raven Suit
 > CH_P_EVE_11
 ### Crew Style
