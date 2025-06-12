@@ -42,9 +42,11 @@ All available suits and costumes in game for playable character Eve.
 ### Punk Style
 > CH_P_EVE_07_Type_B
 ### Planet Diving Suit (6th)
-> ID
-### Planet Diving Suit (6th) V2
 > CH_P_EVE_08
+### Planet Diving Suit (6th) V2
+> CH_P_EVE_08_Type_B_OrangeRed
+### Planet Diving Suit (6th) V3
+> CH_P_EVE_08_TypeC
 ### Prototype Planet Diving Suit V2
 > CH_P_EVE_08
 ### Planet Diving Suit (7th)
