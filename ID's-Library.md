@@ -39,8 +39,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_29
 ### Keyhole Dress
 > CH_P_EVE_29_TypeC 
-### Peony
-> ID
+### Moutan Peony
+> CH_P_EVE_34
 ### Orca Explorer
 > CH_P_EVE_15
 ### Orca Pathfinder
@@ -201,8 +201,7 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_Nier_03
 ### YoRHa Type A No. 2
 > CH_P_EVE_Nier_04
-### Moutan Peony
-> CH_P_EVE_34
+
 ### Planet Diving Suit (Capitan) (Tachy Suit)
 > CH_P_EVE_10
 ### Ocean Maid and Type B
