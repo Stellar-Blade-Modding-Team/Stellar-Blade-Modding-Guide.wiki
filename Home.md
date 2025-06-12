@@ -86,6 +86,10 @@ One passionate UE Modder who provided support on collecting ID's.
 
 • -_**Nocturnal**_
 
-One pasionate UE Modder and Researcher who provided great support on collecting ID's.
+One passionate UE Modder and Researcher who provided great support on collecting ID's.
+
+• -_**Shuubaru**_
+
+One passionate UE Modder and Researcher who provided great support on collecting ID's.
 
 More to be added.
