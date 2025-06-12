@@ -244,9 +244,9 @@ All available suits and costumes in game for playable character Eve.
 ### Orca Techi
 > ID
 ### Photogenic
-> ID
+> CH_P_EVE_DX
 ### Telegenic
-> ID
+>  CH_P_EVE_DX_TypeB 
 ### Santa Dress
 > CH_P_EVE_Christmas_01 
 
