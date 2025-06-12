@@ -295,9 +295,9 @@ All available suits and costumes in game for NPC character Lilly.
 ### Off Duty
 > CH_NPC_Lilly_03
 ### Day Off
-> CH_NPC_Lilly_03
+> CH_NPC_Lilly_03_TypeB
 ### YoRHa Uniform No. 9 S Type
-> ID
+> CH_NPC_Lily_Nier_01
 
 
 
