@@ -445,7 +445,7 @@ All available other NPCs in the game.
 ### VIP Guard
 > CH_NPC_VIPGuard
 ### XionElder
-> CH_NPC_XionElder
+> CH_NPC_Xion Elder
 ### Xion Guard
 > CH_NPC_XionGuard
 ### Mann
