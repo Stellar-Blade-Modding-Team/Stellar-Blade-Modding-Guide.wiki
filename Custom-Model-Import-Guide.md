@@ -94,6 +94,25 @@ Important file types:
 
 ### Step 1: Import custom model
 
+Drag your custom model.fbx in UE.
+
+what happens is the following:
+
+You imported your custom mesh in your project.
+
+You select "create materials" and it will create the material assets for the custom mesh.
+
+The new material names will be synced with what they were named in blender upon import.
+
+> [!NOTE]
+> Click your skeleton mesh and find material slots in Asset Details.  
+You will see each material has a "Slot Name": the material slot name from blender. These are not actual material names for your asset.
+
+![Capture](https://github.com/user-attachments/assets/0fcdd846-45b8-4e50-9cb4-adf030462a2f)
+
+If you already renamed material slots of your custom model following by what target model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the "Slot Name" to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
+
+
 ### Step 2: 
 
 ### Step 3:
