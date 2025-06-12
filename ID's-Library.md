@@ -193,7 +193,7 @@ All available suits and costumes in game for playable character Eve.
 ### Neurolink Suit
 > CH_P_EVE_56
 ### Four Seconds Destroyed Denim
-> ID
+> CH_P_EVE_51
 ### Cyber ​​Illusionist
 > CH_P_EVE_40
 ### Wave Oblique Monokini
@@ -207,7 +207,9 @@ All available suits and costumes in game for playable character Eve.
 ### Neurolink Skin
 > ID
 ### Four Seconds Black Denim
-> ID
+> CH_P_EVE_52
+### Four Seconds Classic Denim
+> CH_P_EVE_52
 ### War Dress
 > ID
 ### Santa Dress
