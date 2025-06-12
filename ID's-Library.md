@@ -177,11 +177,15 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_37
 ### Crew Style
 > CH_P_EVE_37_TypeB
- 
 ### Black Kunoichi
 > CH_P_EVE_16
 ### White Kunoichi
 > CH_P_EVE_16
+### Silver Kunoichi
+> CH_P_EVE_46
+### Shadow Kunoichi
+> CH_P_EVE_46
+
 ### Midsummer Alice
 > ID
 ### Midsummer Red Hood
