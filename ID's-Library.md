@@ -322,6 +322,8 @@ All available suits and costumes in game for NPC character Adam.
 > CH_NPC_Adam_Christmas_01 
 ### Elder Naytiba Adam
 > CH_M_NA_55
+### Adam Skeleton
+> Adam_Skeleton
 
 ## • NPC Drone
 All appearances in game for playable character Eve's Drone buddy.
@@ -354,22 +356,100 @@ All available other NPCs in the game.
 > CH_NPC_03
 ### Life Point Android
 > CH_NPC_05
+
+### Unidentified NPC
+> CH_NPC_02
+
+> CH_NPC_04
+
+> CH_NPC_06
+
+> CH_NPC_07
+
 ### AirBorne Squad
 > CH_NPC_AirborneSquad
+
+### NPC Animal
+> CH_NPC_Lizard
+
+> CH_NPC_Rat
+
+### NPC Barry
+> CH_NPC_Barry
+
+### NPC Child
+> CH_NPC_Child_01
+
+
+### Citizen Fat Man
+> CH_NPC_CitizenFatMan_A
+
+### Citizen Female
+> CH_NPC_CitizenFemale_A
+
+
 ### Citizen Male
 > CH_NPC_CitizenMale_A
 
 > CH_NPC_CitizenMale_B
+
+> CH_NPC_CitizenMale_C
+
+> CH_NPC_CitizenMale_SJK
+
+
+
+### NPC DeadCat
+> CH_NPC_DeadCat
+### NPC Deadman
+> CH_NPC_Deadman_02
+
+> CH_NPC_Deadman_03
+
+> CH_NPC_Deadman_04
+
+### Engineer Male
+> CH_NPC_EngineerMale
 ### NPC Enya
 > CH_NPC_Enya
-### Scavenger Female
-> CH_NPC_ScavengerFemale
+### NPC Exosuit
+> CH_NPC_Exosuit
+### NPC Iberis
+> CH_NPC_Iberis
+### NPC JellyFish
+> CH_NPC_JellyFish
+### NPC Kara
+> CH_NPC_Kara
+### NPC Kaya
+> CH_NPC_Kaya
+### NPC LabCorpse
+> CH_NPC_LabCorpse
+### NPC Mael
+> CH_NPC_Mael
+### NPC Maid
+> CH_NPC_Maid_01
+### Motherspier
+> CH_NPC_Motherspier
+### NPC Rael
+> CH_NPC_Rael
+### NPC Roxane
+> CH_NPC_Roxane
+### Scavenger Female A
+> CH_NPC_ScavengerFemale_A
 ### NPC SU
 > CH_NPC_SU
 ### NPC Tachy
 > CH_NPC_Tachy
 ### DORO
 > CH_NPC_Dororong
+### VIP Guard
+> CH_NPC_VIPGuard
+### XionElder
+> CH_NPC_XionElder
+### Xion Guard
+> CH_NPC_XionGuard
+### Mann
+> CH_NPC_Mann
 
 ## • Monsters
 
