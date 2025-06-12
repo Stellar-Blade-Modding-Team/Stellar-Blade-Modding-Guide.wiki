@@ -129,7 +129,7 @@ That means we can have like 100 material in UE with random Slot Name, but select
 
 Keep in mind that these material asset are more about saying " this material affects this part of the mesh" and the other materials for other parts etc.
 
-You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset. As mentioned earlier from Importing in UE page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
+You will now have Skeleton Mesh, Skeleton, Materials and PhysicsAsset. As mentioned earlier from [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue) page, We just rename each asset accordingly by inspect what its called in Fmodel. After that move each asset to the right folder in UE.
 
 ### Step 2: 
 
