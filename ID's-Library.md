@@ -248,7 +248,7 @@ All available suits and costumes in game for playable character Eve.
 ### Telegenic
 > ID
 ### Santa Dress
-> ID
+> CH_P_EVE_Christmas_01 
 
 
 ### YoRHa Uniform No. 2 Type B
