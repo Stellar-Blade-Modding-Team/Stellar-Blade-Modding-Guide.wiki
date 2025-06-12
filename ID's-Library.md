@@ -70,10 +70,6 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_15 
 ### Orca Techie
 > CH_P_EVE_15_V02_TypeB
-### Orca Explorer
-> CH_P_EVE_15
-### Orca Pathfinder
-> CH_P_EVE_15
 ### Black Kunoichi
 > CH_P_EVE_16
 ### White Kunoichi
