@@ -112,7 +112,7 @@ All available suits and costumes in game for playable character Eve.
 ### Emerald Passion
 > CH_P_EVE_26
 ### Stargazer Suit
-> ?
+> CH_P_EVE_29_TypeB
 ### Ocean Maid
 > CH_P_EVE_27
 ### Holliday Rabbit
