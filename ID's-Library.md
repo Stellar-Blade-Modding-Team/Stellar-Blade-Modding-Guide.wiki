@@ -288,6 +288,8 @@ All available suits and costumes in game for NPC character Lilly.
 > CH_NPC_Lilly_DX
 ### Rainy Day
 > CH_NPC_Lily_02_TypeB 
+### Rainy Day (Unreleased variation)
+> CH_NPC_Lily_02
 ### Shower day
 > CH_NPC_Lily_TypeC
 ### Off Duty
