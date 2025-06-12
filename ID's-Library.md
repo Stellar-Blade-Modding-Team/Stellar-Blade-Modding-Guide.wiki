@@ -22,9 +22,9 @@ All available suits and costumes in game for playable character Eve.
 ### Planet Dive Suit (7th)
 > CH_P_EVE_09
 ### Planet Dive Suit (7th) V2
-> ID
+> CH_P_EVE_09_TypeB
 ### Planet Dive Suit (7th) V3
-> ID
+> CH_P_EVE_09_TypeC 
 ### Red Passion
 > CH_P_EVE_26
 ### Emerald Passion
