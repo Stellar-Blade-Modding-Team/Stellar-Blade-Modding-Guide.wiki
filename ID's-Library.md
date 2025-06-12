@@ -205,7 +205,10 @@ All available suits and costumes in game for playable character Eve.
 ### Four Seconds Essential Wear
 > CH_P_EVE_50
 ### Neurolink Skin
-> ID
+> CH_P_EVE_57
+### Sensate Skin
+> CH_P_EVE_57
+
 ### Four Seconds Black Denim
 > CH_P_EVE_52
 ### Four Seconds Classic Denim
