@@ -352,17 +352,18 @@ All appearances in game for playable character Eve's Drone buddy.
 ## • Other NPCs
 All available other NPCs in the game.
 
+### Clyde
+> CH_NPC_02
 ### Soldier
 > CH_NPC_03
 ### Life Point Android
 > CH_NPC_05
+### Half deleted model of Kasim without textures
+> CH_NPC_06
 
 ### Unidentified NPC
-> CH_NPC_02
 
 > CH_NPC_04
-
-> CH_NPC_06
 
 > CH_NPC_07
 
@@ -381,7 +382,7 @@ All available other NPCs in the game.
 > CH_NPC_Child_01
 
 
-### Citizen Fat Man
+### Kasim
 > CH_NPC_CitizenFatMan_A
 
 ### Citizen Female
