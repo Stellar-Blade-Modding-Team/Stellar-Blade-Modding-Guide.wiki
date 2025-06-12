@@ -214,6 +214,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_53
 ### Extreme Bunny
 > CH_P_EVE_53
+### Neurocircuit Bondage
+> CH_P_EVE_54
 ### War Dress
 > ID
 ### Santa Dress
