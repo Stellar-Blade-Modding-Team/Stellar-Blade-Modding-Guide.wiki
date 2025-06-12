@@ -190,6 +190,11 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_61
 ### Midsummer Red Hood
 > CH_P_EVE_60
+
+### Prototype Neurolink Suit
+> CH_P_EVE_55
+### Prototype Sensate Suit
+> CH_P_EVE_55
 ### Neurolink Suit
 > CH_P_EVE_56
 ### Four Seconds Destroyed Denim
