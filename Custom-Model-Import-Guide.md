@@ -152,7 +152,7 @@ https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 ![Capture555](https://github.com/user-attachments/assets/29d51a5f-b52e-44c5-bde3-ed1291431c4a)
 
 > [!WARNING]
-> Make sure to change other Export setting as well by checking this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#step-3-mesh-export)
+> Make sure to change other Export setting as well by following [Step 6](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Import-Guide#step-6-exporting-custom-model)
 
 
 
