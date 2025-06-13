@@ -511,6 +511,9 @@ All available weapons in game you can find.
 ## • In Game Items
 All available furniture, consumable items, and other in game objects you can find. 
 
+### Item_AlphaCore
+> Item_AlphaCore_01
+
 ### Item_Ammo
 
 > ammo_Concussion
@@ -520,6 +523,9 @@ All available furniture, consumable items, and other in game objects you can fin
 > ammo_Slug
 
 > ammo_SmartMissile
+
+### item_Ammocase
+> Item_Ammo_case
 
 ### Item_Ampoule
 
@@ -535,6 +541,21 @@ All available furniture, consumable items, and other in game objects you can fin
 
 > ITEM_Worm
 
+### Item_BetaCrystal
+> Item_BetaCrystal
+
+### Item_BlackBox
+> Item_Blackbox
+
+### Item_Betacore
+
+> Item_BetaCore
+
+> Item_Betacore
+
+### Item_BodySuitsMaterial
+> Item_BodySuitsMaterial
+
 ### Item_Book
 
 > Item_Book_04
@@ -545,13 +566,35 @@ All available furniture, consumable items, and other in game objects you can fin
 
 > Item_Book_10
 
+> Item_Book_11
+
+
 ### Item_BulletScatter
 
 > Item_BulletScatter
 
 ### Item_CollectionCan
 
+### Item_BulletShock
+> Item_Bullet_Shock
+
+### Item_BurstCore
+> item_BurstCore
+
+### Item_ChristmasBox
+> Item_ChristmasBox
+
+### Item_ClydeFloat
+> ClydeFloat_01
+
+### Item_CollectionCan
+
+> ETC_Can
+
 > ETC_CanDrop
+
+> ETC_LowCan
+
 
 ### Item_ConcussionGrenade
 
@@ -561,9 +604,18 @@ All available furniture, consumable items, and other in game objects you can fin
 
 > Item_Costume_Recipe
 
+### Item_count_box
+> Item_count_box
+
+### Item_DesignPattern_01
+> Item_DesignPattern_01
+
 ### Item_DroneCore
 
 > Item_DroneCore
+
+### Item_EntranceToken
+> Item_EntranceToken
 
 ### Item_FlashGrenade
 
@@ -573,9 +625,15 @@ All available furniture, consumable items, and other in game objects you can fin
 
 > Item_FusionCell
 
-### Item_Gear
+### Item_FusioncellBox
+> Item_FusionCellbox
+
+
+### Item_Gear_01
 
 > Item_Gear01_Lod
+
+> Item_Gear01
 
 ### Item_Gold
 
@@ -601,9 +659,29 @@ All available furniture, consumable items, and other in game objects you can fin
 
 > Item_Highpolymer_Object001
 
+### Item_Hypercell
+> Item_Hypercell
+
+
 ### Item_Initializer
 
 > Item_Initializer
+
+### Item_Lure
+
+> Lure_megabateDX
+
+> Lure_metalcustom
+
+> Lure_Metalvibe
+
+> Lure_rainbowspoon
+
+> Lure_softbate
+
+### Item_MasterCore
+> Item_MasterCore
+
 
 ### Item_Medikit
 
@@ -613,13 +691,36 @@ All available furniture, consumable items, and other in game objects you can fin
 
 > Item_Medikit_SM_02
 
+### Item_MemoryCard
+
+> Item_MemoryCard
+
+> Item_MemoryCard_Seq
+
+
 ### Item_MemoryChip
 
 > Item_MemoryChip
 
+
+### Item_Memorystick
+
+> Item_Memorystick_TypaA
+
+> Item_Memorystick_TypaB
+
+
 ### Item_MoneyJunklron
 
 > Item_Money_Junklron
+
+> Item_MicroDriver
+
+> Item_Micromotor
+
+### Item_Monstercore
+> Item_MonsterCore_01
+
 
 ### Item_Nano
 
@@ -641,9 +742,26 @@ All available furniture, consumable items, and other in game objects you can fin
 
 > Item_Pulse_Grenade
 
+
+### Item_SandCure
+> Item_SandCure
+
 ### Item_Small_Box
 
+> Item_Small_Box
+
 > Item_Small_Box_02
+
+### Item_Small_Box_01
+
+> Iteam_Small_Box_01
+
+> Item_Small_Box_01
+
+> Item_Small_Box_01_TypeB
+
+
+
 
 ### Item_Syringe
 
@@ -651,7 +769,10 @@ All available furniture, consumable items, and other in game objects you can fin
 
 ### Item_TDCore
 
+> Item_TDCore_SM
+
 > Item_TDCore
+
 
 ### Item_TrapGrenade
 
@@ -659,7 +780,13 @@ All available furniture, consumable items, and other in game objects you can fin
 
 > SM_TrapGrenade
 
+### Item_WBPump
+
+> Item_WBPump
+
 ### Item_WeaponCore
+
+> Item_WeaponCore_Damage
 
 > Item_WeaponCore
 
