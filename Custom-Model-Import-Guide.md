@@ -90,6 +90,33 @@ https://github.com/user-attachments/assets/3d0e7a94-ed11-45f3-a5d9-340fc416ade9
 
 ### Step 4: Rigging custom model
 
+Useful blender hotkeys:
+
+> Ctrl + J: Combine selected objects into one merged object
+
+Your custom model should be already rigged with it's skeleton. However for the custom model to be working when imported to the game, we need to unparent the model from it's old skeleton and rigg it with target model's skeleton.
+
+You will need both vertex weights and bones to have your model performing movement and animations in game. Vertex weights are assigned with bones, bones movement controls how your model deforms with it's assigned vertex weights. Which means we need to ensure your custom model has vertex weights assigned. 
+
+> [!NOTE]
+> Vertex weight mix modifier - For the original vertex weights which came from your model, you have options to remove it or use vertex weight mix modifier to combine the two vertex groups between your custom model and target model. Here's an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider)  for using vertex weight mix modifier.
+
+> [!NOTE]
+> Weight Transfer - You can also fully assigns vertex weights from the target model to your custom model by transferring weights.
+
+> [!TIP]
+Merge your custom models parts into one single mesh for convenience during rigging.
+
+In the video below we showed Weight Transfer between custom model and target model for you to understand the workflow.
+
+
+
+
+
+
+
+
+
 
 ### Head Rigging Tutorial
 
