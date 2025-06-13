@@ -18,10 +18,11 @@ Double click on the uasset you looking for. Fmodel will navigate you to the subf
 All available suits and costumes in game for playable character Eve.
 
 
-
-### Four Seconds Biker
-> CH_P_EVE_02
 ### Daily Biker
+> CH_P_EVE_02
+### Four Seconds Biker
+> CH_P_EVE_02_TypeB
+Daily Rider
 > CH_P_EVE_03
 ### Daily Denim
 > CH_P_EVE_04
@@ -30,7 +31,7 @@ All available suits and costumes in game for playable character Eve.
 ### Daily Sailor
 > CH_P_EVE_05
 ### Comfort Sailor
-> CH_P_EVE_05
+> CH_P_EVE_05_TypeB
 ### Black Wave
 > CH_P_EVE_06
 ### Wild Wave
@@ -53,7 +54,10 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_09_TypeB
 ### Planet Diving Suit (7th) V3
 > CH_P_EVE_09_TypeC 
-
+Planet Diving Protection Suit (7th)
+> CH_P_EVE_09_V02
+Planet Diving Protection Suit (7th) V2
+> CH_P_EVE_09_V02_TypeB
 ### Planet Diving Suit (Capitan) (Tachy Suit)
 > CH_P_EVE_10
 ### Raven Suit
@@ -61,25 +65,29 @@ All available suits and costumes in game for playable character Eve.
 ### Planet Diving Suit (3rd)
 > CH_P_EVE_14
 ### Planet Diving Suit (3rd) V2
-> CH_P_EVE_14
+> CH_P_EVE_14_TypeB
 ### Prototype Planet Diving Suit 
-> CH_P_EVE_14
+> CH_P_EVE_14_1
+### Prototype Planet Diving Suit V2
+> CH_P_EVE_14_1_TypeB
+
+
 ### Orca Engineer
-> CH_P_EVE_15 
+> CH_P_EVE_15_V02
 ### Orca Techie
 > CH_P_EVE_15_V02_TypeB
 ### Black Kunoichi
 > CH_P_EVE_16
 ### White Kunoichi
-> CH_P_EVE_16
+> CH_P_EVE_16_TypeB
 ### Sporty Yellow
 > CH_P_EVE_17
 ### Sporty Energy
-> CH_P_EVE_17
+> CH_P_EVE_17_TypeB
 ### Daily Mascot
 > CH_P_EVE_18
 ### Comfort Mascot
-> CH_P_EVE_18
+> CH_P_EVE_18_TypeB
 ### Cybernetic Bondage
 > CH_P_EVE_19
 ### Autonetic Bondage
@@ -88,13 +96,13 @@ All available suits and costumes in game for playable character Eve.
 ### Black Rose
 > CH_P_EVE_20
 ### Angelic Rose
-> CH_P_EVE_20
+> CH_P_EVE_20_TypeC
 ### La Vie en Rose
-> CH_P_EVE_20
+> CH_P_EVE_20_TypeB
 ### Sky Ace
 > CH_P_EVE_21 
 ### Air Ace
-> CH_P_EVE_21 
+> CH_P_EVE_21_TypeB
 ### White full dress
 > CH_P_EVE_22
 ### Black full dress
@@ -102,54 +110,57 @@ All available suits and costumes in game for playable character Eve.
 ### Wasteland Adventurer
 > CH_P_EVE_24
 ### Wasteland Explorer
-> CH_P_EVE_24
+> CH_P_EVE_24_TypeB
 ### Motivation
 > CH_P_EVE_25
 ### Resonance
-> CH_P_EVE_25
+> CH_P_EVE_25_TypeB
 ### Red Passion
 > CH_P_EVE_26
 ### Emerald Passion
-> CH_P_EVE_26
+> CH_P_EVE_26_TypeB
 ### Ocean Maid
 > CH_P_EVE_27
+### Tidal Maid
+> CH_P_EVE_27_TypeB
 ### Holliday Rabbit
 > CH_P_EVE_28
 ### Holliday Bunny
-> CH_P_EVE_28NH
-### Stargazer Suit
-> CH_P_EVE_29_TypeB
+> CH_P_EVE_28_typeB
 ### Keyhole Suit
 > CH_P_EVE_29
+### Stargazer Suit
+> CH_P_EVE_29_TypeB
 ### Keyhole Dress
 > CH_P_EVE_29_TypeC 
 ### Planet Diving Suit Suit (2nd)
-
 > CH_P_EVE_30 
 ### Planet Diving Suit Suit (2nd) V2
-> CH_P_EVE_30 
+> CH_P_EVE_30_TypeB
 ### Cybernetic Dress
 > CH_P_EVE_31 
 ### Cybernetic Suit
-> CH_P_EVE_31 
+> CH_P_EVE_31_TypeB
 ### Daily Knit Dress
 > CH_P_EVE_32
 ### Comfort Knit Dress
-> CH_P_EVE_32
+> CH_P_EVE_32_TypeB
 ### Peony
 > CH_P_EVE_33
+Hydrangea
+CH_P_EVE_33_Body_02
 ### Moutan Peony
 > CH_P_EVE_34
 ### Black Lotus
-> CH_P_EVE_34
+> CH_P_EVE_34_body_02
 ### Black Pearl
 > CH_P_EVE_35
 ### Red Pearl
-> CH_P_EVE_35
+> CH_P_EVE_35_TypeB
 ### Junk mechanic
 > CH_P_EVE_36
 ### Junk Engineer
-> CH_P_EVE_36
+> CH_P_EVE_36_TypeB
 ### Office Style
 > CH_P_EVE_37
 ### Crew Style
@@ -157,38 +168,38 @@ All available suits and costumes in game for playable character Eve.
 ### Daily Force
 > CH_P_EVE_39 
 ### Comfort Force
-> CH_P_EVE_39 
+> CH_P_EVE_39_TypeB
 
 ### Cyber ​​Illusionist
-> CH_P_EVE_40
+> CH_P_EVE_40_TypeC
 ### Cyber Magician
 > CH_P_EVE_40
 ### Cyber ​​Trickster
-> CH_P_EVE_40
+> CH_P_EVE_40_TypeB
 ### Racers High
 > CH_P_EVE_41
 ### Speeders High
-> CH_P_EVE_41
-### Orca Pathfinder
-> CH_P_EVE_42
+> CH_P_EVE_41_TypeB
 ### Orca Exploration Suit
 > CH_P_EVE_42
+### Orca Pathfinder
+> CH_P_EVE_42_TypeB
 ### Blue Monsoon
 > CH_P_EVE_43
 ### White Monsoon
-> CH_P_EVE_43
+> CH_P_EVE_43_TypeB
 ### Fluffy Bear
 > CH_P_EVE_45
 ### Pink Bear
-> CH_P_EVE_45
+> CH_P_EVE_45_TypeB
 ### Silver Kunoichi
 > CH_P_EVE_46
 ### Shadow Kunoichi
-> CH_P_EVE_46
+> CH_P_EVE_46_TypeB
 ### Cyber Bunny
 > CH_P_EVE_47
 ### Aqua Pearl
-> CH_P_EVE_49
+> CH_P_EVE_49_TypeB
 ### White Pearl
 > CH_P_EVE_49
 
@@ -197,9 +208,9 @@ All available suits and costumes in game for playable character Eve.
 ### Four Seconds Everyday Wear
 > CH_P_EVE_50
 ### Four Seconds Essential Wear
-> CH_P_EVE_50
+> CH_P_EVE_50_TypeB
 ### Four Seconds Destroyed Denim
-> CH_P_EVE_51
+> CH_P_EVE_52_TypeB
 ### Four Seconds Black Denim
 > CH_P_EVE_52
 ### Four Seconds Classic Denim
@@ -207,25 +218,25 @@ All available suits and costumes in game for playable character Eve.
 ### Ultimate Bunny
 > CH_P_EVE_53
 ### Extreme Bunny
-> CH_P_EVE_53
+> CH_P_EVE_53_TypeB
 ### Neurocircuit Bondage
 > CH_P_EVE_54
 ### Prototype Neurolink Suit
 > CH_P_EVE_55
 ### Prototype Sensate Suit
-> CH_P_EVE_55
+> CH_P_EVE_55_TypeB
 ### Neurolink Suit
 > CH_P_EVE_56
 ### Neurolink Skin
 > CH_P_EVE_57
 ### Sensate Skin
-> CH_P_EVE_57
+> CH_P_EVE_57_TypeB
 ### War Aegis
 > CH_P_EVE_58
 ### War Dress
 > CH_P_EVE_59
 ### War Suit
-> CH_P_EVE_59
+> CH_P_EVE_59_TypeB 
 
 ### Midsummer Red Hood
 > CH_P_EVE_60
