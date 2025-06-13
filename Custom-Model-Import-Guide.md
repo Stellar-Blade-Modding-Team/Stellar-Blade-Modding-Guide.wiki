@@ -105,9 +105,33 @@ You will need both vertex weights and bones to have your model performing moveme
 > Weight Transfer - You can also fully assigns vertex weights from the target model to your custom model by transferring weights.
 
 > [!TIP]
-Merge your custom models parts into one single mesh for convenience during rigging.
+> Merge your custom models parts into one single mesh for convenience during rigging.
+
+> [!IMPORTANT]
+> Blender Instruction down below:
+
+> Select custom skeleton > Ctrl A> All Transforms
+
+> Select custom model > Ctrl A> All Transforms
+
+> Select custom model > Go to modifier properties> Apply
+
+> Select custom model> Go in data> Delete All Groups
+
+> Rename your target models skeleton to Armature
+
+> Rename your custom model mesh to target model's name
 
 In the video below we showed Weight Transfer between custom model and target model for you to understand the workflow.
+
+
+> [!TIP]
+> You can delete the target model or keep it after the custom model is parented, but during exporting you will have to select your custom model and Armature object then do selective export.
+
+
+
+
+
 
 
 
