@@ -42,7 +42,16 @@ You should be able to learn the basic of blender as to how to import your custom
 
 ### Step 2: Posing custom model
 
-The only goal to reach during posing steps is to match your custom models body with target models in the scene. Try your best to make two models overlap on each other as close as possible. Since we are not using any extensional scripts for tutorial, this is the best way to do for convenience when we work on the sculpting and rigging step.
+The only goal to reach during posing steps is to match your custom models body with target models in the scene. Try your best to make two models as overlapped on each other as much as possible. Since we are not using any extensional scripts for tutorial, this is the most important step as preparation for convenience later when we work on the sculpting and rigging step.
+
+Useful blender hotkeys:
+
+G - Move bone location
+R - Rotate bone
+S - Scale bone
+H - Hide bones
+Alt + H - Unhide all bones
+Ctrl + Z - Revert back to previous change
 
 > [!NOTE]
 > In object mode: Press H key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold S key to rescale entire objects. Left click in the scene to confirm rescale.
