@@ -45,10 +45,10 @@ You should be able to learn the basic of blender as to how to import your custom
 The only goal to reach during posing steps is to match your custom models body with target models in the scene. Try your best to make two models overlap on each other as close as possible. Since we are not using any extensional scripts, this is the best way to do for convenience when we move on to the rigging step.
 
 > [!NOTE]
-> In object mode: Press H key to hide the mesh parts that's unnecessary in the scene during posing steps. 
+> In object mode: Press H key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold S key to rescale entire objects. Left click in the scene to confirm rescale.
 
 > [!NOTE]
-> In pose mode: Select your models skeleton and go pose mode, you can scale the entire skeleton or single bone to match the proportion of target model. select any bones you want to tweak to match the target model. You can copy the bone rotation and scale value to its mirrored bone on other side, if values are negative - or positive + you can keep it for each side. This way your bones will always be posing in a symmetry way.
+> In pose mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the target model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative - or positive + you can keep it for each side. This way your bones will always be posing in a symmetry way.
   
 https://github.com/user-attachments/assets/e5efa4f0-d6df-4198-9463-73e9f8f75950
 
