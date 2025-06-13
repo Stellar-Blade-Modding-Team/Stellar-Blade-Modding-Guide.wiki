@@ -118,6 +118,8 @@ You will need both vertex weights and bones to have your model performing moveme
 
 > Select custom model> Go in data> Delete All Groups
 
+> Select custom model> Select target Armature> Ctrl P> Armature Deform
+
 > Rename your target models skeleton to Armature
 
 > Rename your custom model mesh to target model's name
