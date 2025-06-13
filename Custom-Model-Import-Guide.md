@@ -96,6 +96,10 @@ Useful blender hotkeys:
 
 > Hold Ctrl and left click to select multiple objects 
 
+> Ctrl + A -Apply Tranforms for your skeleton and model
+
+> Ctrl + P - parent model with selected skeleton
+
 Your custom model should be already rigged with it's skeleton. However for the custom model to be working when imported to the game, we need to unparent the model from it's old skeleton and rigg it with target model's skeleton.
 
 You will need both vertex weights and bones to have your model performing movement and animations in game. Vertex weights are assigned with bones, bones movement controls how your model deforms with it's assigned vertex weights. Which means we need to ensure your custom model has vertex weights assigned. 
