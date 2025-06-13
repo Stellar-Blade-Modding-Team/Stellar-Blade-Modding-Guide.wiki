@@ -53,7 +53,7 @@ The only goal to reach during posing steps is to match your custom models body w
 https://github.com/user-attachments/assets/e5efa4f0-d6df-4198-9463-73e9f8f75950
 
 > [!TIP]
-> You can always reset poses: select skeleton and go pose mode> click A to select all bones> Click Pose> Clear Transform> All
+> You can always reset poses: select skeleton and go pose mode> Select the bones you want to reset or press A to select all bones> Click Pose> Clear Transform> All
 
 ![Capture2](https://github.com/user-attachments/assets/e964f71c-f4e7-473b-b9f2-01d51ba0c89b)
 
