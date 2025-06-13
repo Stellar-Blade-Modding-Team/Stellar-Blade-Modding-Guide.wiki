@@ -50,7 +50,8 @@ The only goal to reach during posing steps is to match your custom models body w
 > [!NOTE]
 > In pose mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the target model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative - or positive + you can keep it for each side. This way your bones will always be posing in a symmetry way.
   
-https://github.com/user-attachments/assets/e5efa4f0-d6df-4198-9463-73e9f8f75950
+https://github.com/user-attachments/assets/7e01a0ee-364e-4c82-aa17-ead617e6d44f
+
 
 > [!TIP]
 > You can always reset poses: Select skeleton and go pose mode> Select the bones you want to reset or press A to select all bones> Click Pose> Clear Transform> All
