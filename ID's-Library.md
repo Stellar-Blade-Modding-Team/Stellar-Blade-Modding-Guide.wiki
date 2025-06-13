@@ -475,37 +475,41 @@ All available weapons in game you can find.
 
 > FishingRod
 
-### Hairpin
+### Sword
 
 > CH_ACC_HairPin
 
-### Sword_01
-
 > CH_W_Sword_01
+
+> CH_W_Sword_Co_Ni
 
 > CH_W_Sword_seq
 
-### Sword_02
-
 > CH_W_Sword_02
-
-### Sword_03
 
 > CH_W_Sword_03_Fusion
 
 > CH_W_Sword_03
 
-### Sword_Old
+> CH_W_Sword_02_Re2
 
 > CH_W_Sword_FX
 
 > CH_W_Sword
 
+> Weapon002
+
 ### Wing
+
+> Fusion_Wing_L
+
+> Fusion_Wing_L2_Backup
 
 > Fusion_Wing_L2
 
 > Tachy_Wing_L
+
+
 
 
 ## • In Game Items
