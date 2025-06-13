@@ -511,6 +511,13 @@ All available weapons in game you can find.
 ## • In Game Items
 All available furniture, consumable items, and other in game objects you can find. 
 
+
+## ETC_Item
+
+> ETC_Buddha
+
+> ETC_DiscardedBear
+
 ### Item_AlphaCore
 > Item_AlphaCore_01
 
