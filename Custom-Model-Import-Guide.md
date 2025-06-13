@@ -112,27 +112,25 @@ You will need both vertex weights and bones to have your model performing moveme
 > [!IMPORTANT]
 > Blender Instruction down below:
 
-> Select custom skeleton > Ctrl A> All Transforms
+> Object Mode: Select custom skeleton > Ctrl A> All Transforms
 
-> Select custom model > Ctrl A> All Transforms
+> Object Mode: Select custom model > Ctrl A> All Transforms
 
-> Select custom model > Go to modifier properties> Apply
+> Object Mode: Select custom model > Go to modifier properties> Apply
 
-> Select custom model> Go in data> Delete All Groups
+> Object Mode: Select custom model> Go in data> Delete All Groups
 
 > Select target Armature> Go Pose mode> Select custom model> Ctrl P> Armature Deform
 
-> Select target model>  Select custom model> Go weight paint mode> Weights> Transfer Weight 
+> Object Mode: Select target model>  Select custom model> Go weight paint mode> Weights> Transfer Weight 
 
 > Change Transfer Mesh Data settings follow by the image below:
 
 ![Capture33](https://github.com/user-attachments/assets/27a346c6-c44f-4ac4-884d-a008c63bbbc5)
 
+> Object Mode: Rename your target models skeleton to Armature
 
-
-> Rename your target models skeleton to Armature
-
-> Rename your custom model mesh to target model's name
+> Object Mode: Rename your custom model mesh to target model's name
 
 In the video below we showed Weight Transfer between custom model and target model for you to understand the workflow.
 
