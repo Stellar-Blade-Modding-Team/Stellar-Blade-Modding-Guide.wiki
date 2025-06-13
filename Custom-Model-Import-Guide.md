@@ -137,8 +137,13 @@ You will need both vertex weights and bones to have your model performing moveme
 In the video below we showed Weight Transfer between custom model and target model for you to understand the workflow.
 
 
+
+
+https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
+
+
 > [!TIP]
-> You can delete the target model or keep it after the custom model is parented, but during exporting you will have to select your custom model and Armature object then do selective export.
+> You can delete the target model and old Skeleton or keep it after the custom model is parented, but during exporting you will have to select your custom model and Armature object then do selective export.
 
 
 
