@@ -45,6 +45,7 @@ You should be able to learn the basic of blender as to how to import your custom
 
 > [!NOTE]
 > In object mode: Always hide the mesh parts that's unnecessary in the scene during posing steps. 
+
 > [!NOTE]
 > In pose mode: Select your models skeleton and go pose mode, you can scale the entire skeleton or single bone to match the proportion of target model. select any bones you want to tweak to match the target model. You can copy the bone rotation and scale value to its mirrored bone on other side, if values are negative - or positive + you can keep it for each side. This way your bones will always be posing in a symmetry way.
   
