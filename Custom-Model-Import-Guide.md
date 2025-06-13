@@ -46,12 +46,17 @@ The only goal to reach during posing steps is to match your custom models body w
 
 Useful blender hotkeys:
 
-G - Move bone location
-R - Rotate bone
-S - Scale bone
-H - Hide bones
-Alt + H - Unhide all bones
-Ctrl + Z - Revert back to previous change
+> G - Move bone location
+
+> R - Rotate bone
+
+> S - Scale bone
+
+> H - Hide bones
+
+> Alt + H - Unhide all bones
+
+> Ctrl + Z - Revert back to previous change
 
 > [!NOTE]
 > In object mode: Press H key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold S key to rescale entire objects. Left click in the scene to confirm rescale.
