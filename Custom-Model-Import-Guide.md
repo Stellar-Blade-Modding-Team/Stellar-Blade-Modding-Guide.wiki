@@ -18,7 +18,7 @@
 We will replace Planet Dive Suit (7th) as target model for tutorial. We will also include Eve's head mesh in blender for reference so your custom model for body replacement wont clip with her head in game. Unless you want to make head accessories or hats, you will also need her hair mesh for reference but we will skip it this time.
 
 > [!TIP]
-> You can create collections by right click in object menu. Click on the collection you want the model to be assigned and import model. Rename the collection to your favor for easier sorting. With this feature you can use hide & show function for all exclusive objects in that collection.
+> You can create collections by right click in object menu. Click on the collection you want the model to be assigned and import model. Rename the collection to your favor for easier sorting. With this feature you can use hide & show function for all exclusive objects in that collection. It will be useful when we on posing and rigging steps.
 
 https://github.com/user-attachments/assets/9d6a955c-f212-4ca4-a6ab-4cb53ef07c1a
 
