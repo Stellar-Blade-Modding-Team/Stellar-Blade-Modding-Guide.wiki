@@ -46,13 +46,13 @@ The only goal to reach during posing steps is to match your custom models body w
 
 Useful blender hotkeys:
 
-> G - Move bone location
+> G - Move selected bone location
 
-> R - Rotate bone
+> R - Rotate selected bone
 
-> S - Scale bone
+> S - Scale selected bone
 
-> H - Hide bones
+> H - Hide selected bone
 
 > Alt + H - Unhide all bones
 
