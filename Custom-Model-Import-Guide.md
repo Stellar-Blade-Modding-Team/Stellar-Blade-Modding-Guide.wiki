@@ -31,7 +31,7 @@ Head:
 
 ![Capture](https://github.com/user-attachments/assets/cab98201-2e43-42e2-a1f8-08852e975f6c)
 
-You should be able to learn the basic of blender as to how to import your custom model in blender scenes. The format of the file can be any types but the most popular one would be .fbx. If you already aware of different file types import plugin then u can skip this. you import and export any model as long you have the correspond addon installed.
+You should be able to learn the basic of blender as to how to import your custom model in blender scenes. The format of the file can be any types but the most popular one would be .fbx. If you already aware of different file types import plugin then you can skip this. you import and export any model as long you have the correspond addon installed.
 
 ### Step 2: Posing custom model
 
