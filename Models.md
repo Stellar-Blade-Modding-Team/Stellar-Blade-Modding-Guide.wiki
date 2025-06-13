@@ -83,9 +83,11 @@ IF you have other objects exists in the scene you must delete those before proce
 ### Selective Export:
 Alternatively you can also do selective export in blender.
 
-Select your object which include it's armature and actual model in the scene >
+Select your armature and actual model in the scene >
 
 >  Go in export setting > Include> limit> Tog on selected objects> Click "Export FBX"
+
+![Capture555](https://github.com/user-attachments/assets/919b3703-857b-4d90-8ed5-03031f68fe53)
 
 This will ensure blender only export fbx file for the selected objects from the scene.
 
