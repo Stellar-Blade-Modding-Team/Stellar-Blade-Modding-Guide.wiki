@@ -145,9 +145,9 @@ https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 
 
 > [!TIP]
-> You can delete the target model and old Skeleton like in the video. You can also keep it all in blender scene after the custom model is parented. If you want to keep target model for material slots reference, during export you will have to select your custom model and Armature object then do selective export.
+> You can delete the target model and old Skeleton like in the video. You can also keep it all in blender scene after the custom model is parented. If you want to keep target model for material slots reference, during export you will have to select your custom model and target Armature then do selective export.
 
-> Select Armature and model> File> Export> .fbx> In export setting tickle "Selected Objects"
+> Select target Armature and custom model> File> Export> .fbx> In export setting tickle "Selected Objects"
 
 ![Capture555](https://github.com/user-attachments/assets/29d51a5f-b52e-44c5-bde3-ed1291431c4a)
 
