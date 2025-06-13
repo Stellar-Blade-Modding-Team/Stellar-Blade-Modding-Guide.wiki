@@ -124,7 +124,7 @@ You will need both vertex weights and bones to have your model performing moveme
 
 > Change Transfer Mesh Data settings follow by the image below:
 
-![Capture33](https://github.com/user-attachments/assets/2cc8212f-8adf-4103-b91a-e1cfd0e34de7)
+![Capture33](https://github.com/user-attachments/assets/27a346c6-c44f-4ac4-884d-a008c63bbbc5)
 
 
 
