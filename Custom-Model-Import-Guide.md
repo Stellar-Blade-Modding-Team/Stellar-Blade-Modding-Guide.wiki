@@ -120,6 +120,14 @@ You will need both vertex weights and bones to have your model performing moveme
 
 > Select custom model> Select target Armature> Ctrl P> Armature Deform
 
+>  Select custom model> Select target model> Go weight paint mode> Weights> Transfer Weight 
+
+> Change Transfer Mesh Data settings follow by the image below:
+
+![Capture33](https://github.com/user-attachments/assets/2cc8212f-8adf-4103-b91a-e1cfd0e34de7)
+
+
+
 > Rename your target models skeleton to Armature
 
 > Rename your custom model mesh to target model's name
