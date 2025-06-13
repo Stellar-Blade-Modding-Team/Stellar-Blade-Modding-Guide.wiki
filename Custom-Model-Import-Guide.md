@@ -156,11 +156,7 @@ https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 
 
 > [!NOTE]
-> Fixing weights:
-
-After your custom model successfully assigned with target vertex weights, you will need to adjust weights on model to make it look natural during deform.
-
-We recommend you to use blur feature in Weight paint mode to adjust weights on the model.
+> Fixing weights:After your custom model successfully assigned with target vertex weights, you will need to adjust weights on model to make it look natural during deform. We recommend you to use blur feature in Weight paint mode to adjust weights on the model.
 
 
 
