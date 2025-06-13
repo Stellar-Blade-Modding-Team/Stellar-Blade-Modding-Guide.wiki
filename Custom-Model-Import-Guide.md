@@ -94,6 +94,8 @@ Useful blender hotkeys:
 
 > Ctrl + J - Combine selected objects into one merged object
 
+> Hold Ctrl and left click to select multiple objects 
+
 Your custom model should be already rigged with it's skeleton. However for the custom model to be working when imported to the game, we need to unparent the model from it's old skeleton and rigg it with target model's skeleton.
 
 You will need both vertex weights and bones to have your model performing movement and animations in game. Vertex weights are assigned with bones, bones movement controls how your model deforms with it's assigned vertex weights. Which means we need to ensure your custom model has vertex weights assigned. 
@@ -118,7 +120,7 @@ You will need both vertex weights and bones to have your model performing moveme
 
 > Select custom model> Go in data> Delete All Groups
 
-> Select custom model> Select target Armature> Ctrl P> Armature Deform
+> Select target Armature> Go Pose mode> Select custom model> Ctrl P> Armature Deform
 
 >  Select custom model> Select target model> Go weight paint mode> Weights> Transfer Weight 
 
