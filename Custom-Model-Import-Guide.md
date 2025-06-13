@@ -75,6 +75,17 @@ https://github.com/user-attachments/assets/7e01a0ee-364e-4c82-aa17-ead617e6d44f
 
 ### Step 3: Sculpting custom model
 
+You can reshape your custom model in sculpt mode. There are many ways of reaching your ideal. For not getting into complicated side topics and video quality (github has file size limits for uploading) we wont go for too depth of sculpting for tutorial. Here we will show some options that's available.
+
+Sculpt mode - A blender feature where you can use different options to reshape your model. Adjust the strength and area of the brush you uses to reach the best result you want it be.
+
+In Edit Mode -Press O to enable proportional editing. Use the scroll wheel to adjust the selection falloff. This makes it easy to reshape the model however you want.
+
+
+In the video below we showed some basic sculpting in sculpt mode for you to understand the fundamental.
+
+https://github.com/user-attachments/assets/3d0e7a94-ed11-45f3-a5d9-340fc416ade9
+
 ### Step 4: Rigging custom model
 
 
