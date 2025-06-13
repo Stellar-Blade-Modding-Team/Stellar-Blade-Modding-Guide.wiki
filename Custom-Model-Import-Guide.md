@@ -59,10 +59,10 @@ Useful blender hotkeys:
 > Ctrl + Z - Revert back to previous change
 
 > [!NOTE]
-> In object mode: Press H key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold S key to rescale entire objects. Left click in the scene to confirm rescale.
+> In Object Mode: Press H key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold S key to rescale entire objects. Left click in the scene to confirm rescale.
 
 > [!NOTE]
-> In pose mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the target model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative - or positive + you can keep it for each side. This way your bones will always be posing in a symmetry way.
+> In Pose Mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the target model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative - or positive + you can keep it for each side. This way your bones will always be posing in a symmetry way.
   
 https://github.com/user-attachments/assets/7e01a0ee-364e-4c82-aa17-ead617e6d44f
 
@@ -77,9 +77,11 @@ https://github.com/user-attachments/assets/7e01a0ee-364e-4c82-aa17-ead617e6d44f
 
 You can reshape your custom model in sculpt mode. There are many ways of reaching your ideal. For not getting into complicated side topics and video quality (github has file size limits for uploading) we wont go for too depth of sculpting for tutorial. Here we will show some options that's available.
 
-Sculpt mode - A blender feature where you can use different options to reshape your model. Adjust the strength and area of the brush you uses to reach the best result you want it be.
+> [!NOTE]
+> In Sculpt Mode - A blender feature where you can use different options to reshape your model. Adjust the strength and area of the brush you uses to reach the best result you want it be.
 
-In Edit Mode -Press O to enable proportional editing. Use the scroll wheel to adjust the selection falloff. This makes it easy to reshape the model however you want.
+> [!NOTE]
+> In Edit Mode -Press O to enable proportional editing. Use the scroll wheel to adjust the selection falloff. This makes it easy to reshape the model however you want.
 
 
 In the video below we showed some basic sculpting in sculpt mode for you to understand the fundamental.
