@@ -27,7 +27,7 @@ Head:
 
 ### Step 1: Importing custom model
 
-> File> Import > Select the file type of your custom model
+> File> Import > Select the file type of your custom model> In new window locate to the model file on your disk and import
 
 ![Capture](https://github.com/user-attachments/assets/cab98201-2e43-42e2-a1f8-08852e975f6c)
 
