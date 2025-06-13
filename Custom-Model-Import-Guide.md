@@ -98,7 +98,7 @@ Useful blender hotkeys:
 
 > Ctrl + A -Apply Tranforms for your skeleton and model
 
-> Ctrl + P - parent model with selected skeleton
+> Ctrl + P - Parent selected model with selected skeleton
 
 Your custom model should be already rigged with it's skeleton. However for the custom model to be working when imported to the game, we need to unparent the model from it's old skeleton and rigg it with target model's skeleton.
 
