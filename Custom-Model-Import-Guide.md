@@ -42,6 +42,15 @@ You should be able to learn the basic of blender as to how to import your custom
 
 ### Step 2: Posing custom model
 
+
+https://github.com/user-attachments/assets/e5efa4f0-d6df-4198-9463-73e9f8f75950
+
+
+> [!TIP]
+> Always hide the mesh parts that's unnecessary in the scene during posing steps.  Select your models skeleton and go pose mode, you can scale the entire skeleton or single bone to match the proportion of target model. select any bones you want to tweak to match the target model. You can copy the bone rotation and scale value to its mirrored bone on other side, if values are negative - or positive + you keep it for each side. This way your bone will always be posing in a symmetry way.
+  
+
+
 ### Step 3: Sculpting custom model
 
 ### Step 4: Rigging custom model
