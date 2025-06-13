@@ -92,7 +92,7 @@ https://github.com/user-attachments/assets/3d0e7a94-ed11-45f3-a5d9-340fc416ade9
 
 Useful blender hotkeys:
 
-> Ctrl + J: Combine selected objects into one merged object
+> Ctrl + J - Combine selected objects into one merged object
 
 Your custom model should be already rigged with it's skeleton. However for the custom model to be working when imported to the game, we need to unparent the model from it's old skeleton and rigg it with target model's skeleton.
 
