@@ -253,7 +253,7 @@ For advanced users, you should be able to look for color space workflow in 3D.
 ### • ORSS map
 
 > [!TIP]
-> Untick sRGB in UE just like ORM map.
+> Untick sRGB in UE just like for ORM map.
 
 Stellar Blade also uses “_ORSS” maps, they are similar to ORM maps but used for skin material. 
 As for ORM maps, O stands for Ambient Occlusion stored in Red channel, R for Roughness in Green channel, however the last 2 “S” stand for Specular in the Blue channel and Subsurface Scattering (also known as SSS) in the Alpha channel.
