@@ -164,17 +164,17 @@ https://github.com/user-attachments/assets/4814e246-1300-49f7-91d3-0f13da0ca01a
 
 > [!NOTE]
 > Weight has strength range from 0 to 1. The strength define how much would the painted area of model be affected by the assigned bone. 
-In visual:
+In visual of color:
 
 > Blue - 0 weight
 
-> green - semi weight
+> Green - semi weight
 
-> yellow - neutral weight
+> Yellow - neutral weight
 
-> orange - strong weight
+> Orange - strong weight
 
-> red - max weight
+> Red - max weight
 
 If the area of mesh has semi weight( green) and your brush has 0 strength, when you paint on the area it will weaken the weight, so as other way around. This is why its called Weight Painting.
 
