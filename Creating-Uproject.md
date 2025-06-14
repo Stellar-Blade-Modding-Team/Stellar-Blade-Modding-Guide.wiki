@@ -1,6 +1,10 @@
 > [!IMPORTANT]
 > To make a mod for Stellar Blade you need to make an Unreal Engine Project (.uproj).
 
+> [!Warning]
+> Before you continue, make sure you installed Visual Studio and components following by this [page](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-for-unreal-engine?application_version=4.27). Otherwise UE wont be able to build package later.
+
+
 ## Step 1: Installing Unreal Engine 
 
 > [!NOTE]
