@@ -463,7 +463,7 @@ https://github.com/user-attachments/assets/f10a0ba0-bf65-4f25-b331-3456e7232c3c
 
 ### Method 1: Remove FX_GunFire_Rail_End bone (found by [Ridog](https://github.com/Ridog8) and Salt)
 
-Deleting the bone in blender before exporting to fbx . The model will be positioned on the ground once imported in UE.
+Delete the bone in blender before exporting to fbx . The model will be positioned on the ground once imported in UE.
 
 > Object Mode> Select Armature> Select FX_GunFire_Rail_End bone> Edit Mode> Press X and Delete
 
