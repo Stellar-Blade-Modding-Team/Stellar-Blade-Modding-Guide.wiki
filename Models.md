@@ -461,7 +461,7 @@ The reason here is because one bone from model was way below the floor in the ps
 
 https://github.com/user-attachments/assets/f10a0ba0-bf65-4f25-b331-3456e7232c3c
 
-Method 1: Remove FX_GunFire_Rail_End bone (found by Ridog and Salt)
+### Method 1: Remove FX_GunFire_Rail_End bone (found by Ridog and Salt)
 
 https://github.com/user-attachments/assets/60cc1f1c-dc88-4841-b26b-e1e1b93e9f9d
 
