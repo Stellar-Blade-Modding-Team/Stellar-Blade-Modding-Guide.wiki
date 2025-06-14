@@ -453,7 +453,7 @@ To be edited.
 
 ![Desktop_Screenshot_2025 06 11_-_00 17 11 5822](https://github.com/user-attachments/assets/1db3aa8f-2d75-416a-8543-9979aebf7219)
 
-When import your fbx in UE, you will see the scene being empty from the first sight during the model is being positioned to the sky above as image showed.
+Once imported your fbx in UE, you will see the scene being empty from the first sight during the model is being positioned to the sky above as image showed.
 
 The reason here is because one bone from model was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to.
 
