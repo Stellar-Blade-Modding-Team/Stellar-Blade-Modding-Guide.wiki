@@ -210,7 +210,7 @@ All available suits and costumes in game for playable character Eve.
 ### Four Seconds Essential Wear
 > CH_P_EVE_50_TypeB
 ### Four Seconds Destroyed Denim
-> CH_P_EVE_51_TypeB
+> CH_P_EVE_51
 ### Four Seconds Black Denim
 > CH_P_EVE_52
 ### Four Seconds Classic Denim
