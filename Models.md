@@ -481,3 +481,15 @@ Now the model in UE preview should be placed on the floor as in the right positi
 ![image](https://github.com/user-attachments/assets/73729366-8452-4c53-89a6-4ea6a0c56cf7)
 
 Turn of the setting showed above will disable UE align floor to the bottom bone of model.
+
+To disable the automatic floor alignment to mesh in Unreal Engine, navigate to the Viewport's View Options dropdown and uncheck the "Auto Align Floor To Mesh" option. This feature, when enabled, causes the preview scene to dynamically adjust the floor based on the mesh's lower bounds. 
+
+Here's how to turn it off: 
+
+> Open the Level Viewport: Go to the viewport where your 3D scene is displayed.
+
+> Locate View Options: Find the "View Options" dropdown menu, usually located in the top right corner of the viewport.
+
+> Disable Auto Align: Within the View Options, locate and uncheck the "Auto Align Floor To Mesh" option.
+
+By turning this off, your mesh will no longer automatically adjust its position relative to the floor based on its bounds. You can also adjust the position of the mesh along the Z-axis manually if needed after disabling the auto-alignment. 
