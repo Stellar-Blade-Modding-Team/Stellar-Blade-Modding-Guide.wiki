@@ -234,7 +234,7 @@ Exporting your custom model from blender would be the same as what been mentione
 Important file types:
 
 > [!NOTE]
-> We have already addressed most file types in previous pages for model and textures. Here is a short introduction of every file types. Each file has its own color as marker under preview to define their types in UE.
+> We have already addressed most file types on previous pages for model and textures. Here is a short introduction of every file types. Each file has its own color as marker under preview to define their types in UE.
 
 • Skeleton Mesh (Purple): Your main model with vertices, polygons etc. 
 
