@@ -212,7 +212,7 @@ Typically but not always: each material uses one diffuse texture, one normal map
 
 Before proceeding, inspect the target model you're replacing using FModel to determine how many textures are available for modification. When baking and preparing your own textures, stay within this limit to avoid issues.
 
-For easier understanding, EVE09 has 7 material slots in blender, but these material slots doesn't mean they have 7 different set of textures. It can be that it has two material slots that share the same texture slots. When it comes to replacing, your custom mesh can contain as many material slots you want, as long the total texture slots it's containing are not more than what EVE09 can have.
+For easier understanding, EVE09 has 7 material slots in blender, but these material slots doesn't mean they have 7 different set of textures. It can be that it has two material slots that share the same texture set. When it comes to replacing, your custom mesh can contain as many material slots you want, as long the total texture slots it's containing are not more than what EVE09 can have.
 
 That means you can separate your mesh into 100 pieces for 100 material slots, as long they are not using more than what eve09 can have for texture slots.
 
