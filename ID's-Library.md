@@ -54,9 +54,9 @@ Daily Rider
 > CH_P_EVE_09_TypeB
 ### Planet Diving Suit (7th) V3
 > CH_P_EVE_09_TypeC 
-Planet Diving Protection Suit (7th)
+### Planet Diving Protection Suit (7th)
 > CH_P_EVE_09_V02
-Planet Diving Protection Suit (7th) V2
+### Planet Diving Protection Suit (7th) V2
 > CH_P_EVE_09_V02_TypeB
 ### Planet Diving Suit (Capitan) (Tachy Suit)
 > CH_P_EVE_10
