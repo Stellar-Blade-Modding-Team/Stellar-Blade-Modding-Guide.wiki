@@ -280,7 +280,7 @@ If your custom model has its own material slot name from blender for example "Ap
 
 ![Capture232](https://github.com/user-attachments/assets/87b1829e-f7f8-4cab-9145-05f6d07f4a79)
 
-If you didn't have MI_CH_P_EVE_09_Suit material imported with your model, you need to click on the "Apple" material and rename it.
+If you didn't have MI_CH_P_EVE_09_Suit material imported with your model in UE, you need to click on the "Apple" material and rename it.
 
 ![Capture2](https://github.com/user-attachments/assets/878c0f97-fd43-4962-93af-b311d9b4b2d9)
 
