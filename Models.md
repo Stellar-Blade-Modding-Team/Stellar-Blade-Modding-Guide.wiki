@@ -478,7 +478,6 @@ Now the model in UE preview should be placed on the floor as in the right positi
 
 ### Method 2: Turn off Auto align floor to Mesh (found by Salt)
 
-![image](https://github.com/user-attachments/assets/73729366-8452-4c53-89a6-4ea6a0c56cf7)
 
 Turn of the setting showed above will disable UE align floor to the bottom bone of model.
 
