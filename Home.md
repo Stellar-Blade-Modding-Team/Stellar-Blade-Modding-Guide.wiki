@@ -71,7 +71,7 @@ One new uprising website Developer and UE Modder who provided guidelines of usin
 
 • -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
-One casual UE Modder and 3D Artist who provided and scripted overall documents on most sections and designer of headlines.
+One casual UE Modder and 3D Artist who scripted overall documents on most sections and designer of headlines.
 
 
 🥇Additional Credits to our community members for their bug solution researches and useful infos :🥇 
