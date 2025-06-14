@@ -458,7 +458,7 @@ To be edited.
 
 Once imported your fbx in UE, you will see the scene being empty from the first sight during the model is being positioned to the sky above as image showed.
 
-The reason here is because one bone from model was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to.
+The reason here is because one bone from model was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to. Model wasn't actually floating, root was still at 0,0,0. It was just the floor moved down to the bottom socket bone.
 
 ![image](https://github.com/user-attachments/assets/fb43993a-31f0-4b4c-8cb8-39d8b888ece9)
 
@@ -476,5 +476,8 @@ Now the model in UE preview should be placed on the floor as in the right positi
 
 ![Desktop_Screenshot_2025 06 11_-_00 18 14 502](https://github.com/user-attachments/assets/2cf7a1ad-2644-4aad-a2e6-ac804c7d9ad2)
 
+### Method 2: Turn off Auto align floor to Mesh (found by Salt)
 
+![image](https://github.com/user-attachments/assets/73729366-8452-4c53-89a6-4ea6a0c56cf7)
 
+Turn of the setting showed above will disable UE align floor to the bottom bone of model.
