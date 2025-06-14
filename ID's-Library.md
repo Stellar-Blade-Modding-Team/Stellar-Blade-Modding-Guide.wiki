@@ -214,7 +214,7 @@ All available suits and costumes in game for playable character Eve.
 ### Four Seconds Black Denim
 > CH_P_EVE_52
 ### Four Seconds Classic Denim
-> CH_P_EVE_52
+> CH_P_EVE_52_TypeB
 ### Ultimate Bunny
 > CH_P_EVE_53
 ### Extreme Bunny
