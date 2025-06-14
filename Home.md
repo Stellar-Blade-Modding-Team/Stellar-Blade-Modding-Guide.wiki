@@ -37,6 +37,10 @@ One experienced UE Modder who provided source document and tips on Materials sec
 
 One experienced UE Modder who provided supports on IDs Collecting.
 
+• -_**[Jelly](https://github.com/jellyBX)**_
+
+One passionate UE Modder who provided support on collecting ID's and useful feedbacks.
+
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
 One experienced UE Modder who mainly scripted document on Audio section.
@@ -76,10 +80,6 @@ One helpful UE Modder who provided the legacy solution for known bugs.
 
 One experienced UE Modder who provided useful knowledges on Textures section.
 
-• -_**Jelly**_
-
-One passionate UE Modder who provided support on collecting ID's.
-
 • -_**OrisuB**_
 
 One passionate UE Modder who provided great support on collecting ID's.
@@ -95,5 +95,13 @@ One passionate UE Modder and Researcher who provided great support on collecting
 • -_**yesgyatt**_
 
 One passionate UE Modder and Researcher who provided support on collecting ID's.
+
+• -_**Salt**_
+
+One passionate UE Modder  who provided solution on for known bugs.
+
+• -_**Ridog**_
+
+One passionate UE Modder  who provided solution on for known bugs.
 
 More to be added.
