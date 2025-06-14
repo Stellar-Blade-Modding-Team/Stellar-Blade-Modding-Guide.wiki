@@ -18,6 +18,8 @@
 
 ## Mod Packaging and UE related:
 
+• [Visual Studio Installer](https://visualstudio.microsoft.com/downloads/)
+
 • [Kawaii Physics Addon](https://github.com/pafuhana1213/KawaiiPhysics/releases/tag/20201202-v1.7.0)
 
 • [Recompiled Kawaii Physic Addon 1.11](https://github.com/Shad0wrend/KawaiiPhysics-v1.11.0-UE_4.26.2) (for Stellar Blade)
