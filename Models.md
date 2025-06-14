@@ -122,6 +122,8 @@ Keep the import setting window as what the image showed below:
 
 There should be your model (skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
 
+If your cant find your imported model from an empty scene as the first sight of preview in UE, follow this [solution](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#floating-model-in-unreal-editor-preview--solution) to fix it. 
+
 ## Asset Inspection
 
 ### Inspect Skeleton info
