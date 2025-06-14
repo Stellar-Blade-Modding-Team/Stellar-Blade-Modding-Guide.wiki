@@ -102,8 +102,10 @@ One passionate UE Modder and Researcher who provided support on collecting ID's.
 
 • -_**Salt**_
 
-One passionate UE Modder  who provided solution for known bugs.
+One passionate UE Modder who provided solution for known bugs.
 
+• -_**Vitriks**_
 
+One passionate UE Modder who provided suggestion on adding notes of Visual Studio installation.
 
 More to be added.
