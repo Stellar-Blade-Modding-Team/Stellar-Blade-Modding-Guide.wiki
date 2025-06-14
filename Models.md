@@ -449,20 +449,31 @@ https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
 To be edited.
 
-## Floating model in UE preview & solution: 
+## Floating model in Unreal Editor preview & solution: 
 
-![Desktop_Screenshot_2025 06 11_-_00 17 11 5822](https://github.com/user-attachments/assets/81f4c6bc-3de4-4b82-970e-5f2036827b35)
+![Desktop_Screenshot_2025 06 11_-_00 17 11 5822](https://github.com/user-attachments/assets/1db3aa8f-2d75-416a-8543-9979aebf7219)
 
 When import your fbx in UE, you will see the scene being empty during the model is being positioned to the sky above.
 
+![image](https://github.com/user-attachments/assets/fb43993a-31f0-4b4c-8cb8-39d8b888ece9)
 
-the reason here is one bone was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to.
+the reason here is one bone from model was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to.
 
+https://github.com/user-attachments/assets/f10a0ba0-bf65-4f25-b331-3456e7232c3c
 
 
 Method 1: Remove FX_GunFire_Rail_End bone (found by Ridog and Salt)
 
 
-Deleting the bone in blender before importing . The model will be positioned on the ground.
+https://github.com/user-attachments/assets/60cc1f1c-dc88-4841-b26b-e1e1b93e9f9d
 
+
+
+Deleting the bone in blender before emporting . The model will be positioned on the ground once imported in UE.
+
+> Object Mode> Select Armature> Select FX_GunFire_Rail_End bone> Edit Mode> Press X and Delete
+
+![Desktop_Screenshot_2025 06 11_-_00 18 14 502](https://github.com/user-attachments/assets/2cf7a1ad-2644-4aad-a2e6-ac804c7d9ad2)
+
+Now the model in UE should be placed on the floor as in the right position.
 
