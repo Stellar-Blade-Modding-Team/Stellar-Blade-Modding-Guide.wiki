@@ -22,7 +22,7 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_02
 ### Four Seconds Biker
 > CH_P_EVE_02_TypeB
-Daily Rider
+### Daily Rider
 > CH_P_EVE_03
 ### Daily Denim
 > CH_P_EVE_04
