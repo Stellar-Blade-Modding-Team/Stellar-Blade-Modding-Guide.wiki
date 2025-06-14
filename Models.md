@@ -488,7 +488,7 @@ Here's how to turn it off:
 
 > Open the Level Viewport: Go to the viewport where your 3D scene is displayed.
 
-> Locate View Options: Find the "View Options" dropdown menu, usually located in the top right corner of the viewport.
+> Locate View Options: Find the "View Options" dropdown menu, usually located in the top left corner of the viewport.
 
 > Disable Auto Align: Within the View Options, locate and uncheck the "Auto Align Floor To Mesh" option.
 
