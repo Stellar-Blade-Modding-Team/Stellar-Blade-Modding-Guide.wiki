@@ -148,7 +148,7 @@ All available suits and costumes in game for playable character Eve.
 ### Peony
 > CH_P_EVE_33
 ### Hydrangea
-CH_P_EVE_33_Body_02
+> CH_P_EVE_33_Body_02
 ### Moutan Peony
 > CH_P_EVE_34
 ### Black Lotus
