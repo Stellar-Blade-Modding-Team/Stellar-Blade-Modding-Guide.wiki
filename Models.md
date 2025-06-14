@@ -457,17 +457,13 @@ When import your fbx in UE, you will see the scene being empty during the model 
 
 ![image](https://github.com/user-attachments/assets/fb43993a-31f0-4b4c-8cb8-39d8b888ece9)
 
-the reason here is one bone from model was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to.
+The reason here is because one bone from model was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to.
 
 https://github.com/user-attachments/assets/f10a0ba0-bf65-4f25-b331-3456e7232c3c
 
-
 Method 1: Remove FX_GunFire_Rail_End bone (found by Ridog and Salt)
 
-
 https://github.com/user-attachments/assets/60cc1f1c-dc88-4841-b26b-e1e1b93e9f9d
-
-
 
 Deleting the bone in blender before emporting . The model will be positioned on the ground once imported in UE.
 
