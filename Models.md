@@ -492,4 +492,6 @@ Here's how to turn it off:
 
 > Disable Auto Align: Within the View Options, locate and uncheck the "Auto Align Floor To Mesh" option.
 
+https://github.com/user-attachments/assets/499d8343-3f73-4e4e-8d3c-fb20d92d47a4
+
 By turning this off, your mesh will no longer automatically adjust its position relative to the floor based on its bounds. You can also adjust the position of the mesh along the Z-axis manually if needed after disabling the auto-alignment. 
