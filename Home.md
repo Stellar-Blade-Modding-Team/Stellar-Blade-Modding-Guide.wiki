@@ -41,6 +41,10 @@ One experienced UE Modder who provided supports on IDs Collecting.
 
 One passionate UE Modder who provided support on collecting ID's and useful feedbacks.
 
+• -_[Ridog](https://github.com/Ridog8)_
+
+One experienced UE Modder who provided solution for known bugs.
+
 • -_[Tobi Rama](https://github.com/BruhLookAtThis)_
 
 One experienced UE Modder who mainly scripted document on Audio section.
@@ -100,8 +104,6 @@ One passionate UE Modder and Researcher who provided support on collecting ID's.
 
 One passionate UE Modder  who provided solution on for known bugs.
 
-• -_[Ridog](https://github.com/Ridog8)_
 
-One passionate UE Modder  who provided solution on for known bugs.
 
 More to be added.
