@@ -118,11 +118,12 @@ Keep the import setting window as what the image showed below:
 
 ![Capture2](https://github.com/user-attachments/assets/a413d322-8c6d-4fd9-8cba-be7eac01bcc3)
 
->  Click "Import All"
+> Click "Import All"
 
 There should be your model (skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
 
-If your cant find your imported model on the floor as the first sight of preview in UE, follow this [solution](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#floating-model-in-unreal-editor-preview--solution) to fix it. 
+> [!TIP]
+> If your cant find your imported model on the floor as the first sight of preview in UE, follow this [solution](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#floating-model-in-unreal-editor-preview--solution) to fix it. 
 
 ## Asset Inspection
 
