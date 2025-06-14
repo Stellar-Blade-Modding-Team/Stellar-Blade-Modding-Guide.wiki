@@ -100,7 +100,7 @@ One passionate UE Modder and Researcher who provided support on collecting ID's.
 
 One passionate UE Modder  who provided solution on for known bugs.
 
-• -_**Ridog**_
+• -_[Ridog](https://github.com/Ridog8)_
 
 One passionate UE Modder  who provided solution on for known bugs.
 
