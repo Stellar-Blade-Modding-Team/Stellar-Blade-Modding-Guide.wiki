@@ -449,4 +449,20 @@ https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
 To be edited.
 
+## Floating model in UE preview & solution: 
+
+![Desktop_Screenshot_2025 06 11_-_00 17 11 5822](https://github.com/user-attachments/assets/81f4c6bc-3de4-4b82-970e-5f2036827b35)
+
+When import your fbx in UE, you will see the scene being empty during the model is being positioned to the sky above.
+
+
+the reason here is one bone was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to.
+
+
+
+Method 1: Remove FX_GunFire_Rail_End bone (found by Ridog and Salt)
+
+
+Deleting the bone in blender before importing . The model will be positioned on the ground.
+
 
