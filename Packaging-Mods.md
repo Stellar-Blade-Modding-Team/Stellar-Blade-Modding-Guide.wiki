@@ -11,9 +11,9 @@ You can create it in the folder where your model is for easier review, but techn
 
 ![image34](https://github.com/user-attachments/assets/95b7ddd8-0bc8-4959-ba1c-450abff26173)
 
-Set `priority` to 1 ( default value 0 has been proved to be working but just in case)
+Set `priority` to `1` ( default value `0` has been proved to be working but just in case)
 
-Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID: 96
+Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID: `96`
 
 Set `Cook Rule` to `Always Cook` and add your Assets in the List under `Explicit Assets` like this:
 
