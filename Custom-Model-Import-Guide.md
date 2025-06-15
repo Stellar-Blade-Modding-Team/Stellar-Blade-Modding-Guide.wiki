@@ -202,7 +202,7 @@ Once rigging is done for your custom mesh, you need to inspect it's materials fo
 
 ![Capture2](https://github.com/user-attachments/assets/415acac9-a530-494b-a27b-45a6b0fb3865)
 
-The material names that you see in material property in blender shouldn't matter in unreal. What matter is what materials you assign in unreal directly. Now, it's very convenient that the material slot names match from the get go so that when you import your mesh in UE, it automatically creates the material assets with the correct name and you only have to move them to the correct folder.
+The material names that you see in `material property` in blender shouldn't matter in unreal. What matter is what materials you assign in unreal directly. Now, it's very convenient that the material slot names match from the get go so that when you import your mesh in UE, it automatically creates the material assets with the correct name and you only have to move them to the correct folder.
 
 It is recommended to use the same materials as the target model you're replacing to avoid conflicting with other mods or other outfits, but you're technically not restricted to do that.
 
@@ -263,7 +263,7 @@ what happens is the following:
 
 You imported your custom mesh in your project.
 
-By default your importing setting already selected "create materials" and it will create the material assets for the custom mesh.
+By default your importing setting already selected `create materials` and it will create the material assets for the custom mesh.
 
 The new material names will be synced with what they were named in blender upon import.
 
@@ -274,19 +274,19 @@ These are not actual material names for your asset.
 
 ![Capture](https://github.com/user-attachments/assets/0fcdd846-45b8-4e50-9cb4-adf030462a2f)
 
-If you already renamed material slots of your custom model following by what target model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the "Slot Name" to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
+If you already renamed material slots of your custom model following by what target model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the `Slot Name` to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
 
 ![Capture3](https://github.com/user-attachments/assets/9500cd09-ed92-4487-af24-49b1c8fdb19a)
 
-If your custom model has its own material slot name from blender for example "Apple", this means when the custom model is imported in UE, the material MI_CH_P_EVE_09_Suit would not have been created. Instead you'd have a material called "Apple".
+If your custom model has its own material slot name from blender for example "Apple", this means when the custom model is imported in UE, the material `MI_CH_P_EVE_09_Suit` would not have been created. Instead you'd have a material called "Apple".
 
 ![Capture232](https://github.com/user-attachments/assets/87b1829e-f7f8-4cab-9145-05f6d07f4a79)
 
-If you didn't have MI_CH_P_EVE_09_Suit material imported with your model in UE, you need to click on the "Apple" material and rename it.
+If you didn't have `MI_CH_P_EVE_09_Suit` material imported with your model in UE, you need to click on the "Apple" material and rename it.
 
 ![Capture2](https://github.com/user-attachments/assets/878c0f97-fd43-4962-93af-b311d9b4b2d9)
 
-If you already have MI_CH_P_EVE_09_Suit material imported in UE, because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  "MI_CH_P_EVE_09_Suit" as an existed material for this asset.
+If you already have `MI_CH_P_EVE_09_Suit` material imported in UE, because you know that apple is supposed to use the 09 suit material as you planned, You can keep the Slot Name as "Apple" and click the dropbar to select  `MI_CH_P_EVE_09_Suit` as an existed material for this asset.
 
 That means we can have like 100 material in UE with random Slot Name, but select actual material for each of these to be applied in game.
 
