@@ -450,7 +450,7 @@ However, we are still looking for better solution on this bug. Stay tuned.
 
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
-### Method 1: Mix Vertex Weight Transfer Script(by Lemi21)
+### Method 1: Mix Vertex Weight Transfer Script (by Lemi21)
 
 This is somehow closed to the mix weight transfer solution for the inverted bone bugs. We basically need to mix vertex weight from some troubled bones to prevent the model behave wrongly in photo mode since the game decide to do it with reimported skeleton mesh. 
 
