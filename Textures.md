@@ -158,7 +158,7 @@ After texture extraction, simply open the texture with Photoshop and make your e
 
 You can rename your custom texture to what the targeted original game texture's name is upon saving.
  
-*example EVE_Costume_Temp_Inner_Skin_A is the one await for replacement for your custom model, 
+For example `EVE_Costume_Temp_Inner_Skin_A`is the one await for replacement for your custom model, 
 
 > Copy (Ctrl+C) the name from this texture >Paste (Ctrl+V) it to your custom texture which corresponded to it's texture type
 
