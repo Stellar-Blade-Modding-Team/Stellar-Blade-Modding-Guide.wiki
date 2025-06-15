@@ -32,7 +32,7 @@
 
 • [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade)
 
-• [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(works for stellar blade)
+• [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(works for Stellar Blade)
 
 
 ## Texture Editing and Converting:
