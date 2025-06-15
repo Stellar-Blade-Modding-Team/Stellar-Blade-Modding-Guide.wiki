@@ -233,7 +233,7 @@ Normal maps can be inverted, because `OpenGL` and `DirectX` read the green chann
 
 99% of the time Unreal understands well the imported texture is a normal map and will automatically change the settings, but in the case it does not, you can change it by yourself. 
 Set the `Compression Settings` to `Normalmap`.
-It will compress the texture in BC5 which is a compression type specific for normal maps that doesn’t store the blue channel (since it doesn’t contain any data we need). This compression setting will turn off sRGB automatically.
+It will compress the texture in `BC5` which is a compression type specific for normal maps that doesn’t store the blue channel (since it doesn’t contain any data we need). This compression setting will turn off sRGB automatically.
 
 ![UE_Normals](https://github.com/user-attachments/assets/648a4713-5201-44b3-a32e-6fe521b7ee21)
 
@@ -256,7 +256,7 @@ For advanced users, you should be able to look for color space workflow in 3D.
 > Untick `sRGB` in UE just like for ORM maps.
 
 Stellar Blade also uses `_ORSS` maps, they are similar to ORM maps but used for skin material. 
-As for ORM maps, O stands for Ambient Occlusion stored in Red channel, R for Roughness in Green channel, however the last 2 `S` stand for Specular in the Blue channel and Subsurface Scattering (also known as SSS) in the Alpha channel.
+As for ORM maps, `O` stands for Ambient Occlusion stored in Red channel, `R` for Roughness in Green channel, however the last 2 `S` stand for Specular in the Blue channel and Subsurface Scattering (also known as SSS) in the Alpha channel.
 
 Subsurface Scattering simulates how light penetrates a surface (like how light goes through our skin on thin areas). See the illustration below.
 
