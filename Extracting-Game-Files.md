@@ -48,9 +48,9 @@ Mapping File Path : Locate it to where the usmap file is stored on your device.
 
 Model Export Directory: make it default or relocate it to where you find it best.
 
-Mesh Format: Recommented to use uemodel as extracted format.
+Mesh Format: Recommended to use `.uemodel` as extracted format.
 
-Texture format: TGA
+Texture format: `TGA`
 
 > [!NOTE]
 > If this is your first time launching the app then click ok on the setting menu. Your app should require a restart. If nothing happens it means your fmodel is updated and new setting is applied.
