@@ -209,7 +209,7 @@ Import base color in UE is simple, there isn’t any particular parameter, just 
 
 ![UE_BaseColor](https://github.com/user-attachments/assets/f8d17a94-0edf-449e-bad0-3f730518afd4)
 
-On the screenshot here we can see the sRGB is well checked and “Compression Settings” is on “Default”. 
+On the screenshot here we can see the sRGB is well checked and `Compression Settings` is on `Default`. 
 
 You should also set the `texture group` correctly. 
 
