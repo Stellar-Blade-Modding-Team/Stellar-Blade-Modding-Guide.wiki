@@ -112,8 +112,6 @@ You can copy this graph from [this website](https://blueprintue.com/blueprint/sp
 > [!WARNING]
 > If you copy the code from the website above, your engine may crash or give errors when you paste on your graph **if the structure you created** doesn't have the same name as mine, which is `FBP_DynamicMaterials`. If this is the case, simply replace the broken nodes with your own and recompile your BP
 
-> [!WARNING]
-> This method only applies material params **ONCE**, this means that if the game swaps the materials at a later point the changes will be lost. You can move this code to a **timer** or the **update function** (in the worst case scenario)
 
 > [!NOTE]
 > The game seems to reset the materials on every frame on the pause menu, and the materials are reset on a delay when spawning, so I recommend using the **Update** function
