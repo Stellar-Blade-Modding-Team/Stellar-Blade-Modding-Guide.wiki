@@ -45,7 +45,7 @@ In Project Setting window:
 
 
 
-Click Create Project and wait for the project to be loaded.
+Click `Create Project` and wait for the project to be loaded.
 
 ## Step 3: Project Settings
 
@@ -72,7 +72,7 @@ In packaging section :
 
 ![Capture](https://github.com/user-attachments/assets/18ac964b-3d4b-4e3d-8f6a-7a3e4c695708)
 
-Tog on Allow chunk ID assignment feature in editor preferences. This will allow you to do manual Chunk ID assignment for your asset in UE.
+Tog on `Allow chunk ID assignment` feature in editor preferences. This will allow you to do manual Chunk ID assignment for your asset in UE.
 
 > Edit> Editor Preference> search chunk in search-bar> General Experimental > Tog on "Allow Chunk ID Assignment"
 
@@ -84,7 +84,7 @@ Next you want to delete existed StarterContent in project:
 
 ![Capture23](https://github.com/user-attachments/assets/dfe9ebe7-19aa-4695-99c8-8d12b489a0c1)
 
-Then you can delete the StarterContent folder without getting stopped by UE with a notification of "Unable to delete level while it is opened".
+Then you can delete the `StarterContent` folder without getting stopped by UE with a notification of "Unable to delete level while it is opened".
 
 ![Capture3](https://github.com/user-attachments/assets/c5ee51a2-d894-44c7-9227-d556738fb098)
 
