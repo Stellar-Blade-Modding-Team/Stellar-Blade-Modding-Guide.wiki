@@ -32,6 +32,8 @@
 
 • [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade)
 
+• [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade)
+
 • [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(works for Stellar Blade)
 
 
