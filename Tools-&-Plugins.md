@@ -32,6 +32,9 @@
 
 • [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade)
 
+• [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(works for stellar blade)
+
+
 ## Texture Editing and Converting:
 
 • [Photoshop](https://www.adobe.com/products/photoshop.html)
