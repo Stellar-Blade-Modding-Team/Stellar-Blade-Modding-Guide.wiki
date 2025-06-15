@@ -219,9 +219,9 @@ You should also set the `texture group` correctly.
 
 For character texture it should be set to `Character` instead of `World`. This improves the texture and how the mipmaps are generated and optimizes it for characters (objects that are usually always close to the screen). This rule applies to all the related textures such as CharacterNormalmap, CharacterSpecular respectively. 
 
-If you're modding a sword then texture group should be set to the `weapon`. Weapons usually are already quite small on the screen compared to the character so higher compression usually doesn't make a difference.
+If you're modding a sword then texture group should be set to the `Weapon`. Weapons usually are already quite small on the screen compared to the character so higher compression usually doesn't make a difference.
 
-For other static geometry objects those texture group should be set to the `world` in UE. 
+For other static geometry objects those texture group should be set to the `World` in UE. 
 Textures in the "world" texture groups are usually compressed more aggressively because these objects are considered to always be far away from the camera and small on the screen.
 
 ### • Normal map
