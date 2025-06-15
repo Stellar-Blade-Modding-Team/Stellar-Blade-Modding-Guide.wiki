@@ -10,7 +10,7 @@
 > [!NOTE]
 > Install the [Epic Game Launcher](https://store.epicgames.com/en-US/download) and install UE 4.26 under the Unreal Engine Tab
 
-Go Library tab. Click on the Plus and choose 4.26 from the list on the new Entry it generated. Click Install.
+Go `Library` tab. Click on the Plus and choose `4.26` from the list on the new Entry it generated. Click Install.
 
 ![Capture](https://github.com/user-attachments/assets/d7b34ecc-410c-4e48-bde4-dd632483773a)
 
