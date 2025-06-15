@@ -43,6 +43,6 @@
 
 • [Photoshop Intel Texture Works Plugin (DDS Format Support)](https://github.com/GameTechDev/Intel-Texture-Works-Plugin)
 
-## Audio modding related:
+## Audio Modding related:
 
 • [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)
