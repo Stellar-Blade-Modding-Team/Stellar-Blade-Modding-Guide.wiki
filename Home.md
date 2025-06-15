@@ -23,7 +23,7 @@ One experienced UE modder who provided supports on many sections and designer of
 
 • -_[Code Breaker Umbra](https://github.com/xCode-Breakerx)_
 
-One experienced UE Modder who provided supports and useful tips to improve documents.
+One experienced UE Modder who provided supports and source documents on Dymanic Material section.
 
 • -_[Last_Ghost](https://github.com/P-LastGhost)_
 
