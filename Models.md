@@ -286,31 +286,31 @@ Double click on your Skeleton Mesh.
 5. In the Transform (Modify) Bone node itself, update the Scale to be `-1.0`, `-1.0`, `-1.0`.
 
 6. In the details panel for the Bone To Modify add the first bone that is present on this list:
-> Ab-L-AX1
+`Ab-L-AX1`
 
-> Ab-L-AX2
+`Ab-L-AX2`
 
-> Ab-L-BrochiUp
+`Ab-L-BrochiUp`
 
-> Ab-L-Venter
+`Ab-L-Venter`
 
-> Ab-R-AX1
+`Ab-R-AX1`
 
-> Ab-R-AX2
+`Ab-R-AX2`
 
-> Ab-R-BrochiUp
+`Ab-R-BrochiUp`
 
-> Ab-R-Deltoid
+`Ab-R-Deltoid`
 
-> Ab-R-Venter
+`Ab-R-Venter`
 
-> Ab_09Gear_L0
+`Ab_09Gear_L0`
 
-> Dm-R-AX2
+`Dm-R-AX2`
 
-> Dm-R-Breast-Point
+`Dm-R-Breast-Point`
 
-> Dm-R-Trape
+`Dm-R-Trape`
 
 7. Make a copy of the Transform (Modify) Bone node and change the Bone To Modify for the other remaining bones in the list.
 
