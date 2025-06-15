@@ -5,7 +5,9 @@
 
 Relocate to your output folder. 
 
-You will find the chunk-assigned results in: `\WindowsNoEditor\ProjectName\Content\Paks`
+You will find the chunk-assigned results in: 
+
+> \WindowsNoEditor\ProjectName\Content\Paks
 
 
 
