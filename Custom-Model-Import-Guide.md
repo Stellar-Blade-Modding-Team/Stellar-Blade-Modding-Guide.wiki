@@ -70,7 +70,7 @@ https://github.com/user-attachments/assets/7e01a0ee-364e-4c82-aa17-ead617e6d44f
 
 
 > [!TIP]
-> You can always reset poses: Select skeleton and go pose mode> Select the bones you want to reset or press A to select all bones> Click Pose> Clear Transform> All
+> You can always reset poses: Select skeleton and go pose mode> Select the bones you want to reset or press `A` to select all bones> Click `Pose`> `Clear Transform`> `All`
 
 ![Capture2](https://github.com/user-attachments/assets/e964f71c-f4e7-473b-b9f2-01d51ba0c89b)
 
