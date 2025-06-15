@@ -205,7 +205,7 @@ On fmodel screen, we first check what texture is it, D for diffuse, N for normal
 
 Base color maps will end by `_D` (for diffuse) or `_A` (for albedo). There is no reason for such inconsistent nomenclature, but it will often be the case.
 
-Import base color in UE is simple, there isn’t any particular parameter, just drag and drop the file in UE (in the correct filepath with the right name) and that’s it. Be sure `sRGB` is checked and the compression profile is set to `Default` as shown on the screen underneath. This should be the case by default.
+Import base color in UE is simple, there isn’t any particular parameter, just drag and drop the file in UE (in the correct filepath with the right name) and that’s it. Be sure `sRGB` is checked and the `compression profile` is set to `Default` as shown on the screen underneath. This should be the case by default.
 
 ![UE_BaseColor](https://github.com/user-attachments/assets/f8d17a94-0edf-449e-bad0-3f730518afd4)
 
