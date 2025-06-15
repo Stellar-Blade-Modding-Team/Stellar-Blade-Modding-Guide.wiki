@@ -18,7 +18,7 @@
 We will replace Planet Dive Suit (7th) as target model for tutorial. We will also include Eve's head mesh in blender for reference so your custom model for body replacement wont clip with her head in game. Unless you want to make head accessories or hats, you will also need her hair mesh for reference but we will skip it this time.
 
 > [!TIP]
-> You can create collections by right click in object menu. Click on the collection you want the model to be assigned and import model. Rename the collection to your favor for easier sorting. With this feature you can use hide & show function for all exclusive objects in that collection. It will be useful when we on posing and rigging steps.
+> You can create `collection` by right click in object menu. Click on the collection you want the model to be assigned and import model. Rename the collection to your favor for easier sorting. With this feature you can use hide & show function for all exclusive objects in that collection. It will be useful when we on posing and rigging steps.
 
 https://github.com/user-attachments/assets/5046923f-33c0-44e7-a9d6-59a8de7c5157
 
@@ -38,7 +38,7 @@ Head:
 
 ![Capture](https://github.com/user-attachments/assets/cab98201-2e43-42e2-a1f8-08852e975f6c)
 
-You should be able to learn the basic of blender as to how to import your custom model in blender scenes. The format of the file can be any types but the most popular one would be .fbx. If you already aware of different file types import plugin for blender then you can skip this. you can import/export any model as long you have the correspond addon installed.
+You should be able to learn the basic of blender as to how to import your custom model in blender scenes. The format of the file can be any types but the most popular one would be `.fbx`. If you already aware of different file types import plugin for blender then you can skip this. you can import/export any model as long you have the correspond addon installed.
 
 ### Step 2: Posing custom model
 
@@ -59,10 +59,10 @@ Useful blender hotkeys:
 > Ctrl + Z - Revert back to previous change
 
 > [!NOTE]
-> In Object Mode: Press H key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold S key to rescale entire objects. Left click in the scene to confirm rescale.
+> In Object Mode: Press `H` key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold `S` key to rescale entire objects. Left click in the scene to confirm rescale.
 
 > [!NOTE]
-> In Pose Mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the pose of target model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative - or positive + you can keep it for each side. This way your bones will always be posing in a symmetry way.
+> In Pose Mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the pose of target model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative `-` or positive `+` you can keep it for each side. This way your bones will always be posing in a symmetry way.
   
 In the video below we showed process of posing arms from custom model to line up with target model. You would need to adjust more bone position and scale so the two models would be as overlapped as it can from it's topology. Fingers are the most time consuming part but it's in the same principle as what you do with other bones posing. 
 
@@ -83,7 +83,7 @@ You can reshape your custom model in sculpt mode. There are many ways of reachin
 > In Sculpt Mode - A blender feature where you can use different options to reshape your model. Adjust the strength and area of the brush you uses to reach the best result you want it be.
 
 > [!NOTE]
-> In Edit Mode -Press O to enable proportional editing. Use the scroll wheel to adjust the selection falloff. This makes it easy to reshape the model however you want.
+> In Edit Mode -Press `O` to enable proportional editing. Use the scroll wheel to adjust the selection falloff. This makes it easy to reshape the model however you want.
 
 
 In the video below we showed some basic sculpting in sculpt mode for you to understand the fundamental.
