@@ -115,6 +115,6 @@ You can copy this graph from [this website](https://blueprintue.com/blueprint/sp
 > [!WARNING]
 > This method only applies material params **ONCE**, this means that if the game swaps the materials at a later point the changes will be lost. You can move this code to a **timer** or the **update function** (in the worst case scenario)
 
-> [!INFO]
+> [!NOTE]
 > The game seems to reset the materials on every frame on the pause menu, and the materials are reset on a delay when spawning, so I recommend using the **Update** function
 
