@@ -32,7 +32,7 @@ Launch Blender. Remove object, camera and light from the default scene.
 Before we import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
 
 > [!TIP]
-> If your blender scene doesn't show a drop-addon lists, click the "<" button which sits on the bordline in-between the object menu and main scene window.
+> If your blender scene doesn't show a drop-addon lists, click the `<` button which sits on the bordline in-between the object menu and main scene window.
 
 > Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
 
@@ -47,9 +47,9 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 ![Capture5](https://github.com/user-attachments/assets/c71cc28d-91dc-47c7-bd04-f73f42d9e2d6)
 
-Inside the new window the General Scale should have been 1 if you done everything correct in the previous step.
+Inside the new window the `General Scale` should have been 1 if you done everything correct in the previous step.
 
-Click "Import Model".
+Click `Import Model`.
 
 ## Step 3: Mesh Export
 
@@ -96,7 +96,7 @@ This will ensure blender only export fbx file for the selected objects from the 
 > [!NOTE]
 > First make sure you completed the step of [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
 
-Once it's done, you need to start building folder structure inside your Uproject. Right click on Content folder and start creating new sub folders each by each. The structure has to follow what the game file uses for your imported asset to be loaded up in game.
+Once it's done, you need to start building folder structure inside your Uproject. Right click on `Content` folder and start creating new sub folders each by each. The structure has to follow what the game file uses for your imported asset to be loaded up in game.
 
 > *example Art\Character\PC\CH_P_EVE_09
 
@@ -120,7 +120,7 @@ Keep the import setting window as what the image showed below:
 
 > Click "Import All"
 
-There should be your model (skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
+There should be your `model (skeleton mesh)`, a `skeleton` asset and `materials` which been generated in UE. There will also be a `physicsasset`.
 
 > [!TIP]
 > If your cant find your imported model on the floor as the first sight of preview in UE, follow this [solution](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#floating-model-in-unreal-editor-preview--solution) to fix it. 
@@ -135,13 +135,13 @@ In Stellar Blade, all costumes for Eve shared the same skeleton so it can be ass
 
 >  *Example for CH_P_EVE_09
 
-Click on the model.uasset and click on objectpath under "ObjectName": "SkeletalMesh'CH_P_EVE_09'".
+Click on the model.uasset and click on `objectpath` under `"ObjectName": "SkeletalMesh'CH_P_EVE_09'"`.
 
 ![Capture2](https://github.com/user-attachments/assets/12bda5df-c0d8-40d1-af55-3abfc976d680)
 
-In new opened page find  "ObjectName": "Skeleton'CH_P_EVE_01_Skeleton'"
+In new opened page find  `"ObjectName": "Skeleton'CH_P_EVE_01_Skeleton'"`
 
-You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skeleton.101". 
+You will see `"ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_01/CH_P_EVE_01_Skeleton.101"`. 
 
 ![Capture3](https://github.com/user-attachments/assets/aba0f743-a119-4dea-aa5a-d04366a1c1a7)
 
@@ -151,7 +151,7 @@ This contents skeleton name and filepath information. Rename your skeleton in UE
 
 ![Capture](https://github.com/user-attachments/assets/2437efa8-c3cc-4f31-9196-b2c0f35abf66)
 
-Click on the model.uasset in Fmodel and you should be able to find PhysicsAssset in the output window. You can also do Ctrl+F and search Physic to navigate to the related info. Rename and move it to the correct folder in UE according to Fmodel.
+Click on the model.uasset in Fmodel and you should be able to find PhysicsAssset in the output window. You can also do `Ctrl+F` and search `Physic` to navigate to the related info. Rename and move it to the correct folder in UE according to Fmodel.
 
 > Ctrl+F >Type Physic and search
 
@@ -187,16 +187,16 @@ Example for inspecting material instance :
 
 Click on the Material.uasset in Fmodel.
 
-Find "ObjectName": "Material'MA_CH_P_EVE_09'" 
+Find `"ObjectName": "Material'MA_CH_P_EVE_09'"` 
 
-You will see "ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P_EVE_09.0". 
+You will see `"ObjectPath": "/Game/Art/Character/PC/CH_P_EVE_09/Materials/MA_CH_P_EVE_09.0"`. 
 
 ![Capture5](https://github.com/user-attachments/assets/01fde17f-3a96-4430-be4d-6dd37a6cd887)
 
 > [!WARNING]
 > Inspect any possible spelling errors on names or filepath mistakes for everything in UE before you continue. 
 
-Click "Save All" once done.
+Click `Save All` once done.
 
 > [!NOTE]
 > Next we will move on to the [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
@@ -208,7 +208,7 @@ Click "Save All" once done.
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
 > [!NOTE]
-> For stellar blade eve's body models, no matter you export the asset as in .uemodel or .psk format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
+> For stellar blade eve's body models, no matter you export the asset as in `.uemodel` or `.psk` format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
 
 There are two methods that's been found by our community which would solve this problem.
 
@@ -237,7 +237,7 @@ Use vertex weight mix modifier to combine the two vertex groups.
 
 After combining you can remove the previous vertex group that was assigned to the issued bone.
 
-The result would be both mesh parts with the combined vertex weight assigned will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by Ab-L-Breast Bone in the game.
+The result would be both mesh parts with the combined vertex weight assigned will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by `Ab-L-Breast` Bone in the game.
 
 ![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
 
@@ -247,7 +247,7 @@ The result would be both mesh parts with the combined vertex weight assigned wil
 > [!NOTE]
 > Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
 
-In Stellar Blade, Post Process Animation Blueprint are used in Skeletal Meshes primarily for simulating cloth like physics with a plugin called Kawaii Physics.
+In Stellar Blade, `Post Process Animation Blueprint` are used in Skeletal Meshes primarily for simulating cloth like physics with a plugin called Kawaii Physics.
 If we're making a custom outfit, we don't really need the animation blueprint that is running in the original outfit (unless we're rigging directly to those bones that are being simulated by Kawaii Physics). Additionally we can still use things like NVCloth for creating actual cloth physics anyway.
 
 This is where we can use our own Animation Blueprint in the process to correct some errors that are currently happening with the Stellar Blade Pipeline.
@@ -275,15 +275,15 @@ Double click on your Skeleton Mesh.
 
 ![Capture](https://github.com/user-attachments/assets/4fc90eea-b31a-448b-97f1-25dabea13e05)
 
-1. Double Click AnimBP. Right Click in any empty space on your newly created Animation Blueprint and type Input Pose. An Input Pose is required otherwise your animations will not work.
+1. Double Click AnimBP. Right Click in any empty space on your newly created Animation Blueprint and type `Input Pose`. An Input Pose is required otherwise your animations will not work.
 
-2. Drag off of your Input Pose and type Local To Component.
+2. Drag off of your Input Pose and type `Local To Component`.
 
-3. Type in Transform and select Transform (Modify) Bone.
+3. Type in `Transform` and select `Transform (Modify) Bone`.
 
-4. In the Details Panel on the right update Scale Mode to Add To Existing.
+4. In the Details Panel on the right update `Scale Mode` to `Add To Existing`.
 
-5. In the Transform (Modify) Bone node itself, update the Scale to be -1.0, -1.0, -1.0.
+5. In the Transform (Modify) Bone node itself, update the Scale to be `-1.0`, `-1.0`, `-1.0`.
 
 6. In the details panel for the Bone To Modify add the first bone that is present on this list:
 > Ab-L-AX1
@@ -316,41 +316,41 @@ Double click on your Skeleton Mesh.
 
 ![Capture3](https://github.com/user-attachments/assets/0b94dedf-2e32-499e-8efe-79b0c32a8cff)
 
-Click "Save" in AnimBP setting.
+Click `Save` in AnimBP setting.
 
-Click "Save all" in UE.
+Click `Save all` in UE.
 
 If done correctly your bones should be inverted back in-game.
 
 ### Step 3: Fixing The Bones For the Pause Menu 
 
-In the Pause Menu some bones may be flipped around, most notably Dm-R-Breast-Point. 
+In the Pause Menu some bones may be flipped around, most notably `Dm-R-Breast-Point`. 
 A method of correcting this effect when the game is now paused has been figured out.
 
 ![Capture](https://github.com/user-attachments/assets/e8e84830-e40c-4728-bb1b-8af275e5f4a3)
 
-1. Open up the EventGraph in your Animation Blueprint and find Event Blueprint Update Animation, if you cannot find it you can create it by typing for it by right clicking the empty graph and searching for it.
+1. Open up the `EventGraph` in your Animation Blueprint and find `Event Blueprint Update Animation`, if you cannot find it you can create it by typing for it by right clicking the empty graph and searching for it.
 
-2. Right Click the empty graph and type Is Game Paused, create the node.
+2. Right Click the empty graph and type `Is Game Paused`, create the node.
 
-3. Right Click the red side of the newly created node and create a new Boolean variable, name it whatever, I went with bIsGamePaused.
+3. Right Click the red side of the newly created node and create a new `Boolean variable`, name it whatever, I went with `bIsGamePaused`.
 
-4. Now head to your AnimGraph and find a Translation (Modify) Bone node that affects Dm-R-Breast-Point or any other problematic bones that get inverted when you pause.
+4. Now head to your `AnimGraph` and find a Translation (Modify) Bone node that affects `Dm-R-Breast-Point` or any other problematic bones that get inverted when you pause.
 
 ![Capture4](https://github.com/user-attachments/assets/10e624b0-0f26-47cf-9d77-e7527bee88a9)
 
 5. Right Click where there's empty space and type in the name of your created Boolean variable, you want to get a reference for it.
 
-6. Drag off of your Boolean variable and create a select node (can use either Select Float, or the Select node).
+6. Drag off of your Boolean variable and create a select node (can use either `Select Float`, or the `Select node`).
 
 > [!NOTE]
 > The goal is to make it toggle between 0 or 1 (No Flip or Flip) depending on if the game is paused.
-If your Select Node says Index set False to be 1.0 and keep True to be 0.0.
+If your Select Node says Index set `False` to be `1.0` and keep `True` to be `0.0`.
 However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
 
-Click "Save" in AnimBP setting.
+Click `Save` in AnimBP setting.
 
-Click "Save all" in UE.
+Click `Save all` in UE.
 
 If done correctly, the problematic bones that fix themselves in the character select screen will not be flipped when the game is not paused, and be flipped when the game is paused.
 
@@ -391,7 +391,7 @@ https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 > [!NOTE]
 > Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) to create PrimaryAssetLabel and add the AnimBP in the list.
 
-Click "Save all" and Package project.
+Click `Save all` and Package project.
 
 
 ## Ragdoll bug with PhysicsAsset & solution: 
@@ -405,15 +405,15 @@ https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
 
 ### Method 1: Kinematic Physic (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx))
 
-The bug has been confirmed as to be tied with "Physic Type" setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicsAsset:
+The bug has been confirmed as to be tied with `Physic Type` setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicsAsset:
 
 > Click and open PhysicsAsset> Select all of the constraints (green circles on top left)> Find "Physic" tab on the right> Set the physics type to "kinematic"
 
 ![image](https://github.com/user-attachments/assets/b0f9600f-11d6-471f-9bc1-09e91da33447)
 
-Click "Save" in PhysicsAsset setting.
+Click `Save` in PhysicsAsset setting.
 
-Click "Save all" in UE.
+Click `Save all` in UE.
 
 This will prevent it from ragdoll after you assigned PhysicsAsset in PrimaryAssetLabel. Make sure its assigned in your Skeleton Mesh as well.
 
@@ -437,7 +437,7 @@ The part of the missing physics might already have been rigged. However, being r
 
 ### Method 1: Activate Cloth Paint
 
-To bring the physic back from missing, you'll have to weight-paint that part of the mesh with this UE inbuild "Acitive Cloth Paint" feature. 
+To bring the physic back from missing, you'll have to weight-paint that part of the mesh with this UE inbuild `Acitive Cloth Paint` feature. 
 
 ![image3](https://github.com/user-attachments/assets/8f9875ed-2c5f-4b5e-b4f7-6b208b581fe9)
 
@@ -466,7 +466,7 @@ Download the Script from [here](https://github.com/Stellar-Blade-Modding-Team/St
 
 https://github.com/user-attachments/assets/72e9b5c5-5013-4b89-9908-2b255ece74ba
 
-To be sure if the script worked, just check the  "Ab-L-Breast" vertex group and it should be like the image showed below:
+To be sure if the script worked, just check the  `Ab-L-Breast` vertex group and it should be like the image showed below:
 
 ![E183BA17-AB8D-4FAF-927F-81E6A3A38CF1](https://github.com/user-attachments/assets/6ec98587-1147-4ed9-9aaa-41b52369b7b7)
 
@@ -506,7 +506,7 @@ Now the model in UE preview should be placed on the floor as in the right positi
 
 Turn of the setting showed above will disable UE align floor to the bottom bone of model.
 
-To disable the automatic floor alignment to mesh in Unreal Engine, navigate to the Viewport's View Options dropdown and uncheck the "Auto Align Floor To Mesh" option. This feature, when enabled, causes the preview scene to dynamically adjust the floor based on the mesh's lower bounds. 
+To disable the automatic floor alignment to mesh in Unreal Engine, navigate to the Viewport's View Options dropdown and uncheck the `Auto Align Floor To Mesh` option. This feature, when enabled, causes the preview scene to dynamically adjust the floor based on the mesh's lower bounds. 
 
 Here's how to turn it off: 
 
