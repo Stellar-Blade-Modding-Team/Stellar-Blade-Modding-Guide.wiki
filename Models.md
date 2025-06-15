@@ -219,15 +219,15 @@ In other word, simplify the rigging and remove any problematic weight or mix it 
 
 Transfer the problematic Weight A into a close Weight B that doesn't deform that much and that is also close to it, then clear Weight A entirely. The following weights can be mixed with no visible issues.
 
-Ab-R-Breast > Ab-L-Breast
+`Ab-R-Breast` > `Ab-L-Breast`
 
-Ab-L-BrochiUp > Ab-L-UpperArm-Tw1
+`Ab-L-BrochiUp` > `Ab-L-UpperArm-Tw1`
 
-Ab-R-BrochiUp > Ab-R-UpperArm-Tw1
+`Ab-R-BrochiUp` > `Ab-R-UpperArm-Tw1`
 
-Ab-L-Deltoid > Ab-L-Trape1
+`Ab-L-Deltoid` > `Ab-L-Trape1`
 
-Ab-R-Deltoid > Ab-R-Trape1
+`Ab-R-Deltoid` > `Ab-R-Trape1`
 
 Use vertex weight mix modifier to combine the two vertex groups.
 
