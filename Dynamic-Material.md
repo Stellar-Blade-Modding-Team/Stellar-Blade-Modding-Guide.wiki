@@ -1,11 +1,11 @@
 > [!IMPORTANT]
-> This section is a slightly advanced topic regarding dynamic materials. Dynamic materials allow you to tweak material parameters at runtime such as vector parameters, scalar parameters and texture parameters.
+> This section was writen by our team member [Code Breaker Umbra](https://github.com/xCode-Breakerx). It's a slightly advanced topic regarding dynamic materials. Dynamic materials allow you to tweak material parameters at runtime such as vector parameters, scalar parameters and texture parameters.
 
 You should have **minimal knowledge** of Unreal Engine and Blueprints to have this working. 
 
-Appreciate Modder [Code Breaker Umbra](https://github.com/xCode-Breakerx) for providing source document and tips in this section.
+Appreciate Modder [Code Breaker Umbra](https://github.com/xCode-Breakerx) for providing source document and tips in this section. 
 
-Example of workflow with setting up dynamic materials:
+Example of workflow with setting up dynamic materials (by [Code Breaker Umbra](https://github.com/xCode-Breakerx)) :
 
 https://github.com/user-attachments/assets/00af6453-a463-45fa-b616-684ede2b4e06
 
@@ -116,5 +116,5 @@ You can copy this graph from [this website](https://blueprintue.com/blueprint/sp
 > [!NOTE]
 > The game seems to reset the materials on every frame on the pause menu, and the materials are reset on a delay when spawning, so I recommend using the **Update** function
 
-# End result
+# Example result
 ![enter image description here](https://i.imgur.com/UFkCWEQ.png)
