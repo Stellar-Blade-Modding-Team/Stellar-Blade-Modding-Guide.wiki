@@ -108,4 +108,8 @@ One passionate UE Modder who provided solution for known bugs.
 
 One passionate UE Modder who provided suggestion on adding notes of Visual Studio installation.
 
+• -_**Lemi21**_
+
+One experienced UE Modder who provided the script fix for the known photomode bugs.
+
 More to be added.
