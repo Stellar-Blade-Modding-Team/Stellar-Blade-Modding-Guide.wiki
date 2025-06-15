@@ -118,3 +118,5 @@ You can copy this graph from [this website](https://blueprintue.com/blueprint/sp
 > [!NOTE]
 > The game seems to reset the materials on every frame on the pause menu, and the materials are reset on a delay when spawning, so I recommend using the **Update** function
 
+# End result
+![enter image description here](https://i.imgur.com/UFkCWEQ.png)
