@@ -243,7 +243,7 @@ It will compress the texture in BC5 which is a compression type specific for nor
 ORM stands for Ambient Occlusion, Roughness and Metallic and will end by `_ORM`. 
 Each map is contained in the 3 channels of the RGB. So the red channel will store the ambient occlusion data, green channel roughness and blue channel metallic.
 
-This type of texture will require a small extra step in UE. Once imported in UE, uncheck sRGB option, if you don’t do that it shouldn’t break your mod and the game will start, but the data won’t be read well. 
+This type of texture will require a small extra step in UE. Once imported in UE, uncheck `sRGB` option, if you don’t do that it shouldn’t break your mod and the game will start, but the data won’t be read well. 
 
 Its gonna be more advanced to explain why we have to turn off this option. but long story short, these maps are not colors we’ll see with our eyes, the game reads each pixel as a numeric value between 0 and 1, and to do so, we have to tell the engine to not read this map like a color. 
 For advanced users, you should be able to look for color space workflow in 3D.
