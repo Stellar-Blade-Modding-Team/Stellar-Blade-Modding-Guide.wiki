@@ -17,9 +17,10 @@ To improve the setup, we will be setting up a custom structure that can be easil
 
 Create a folder anywhere on your project, for example `/Content/Data` and create a blueprint structure and name it however you like.
 
-![enter image description here](https://i.imgur.com/6DqK1xy.png)
+![68747470733a2f2f692e696d6775722e636f6d2f3644714b3178792e706e67](https://github.com/user-attachments/assets/6ea74309-b5c7-4063-a583-0afaa5905926)
 
-![enter image description here](https://i.imgur.com/ZEDHn63.png)
+![68747470733a2f2f692e696d6775722e636f6d2f5a4544486e36332e706e67](https://github.com/user-attachments/assets/e96dedca-4f72-45ca-9df0-b2c7e34fc0eb)
+
 
 Here I named mine `FBP_DynamicMaterials`
 
@@ -35,7 +36,8 @@ Add the fallowing variables to your structure:
 
 You should have something like this at the end:
 
-![enter image description here](https://i.imgur.com/YMPIPt8.png)
+![68747470733a2f2f692e696d6775722e636f6d2f594d50495074382e706e67](https://github.com/user-attachments/assets/72fa28ab-c32a-439a-85c7-5b47ff9b877f)
+
 
 ## Blueprint setup
 
@@ -43,15 +45,17 @@ The next step is to find a way to execute code on your **skeletal mesh**, for ex
 
 - With your blueprint open, create a new variable of tyep `Map` which maps `Integer` &rarr; `FBP_DynamicMaterials` 
 
--  ![enter image description here](https://i.imgur.com/KibVjQ8.png)
+- ![68747470733a2f2f692e696d6775722e636f6d2f4b6962566a51382e706e67](https://github.com/user-attachments/assets/88990f13-6ef6-46ef-8744-2371e68b908b)
+
 
 - Make it a Map
 
-- ![enter image description here](https://i.imgur.com/4fmQFCh.png)
+- ![68747470733a2f2f692e696d6775722e636f6d2f34666d514643682e706e67](https://github.com/user-attachments/assets/74902fc9-4a75-413e-8282-5e16536babee)
+
 
 After you compile your blueprint your variable should look like this
 
-![enter image description here](https://i.imgur.com/26wwMco.png)
+![68747470733a2f2f692e696d6775722e636f6d2f323677774d636f2e706e67](https://github.com/user-attachments/assets/c75009d5-9d47-4772-962c-1ab9ead7f474)
 
 ## Setting up the dynamic materials
 
@@ -59,7 +63,7 @@ The next step is to map the textures that your mesh is using by their index.
 
 Let's use eve's outfit 9 (default diving suit) as reference.
 
-![enter image description here](https://i.imgur.com/jgvCUcI.png)
+![68747470733a2f2f692e696d6775722e636f6d2f6a6776435563492e706e67](https://github.com/user-attachments/assets/32ea3802-40f6-4f6f-8814-74db47d5996f)
 
 Here we have 3 materials. For simplicity reasons, let's assume that our mod uses the `MI_CH_P_EVE_09_Suit` material, and want to replace the textures of that material. Note that this material is at **index 0** (noted by the "element 0" on the left)
 
@@ -67,7 +71,8 @@ The next step is to configure our variable to load the textures dynamically.
 
 ### Step 1 
 Add a new entry to the map and set the key to 0 (because this config is for material at index 0)
-![enter image description here](https://i.imgur.com/H060lKB.png)
+![68747470733a2f2f692e696d6775722e636f6d2f483036306c4b422e706e67](https://github.com/user-attachments/assets/3be80834-1b1a-417b-ae06-f380e7105926)
+
 
 You should see the result in image above.
 
@@ -75,13 +80,13 @@ You should see the result in image above.
 
 Fill up the data structure as needed. You can check the different available parameters with FModel.
 
-![enter image description here](https://i.imgur.com/ONl9Nga.png)
+![68747470733a2f2f692e696d6775722e636f6d2f4f4e6c394e67612e706e67](https://github.com/user-attachments/assets/3868dad0-429f-4ed2-884e-d1509b69280e)
 
 Here are the available texture parameters for the material `MI_CH_P_EVE_09_Suit`
 
 Let's say we want to replace the `BaseColor` texture and the `ORM` texture, our variable would look something like this:
 
-![enter image description here](https://i.imgur.com/evaphch.png)
+![68747470733a2f2f692e696d6775722e636f6d2f657661706863682e706e67](https://github.com/user-attachments/assets/4b75bffe-67ca-4f90-9ff3-e23522b18002)
 
 Using the same logic, you can now edit the other parameters available
 
@@ -105,7 +110,8 @@ You can now edit this variable at will and add your own indexes as needed.
 Below, screenshots of the blueprint setup for dynamic materials.
 
 For this example, we will use a **custom post process anim blueprint** as this blueprint gives us direct access to the target mesh we want to load dynamic materials on.
-![enter image description here](https://i.imgur.com/vOZ7OvJ.png)
+![68747470733a2f2f692e696d6775722e636f6d2f764f5a374f764a2e706e67](https://github.com/user-attachments/assets/f44df6c4-7bf8-4f35-87bb-86a734893560)
+
 
 You can copy this graph from [this website](https://blueprintue.com/blueprint/spv_6krm/) for easy copy/paste into your blueprint graph.
 
@@ -117,4 +123,5 @@ You can copy this graph from [this website](https://blueprintue.com/blueprint/sp
 > The game seems to reset the materials on every frame on the pause menu, and the materials are reset on a delay when spawning, so I recommend using the **Update** function
 
 # Example result
-![enter image description here](https://i.imgur.com/UFkCWEQ.png)
+![68747470733a2f2f692e696d6775722e636f6d2f55466b435745512e706e67](https://github.com/user-attachments/assets/92fd10da-1e77-4c69-b3eb-d19693effb78)
+
