@@ -47,7 +47,7 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 ![Capture5](https://github.com/user-attachments/assets/c71cc28d-91dc-47c7-bd04-f73f42d9e2d6)
 
-Inside the new window the `General Scale` should have been 1 if you done everything correct in the previous step.
+Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
 
 Click `Import Model`.
 
@@ -120,7 +120,7 @@ Keep the import setting window as what the image showed below:
 
 > Click "Import All"
 
-There should be your `model (skeleton mesh)`, a `skeleton` asset and `materials` which been generated in UE. There will also be a `physicsasset`.
+There should be your model (skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
 
 > [!TIP]
 > If your cant find your imported model on the floor as the first sight of preview in UE, follow this [solution](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#floating-model-in-unreal-editor-preview--solution) to fix it. 
@@ -158,7 +158,7 @@ Click on the model.uasset in Fmodel and you should be able to find PhysicsAssset
 ![Capture23](https://github.com/user-attachments/assets/0f69ad93-a980-4c0f-94ba-50a93a4ff8db)
 
 > [!WARNING]
-> If you are not planning to assign PhysicsAsset in PrimaryAssetLabel then don't rename it and leave it as named as CH_P_EVE_09_Physics, otherwise your model will be invisible in game.
+> If you are not planning to assign PhysicsAsset in PrimaryAssetLabel then don't rename it and leave it as named as `CH_P_EVE_09_Physics`, otherwise your model will be invisible in game.
 
 ### Inspect Materials info
 
