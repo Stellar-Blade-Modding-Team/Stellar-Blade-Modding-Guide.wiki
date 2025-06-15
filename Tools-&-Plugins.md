@@ -28,9 +28,9 @@
 
 • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)
 
-• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426) (usful plugin for dummy MM in UE)
+• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426) (useful plugin for dummy MM in UE)
 
-• [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade) (a mod repak tool in developting)
+• [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade) (mod repak tool in development)
 
 • [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade) 
 
