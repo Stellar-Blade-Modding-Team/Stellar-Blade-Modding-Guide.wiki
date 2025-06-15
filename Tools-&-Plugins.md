@@ -22,7 +22,7 @@
 
 • [Kawaii Physics Addon](https://github.com/pafuhana1213/KawaiiPhysics/releases/tag/20201202-v1.7.0)
 
-• [Recompiled Kawaii Physic Addon 1.11](https://github.com/Shad0wrend/KawaiiPhysics-v1.11.0-UE_4.26.2) (for Stellar Blade)
+• [Recompiled Kawaii Physic Addon 1.11](https://github.com/Shad0wrend/KawaiiPhysics-v1.11.0-UE_4.26.2) (for Stellar Blade not verified if working)
 
 • [Custom Unreal Engine 4.26 (Stellar Blade)](https://github.com/a5tronomy/ue4-stellarblade) (wait for update, use epic launcher version for now)
 
