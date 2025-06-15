@@ -4,26 +4,26 @@ For Stellar Blade we currently only use the Packaging process until Retoc will w
 
 ## Step 1: PrimaryAssetLabel
 
-To turn your assets inside UE into a mod (.utoc.ucas.pak), first you need to create an DataAsset and choose PrimaryAssetLabel from the list.
+To turn your assets inside UE into a mod (.utoc.ucas.pak), first you need to create an `DataAsset` and choose `PrimaryAssetLabel` from the list.
 You can create it in the folder where your model is for easier review, but technically it can be anywhere you want.
 
 > Click Add/Import> Miscellaneous> Date Asset >PrimaryAssetLabel
 
 ![image34](https://github.com/user-attachments/assets/95b7ddd8-0bc8-4959-ba1c-450abff26173)
 
-Set priority to 1 ( default value 0 has been proved to be working but just in case)
+Set `priority` to 1 ( default value 0 has been proved to be working but just in case)
 
 Then you put in a ChunkID which can be anything except the ID the Game already uses for example chunk ID: 96
 
-Set Cook Rule to "Always Cook" and add your Assets in the List under "Explicit Assets" like this:
+Set Cook Rule to `Always Cook` and add your Assets in the List under `Explicit Assets` like this:
 
 ![452870140-39820308-f1d8-4fff-b718-ee4835af1aee2](https://github.com/user-attachments/assets/150e2bd9-d58b-447a-b7ee-cb56f36431c7)
 
-Click "+" button under Explicit Assets section to add each imported assets you need.
+Click `+` button under Explicit Assets section to add each imported assets you need.
 
-Click "Save" in PrimaryAssetLabel window.
+Click `Save` in PrimaryAssetLabel window.
 
-Click "Save All" in UE.
+Click `Save All` in UE.
 
 > [!WARNING]
 > You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(Skeleton mesh) and Animation Blueprints. If you didn't work on any materials in UE then don't assign it either. If you didn't need a custom PhysicsAsset then you can delete the PhysicsAsset in UE or leave it as not assigned without renaming it.
@@ -44,7 +44,7 @@ Click "Save All" in UE.
 
 Alternatively you can still do manual chunk ID assigning even after finishing PrimaryAssetLabel to ensure you won't encounter random error. You can skip this step if no error encountered when launch the game.
 
-Right click on your modified asset> Assign Action> Assign to Chunk> set a number that's the same as in your PrimaryAssetLabel> Save all
+Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a number that's the same as in your PrimaryAssetLabel> `Save all`
 
 ![Capture](https://github.com/user-attachments/assets/422cc160-c96a-4549-8c74-3daca4d00e2c)
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
@@ -64,11 +64,11 @@ Right click on your modified asset> Assign Action> Assign to Chunk> set a number
 
 > Material(green): Assign only if modified. No need to assign if already added in PrimaryAssetLabel.
 
-Click "Save All"  in your uproject after all sets up to apply the changes before packaging.
+Click `Save All`  in your uproject after all sets up to apply the changes before packaging.
 
 ## Step 3: Packaging Project
 
-Go to File> Packaging Project> Windows, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
+Go to `File`> `Packaging Project`> `Windows`, choose an output folder and it will create pakchunk files for each ChunkID that exists in your project, you can set multiple up by creating multiple DataAssets.
 
 ![grafik](https://github.com/user-attachments/assets/1fd82485-d856-4bd6-842a-3621eca6f02f)
 
