@@ -286,6 +286,7 @@ Double click on your Skeleton Mesh.
 5. In the Transform (Modify) Bone node itself, update the Scale to be `-1.0`, `-1.0`, `-1.0`.
 
 6. In the details panel for the Bone To Modify add the first bone that is present on this list:
+
 `Ab-L-AX1`
 
 `Ab-L-AX2`
