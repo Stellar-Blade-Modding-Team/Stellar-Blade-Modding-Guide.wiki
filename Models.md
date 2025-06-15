@@ -68,7 +68,7 @@ Once your finished mesh editing, It's time to export.
 
 > [!WARNING]
 > In export setting: 
-Disable "add leaf bones" in Armature section and change other settings as the image shows.
+Disable `add leaf bones` in Armature section and change other settings as the image shows.
 
 ![Capture](https://github.com/user-attachments/assets/cd1b05aa-8a1a-44c8-9c7d-5ed3eb4a40bb)
 ![Capture2](https://github.com/user-attachments/assets/b1108947-0265-4685-9124-d2e6e817e895)
@@ -114,7 +114,7 @@ Keep the import setting window as what the image showed below:
 > Keep in mind that if its your first time import fbx file in UE, there won't be any existed skeleton in the option to assign because you first need a mesh in unreal for the skeleton to be generated. You can continue without skeleton in option menu for the first time.
 
 > [!WARNING]
-> For head mesh import from Stellar Blade you need to have "Import morph Targets" option togged on or the shapekeys on head mesh will be missing during import in UE (static facial animation in game).
+> For head mesh import from Stellar Blade you need to have `Import morph Targets` option togged on or the shapekeys on head mesh will be missing during import in UE (static facial animation in game).
 
 ![Capture2](https://github.com/user-attachments/assets/a413d322-8c6d-4fd9-8cba-be7eac01bcc3)
 
@@ -345,7 +345,7 @@ A method of correcting this effect when the game is now paused has been figured 
 
 > [!NOTE]
 > The goal is to make it toggle between 0 or 1 (No Flip or Flip) depending on if the game is paused.
-If your Select Node says Index set `False` to be `1.0` and keep `True` to be `0.0`.
+If your Select Node says Index set `False` to be 1.0 and keep `True` to be 0.0.
 However, if your Select Node says Pick A keep A to be 0.0 and set B to be 1.0.
 
 Click `Save` in AnimBP setting.
@@ -357,7 +357,7 @@ If done correctly, the problematic bones that fix themselves in the character se
 ### Video Guide Version by [koenji](https://github.com/koenjicode)
 
 > [!NOTE]
-> The Select Node being used is the Wild Card Select Node which is just called Select (not Select Float)
+> The Select Node being used is the Wild Card Select Node which is just called `Select` (not Select Float)
 
 > [!TIP]
 > The list of the Transform Modify Bone List would be the same as above.
