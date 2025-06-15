@@ -192,7 +192,7 @@ Then Go back to UE window
 > Right click on the texture > Reimport
 
 > [!NOTE]
-> This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location on your disk so you don't have to find it and drop back to UE every time you done new texture editing with support of the "reimport" feature.
+> This way UE will have option to keep the previous imported texture setting for you. Alternatively you can have your edited texture to be saved in the same location on your disk so you don't have to find it and drop back to UE every time you done new texture editing with support of the `reimport` feature.
 
 At last don't forget to save in UE.
 
@@ -203,7 +203,7 @@ On fmodel screen, we first check what texture is it, D for diffuse, N for normal
 
 ### • Base Color map
 
-Base color maps will end by “_D” (for diffuse) or “_A” (for albedo). There is no reason for such inconsistent nomenclature, but it will often be the case.
+Base color maps will end by `_D` (for diffuse) or `_A` (for albedo). There is no reason for such inconsistent nomenclature, but it will often be the case.
 
 Import base color in UE is simple, there isn’t any particular parameter, just drag and drop the file in UE (in the correct filepath with the right name) and that’s it. Be sure sRGB is checked and the compression profile is set to “Default” as shown on the screen underneath. This should be the case by default.
 
@@ -211,28 +211,28 @@ Import base color in UE is simple, there isn’t any particular parameter, just 
 
 On the screenshot here we can see the sRGB is well checked and “Compression Settings” is on “Default”. 
 
-You should also set the texture group correctly. 
+You should also set the `texture group` correctly. 
 
 > Level of detail> Texture Group> Change it to fit your mod
 
 ![Capture](https://github.com/user-attachments/assets/635026e7-143d-4b3b-ba6d-4ddc1024b707)
 
-For character texture it should be set to "Character" instead of "World". This improves the texture and how the mipmaps are generated and optimizes it for characters (objects that are usually always close to the screen). This rule applies to all the related textures such as CharacterNormalmap, CharacterSpecular respectively. 
+For character texture it should be set to `Character` instead of `World`. This improves the texture and how the mipmaps are generated and optimizes it for characters (objects that are usually always close to the screen). This rule applies to all the related textures such as CharacterNormalmap, CharacterSpecular respectively. 
 
-If you're modding a sword then texture group should be set to the "weapon". Weapons usually are already quite small on the screen compared to the character so higher compression usually doesn't make a difference.
+If you're modding a sword then texture group should be set to the `weapon`. Weapons usually are already quite small on the screen compared to the character so higher compression usually doesn't make a difference.
 
-For other static geometry objects those texture group should be set to the "world" in UE. 
+For other static geometry objects those texture group should be set to the `world` in UE. 
 Textures in the "world" texture groups are usually compressed more aggressively because these objects are considered to always be far away from the camera and small on the screen.
 
 ### • Normal map
 
-Normal maps will end with “_N”. This map contains height data, it will give an illusion of depth by deviating light. 
+Normal maps will end with `_N`. This map contains height data, it will give an illusion of depth by deviating light. 
 This map only uses 2 channels, the Red and Green ones, the blue is not used. Most of the time blue will be 100% that’s why we see normal maps purple, sometimes it’s 0% that's why it can also be seen yellow in certain engines.
 
-Normal maps can be inverted, because OpenGL and DirectX read the green channel differently. UE uses **DirectX**. So if your normal map has been made for OpenGL engines, you can check “**Flip green channel**” in the advanced tab. You can open the advanced tab with the small down arrow under the “sRGB” box.
+Normal maps can be inverted, because `OpenGL` and `DirectX` read the green channel differently. UE uses `DirectX`. So if your normal map has been made for OpenGL engines, you can check `Flip green channel` in the advanced tab. You can open the advanced tab with the small down arrow under the `sRGB` box.
 
 99% of the time Unreal understands well the imported texture is a normal map and will automatically change the settings, but in the case it does not, you can change it by yourself. 
-Set the “**Compression Settings**” to “**Normalmap**”.
+Set the `Compression Settings` to `Normalmap`.
 It will compress the texture in BC5 which is a compression type specific for normal maps that doesn’t store the blue channel (since it doesn’t contain any data we need). This compression setting will turn off sRGB automatically.
 
 ![UE_Normals](https://github.com/user-attachments/assets/648a4713-5201-44b3-a32e-6fe521b7ee21)
@@ -240,7 +240,7 @@ It will compress the texture in BC5 which is a compression type specific for nor
 
 ### • ORM map
 
-ORM stands for Ambient Occlusion, Roughness and Metallic and will end by “_ORM”. 
+ORM stands for Ambient Occlusion, Roughness and Metallic and will end by `_ORM`. 
 Each map is contained in the 3 channels of the RGB. So the red channel will store the ambient occlusion data, green channel roughness and blue channel metallic.
 
 This type of texture will require a small extra step in UE. Once imported in UE, uncheck sRGB option, if you don’t do that it shouldn’t break your mod and the game will start, but the data won’t be read well. 
@@ -253,10 +253,10 @@ For advanced users, you should be able to look for color space workflow in 3D.
 ### • ORSS map
 
 > [!TIP]
-> Untick sRGB in UE just like for ORM maps.
+> Untick `sRGB` in UE just like for ORM maps.
 
-Stellar Blade also uses “_ORSS” maps, they are similar to ORM maps but used for skin material. 
-As for ORM maps, O stands for Ambient Occlusion stored in Red channel, R for Roughness in Green channel, however the last 2 “S” stand for Specular in the Blue channel and Subsurface Scattering (also known as SSS) in the Alpha channel.
+Stellar Blade also uses `_ORSS` maps, they are similar to ORM maps but used for skin material. 
+As for ORM maps, O stands for Ambient Occlusion stored in Red channel, R for Roughness in Green channel, however the last 2 `S` stand for Specular in the Blue channel and Subsurface Scattering (also known as SSS) in the Alpha channel.
 
 Subsurface Scattering simulates how light penetrates a surface (like how light goes through our skin on thin areas). See the illustration below.
 
