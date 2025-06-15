@@ -22,7 +22,7 @@ Launch Fmodel on your device.
 
 ![Capture](https://github.com/user-attachments/assets/2b747ec9-ae52-4d76-8761-aef89e93255b)
 
-Copy the Key in the "Main static key" bar.
+Copy the Key in the `Main static key` bar.
 
 ![Capture2](https://github.com/user-attachments/assets/c05a981f-e81f-4e23-869b-f7bee85a84b9)
 
