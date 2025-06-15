@@ -450,7 +450,32 @@ However, we are still looking for better solution on this bug. Stay tuned.
 
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
-To be edited.
+Method 1: Mix Vertex Weight Transfer Script(by Lemi21)
+
+This is somehow closed to the solution of earlier the inverted bone bugs. We basically need to mix vertex weight from some trouble bones to prevent the model exploses in photo mode since the game decide to do it with reimported skeleton mesh. 
+
+Down the txt and copy the text from it :
+
+> Open blender text editor
+
+> Paste the script
+
+> Select your mesh object 
+
+> Hit the play button and Done
+
+https://github.com/user-attachments/assets/72e9b5c5-5013-4b89-9908-2b255ece74ba
+
+To be sure if the script worked, just check the  "Ab-L-Breast" vertex group and it should be like the image showed below:
+
+![E183BA17-AB8D-4FAF-927F-81E6A3A38CF1](https://github.com/user-attachments/assets/6ec98587-1147-4ed9-9aaa-41b52369b7b7)
+
+> [!WARNING]
+> Make sure not to use the animBP from Invert bone fix if you are using this method or it will not work.
+
+
+
+
 
 ## Floating model in Unreal Editor preview & solution: 
 
