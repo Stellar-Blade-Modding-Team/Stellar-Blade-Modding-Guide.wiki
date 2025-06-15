@@ -5,7 +5,7 @@ You should have **minimal knowledge** of Unreal Engine and Blueprints to have th
 
 Appreciate Modder [Code Breaker Umbra](https://github.com/xCode-Breakerx) for providing source document and tips in this section. 
 
-Example of workflow with setting up dynamic materials (by [Code Breaker Umbra](https://github.com/xCode-Breakerx)) :
+Example of workflow with setting up dynamic materials :
 
 https://github.com/user-attachments/assets/00af6453-a463-45fa-b616-684ede2b4e06
 
