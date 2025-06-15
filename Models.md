@@ -452,9 +452,9 @@ https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
 Method 1: Mix Vertex Weight Transfer Script(by Lemi21)
 
-This is somehow closed to the solution of earlier the inverted bone bugs. We basically need to mix vertex weight from some trouble bones to prevent the model exploses in photo mode since the game decide to do it with reimported skeleton mesh. 
+This is somehow closed to the solution of earlier the inverted bone bugs. We basically need to mix vertex weight from some trouble bones to prevent the model behave wrongly in photo mode since the game decide to do it with reimported skeleton mesh. 
 
-Down the txt and copy the text from it :
+Download the Script from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/Mix%20Vertex%20Weight%20Transfer%20Script%20by%20Lemi21.txt) and copy the text from it :
 
 > Open blender text editor
 
