@@ -23,7 +23,7 @@ There should be total 3 files which are:
 > What you found are the pakchunks you set up with UE which are the completed mod files.
 
 ## Step 2: Rename Your Mod
-Rename the files in your favor with _P at the end of its name, for all 3 files. This action will cause the game to load mod files and assign it into your Game Directory.
+Rename the files in your favor with `_P` at the end of its name, for all 3 files. This action will cause the game to load mod files and assign it into your Game Directory.
 
 *Example:
 
@@ -35,7 +35,7 @@ Rename the files in your favor with _P at the end of its name, for all 3 files. 
 
 ## Step 3: Install Your Mod
 Copy the 3 files from the build folder into the game's Paks folder.
-You can create a new subfolder inside of the Paks folder and name it ~mods. Move your files inside of the new subfolder.
+You can create a new subfolder inside of the Paks folder and name it `~mods`. Move your files inside of the new subfolder.
 
 ![450893218-47004f56-aa7a-40b8-9df2-3a639af7d885](https://github.com/user-attachments/assets/cf391b87-8679-4418-aa4a-41ffb780d205)
 
