@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Recommented Tools and Plugins for Stellar Blade modding.
+> Recommended Tools and Plugins for Stellar Blade modding.
 
 
 ## Extraction and Uasset Editing:
@@ -28,11 +28,11 @@
 
 • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)
 
-• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)
+• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426) (usful plugin for dummy MM in UE)
 
-• [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade)
+• [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade) (a mod repak tool in developting)
 
-• [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade)
+• [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade) 
 
 • [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(works for Stellar Blade)
 
