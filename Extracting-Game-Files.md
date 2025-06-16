@@ -76,7 +76,9 @@ If you want to extract any contents you looking for:
 
 ![Capture2](https://github.com/user-attachments/assets/7afde785-8fdd-4f7b-b40c-a4a4f7c60a93)
 
-> Click Save folder's packages textures / Save folder's packages models
+> Click Save folder's packages textures / Save folder's packages models 
+
+> Click Save properties(.json) for material.uasset
 
 Go back to step 3 and find where your extracted file are located.
 
