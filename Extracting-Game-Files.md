@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> We will manually use Umodel for model with it's `.psk` format extraction since Umodel supports fixes for serval known bugs during import instead of Fmodel model extraction that gives error in Pose mode from the game even with some available solutions.
+> We will manually use Umodel for model with it's `.psk` format extraction since Umodel supports fixes for serval known bugs during import instead of Fmodel model extraction that gives error in Pose mode from the game even with some available solutions. However we still use Fmodel for Asset Inspection and other asset extraction besides models.
 
 ## **Required Extraction Tools** 
 
