@@ -38,7 +38,7 @@ Press `Ok`
 
 You should be able to find extracted asset in the folder you selected from the setting.
 
-> [!NOTE]
+> [!IMPORTANT]
 For other assets from the game files we recommend you to use Fmodel for extraction. However besides model extraction, we still use Fmodel for inpsecting asset details later on so definitely have it installed. 
 
 ## **Required Extraction Tools** 
