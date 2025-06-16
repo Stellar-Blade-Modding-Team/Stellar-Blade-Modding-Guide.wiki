@@ -6,7 +6,7 @@
 • [Umodel](https://drive.google.com/file/d/1VNeIShDeOyUuHZ13RQqZs7wzeuerL0j4/view?usp=drive_link)
 
 ### **Step 1: Umodel Setting**
-> [!WARN]
+> [!WARNING]
 > Make sure you have the mod removed from ~mods folder before you launchUmodel or it will extract your installed mod asset instead of the games.
 
 Launch Umodel:
