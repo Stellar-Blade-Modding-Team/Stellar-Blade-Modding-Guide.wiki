@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> We will manually use Umodel for model with it's `.psk` format extraction since the extracted models from it supports fixes for serval known bugs during import instead of models from Fmodel extraction that gives error in Pose mode from the game even with some available solutions. 
+> We will manually use Umodel for model extraction with it's `.psk` format, since the extracted models from it supports fixes for serval known bugs during import instead of models from Fmodel extraction that gives error in Pose mode from the game even with some available solutions. 
 
 ## **Required Extraction Tools** 
 
