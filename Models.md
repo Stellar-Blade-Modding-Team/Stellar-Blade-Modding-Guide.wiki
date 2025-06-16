@@ -60,6 +60,7 @@ Once model is imported in your blender scene, you will see the object carries th
 ![Capture1112](https://github.com/user-attachments/assets/53c1e2f6-389a-4fc4-8505-7dba5d815702)
 
 > *example CH_P_EVE_09_LOD0> Armature for Skeleton
+
 > *example CH_P_EVE_09_LOD0.001> CH_P_EVE_09_LOD0 for Model
 
 > [!TIP]
