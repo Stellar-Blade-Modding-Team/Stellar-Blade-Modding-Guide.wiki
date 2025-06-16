@@ -219,7 +219,7 @@ There's a method that's been found by our community which would solve this probl
 ### Method 1: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
 
 > [!NOTE]
-> This method only works for fixing model deformation during gameplay and pause menu. It doesn't fix model explosion bug in Photo mode. For the best solution that fix both invert bone and photo mod bug check the [Vertex weight mix transfer method](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider) .
+> This method only works for fixing model deformation during gameplay and pause menu. It doesn't fix model explosion bug in Photo mode. For the best solution that fix both Inverted bone bug and Photo mode bug check the [Vertex weight mix transfer method](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider) .
 
 > [!NOTE]
 > Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
