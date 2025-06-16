@@ -36,7 +36,7 @@ Follow the setting in the image:
 
 Press `Ok`
 
-You should be able to find extracted asset in the folder you selected in the setting.
+You should be able to find extracted asset in the folder you selected from the setting.
 
 > [!NOTE]
 For other asset from the game we recommend you to use Fmodel for extraction.
