@@ -314,7 +314,7 @@ Double click on your Skeleton Mesh.
 `Dm-R-Trape`
 
 > [!NOTE]
-> Skip Ab-L-AX1 and Ab-L-AX2 if you are replacing Nier DlC Suits.
+> Skip Ab-L-AX1 and Ab-L-AX2 if you are replacing Nier DLC Suits.
 
 7. Make a copy of the Transform (Modify) Bone node and change the Bone To Modify for the other remaining bones in the list.
 
