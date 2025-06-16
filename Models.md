@@ -218,7 +218,7 @@ There's a method that's been found by our community which would solve this probl
 
 ### Method 1: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
 
-> [!NOTE]
+> [!TIP]
 > This method only works for fixing model deformation during gameplay and pause menu. It doesn't fix model explosion bug in Photo mode. For the best solution that fix both Inverted bone bug and Photo mode bug check the [Vertex weight mix transfer method](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider) .
 
 > [!NOTE]
@@ -434,7 +434,11 @@ During mode reimport from blender, game asset will lose its negative scale value
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
 ### Method 1 : Vertex weight mix transfer (found by Insider)
-Since the bone assigned with its vertex weight group, the solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones. This method also fixed the known [Inverted bone bug](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution).
+
+> [!TIP]
+> This method also fixed the known [Inverted bone bug](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution).
+
+Since the bone assigned with its vertex weight group, the solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones. 
 
 In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
 
