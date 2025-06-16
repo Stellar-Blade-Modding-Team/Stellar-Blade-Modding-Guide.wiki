@@ -1,5 +1,40 @@
 > [!IMPORTANT]
-> We will manually use Fmodel since its required for uemodel format mesh extraction. It will also work for most file type extraction.
+> We will manually use Umodel for model extraction with it's psk format mesh extraction since fmodel exraction for model gives error in Pose mode.
+## **Required Extraction Tools** 
+
+• [Umodel](https://drive.google.com/file/d/1VNeIShDeOyUuHZ13RQqZs7wzeuerL0j4/view?usp=drive_link)
+
+### **Step 1: Umodel Setting**
+
+![Capture](https://github.com/user-attachments/assets/ad616261-a75e-4807-a4ec-38c09ae9439e)
+
+
+Path to game files: `\Steam\steamapps\common\StellarBlade`
+
+Tog on `Override game detection`
+
+Engine: `Unreal Engine 4`  `Unreal Engine 4.26`
+
+Press `Ok`
+
+### **Step 1: Asset extraction**
+
+Browse to the asset you looking for:
+
+> Right click > Export folder content
+
+![Capture2](https://github.com/user-attachments/assets/65e6b3b6-b8f7-458a-8c45-276164022455)
+
+Follow the setting in the image:
+
+![Capture3](https://github.com/user-attachments/assets/7d6d569d-e1ec-4cce-873b-cde0e8f79cda)
+
+Press `Ok`
+
+You should be able to find extracted asset in the folder you selected in the setting.
+
+> [!NOTE]
+For other asset from the game we recommend you to use Fmodel for extraction.
 
 ## **Required Extraction Tools** 
 
