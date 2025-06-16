@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> We will manually use Umodel for model with it's `.psk` format extraction since Umodel supports fixes for serval known bugs during import instead of Fmodel model extraction that gives error in Pose mode from the game even with some available solutions. However we still use Fmodel for inpsecting asset details and other asset extraction besides models.
+> We will manually use Umodel for model with it's `.psk` format extraction since Umodel supports fixes for serval known bugs during import instead of models from Fmodel extraction that gives error in Pose mode from the game even with some available solutions. 
 
 ## **Required Extraction Tools** 
 
@@ -39,7 +39,7 @@ Press `Ok`
 You should be able to find extracted asset in the folder you selected from the setting.
 
 > [!NOTE]
-For other asset from the game we recommend you to use Fmodel for extraction.
+For other asset from the game we recommend you to use Fmodel for extraction. However we still use Fmodel for inpsecting asset details and other asset extraction besides models.
 
 ## **Required Extraction Tools** 
 
