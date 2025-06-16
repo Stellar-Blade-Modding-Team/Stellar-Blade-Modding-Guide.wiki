@@ -1,5 +1,6 @@
 > [!IMPORTANT]
-> We will manually use Umodel for model extraction with it's psk format mesh extraction since fmodel exraction for model gives error from Pose mode in the game.
+> We will manually use Umodel for model extraction with it's psk format mesh extraction since fmodel exraction for model gives error from Pose mode in the game even with mix vertex weight transfer script.
+
 ## **Required Extraction Tools** 
 
 • [Umodel](https://drive.google.com/file/d/1VNeIShDeOyUuHZ13RQqZs7wzeuerL0j4/view?usp=drive_link)
