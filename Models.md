@@ -466,7 +466,7 @@ The result would be both mesh parts with the combined vertex weight assigned wil
 ### Mix Vertex Weight Transfer Script (by Lemi21)
 
 > [!NOTE]
-> This blender script is an improved version that's based on the mix weight transfer solution for the inverted bone bug and photo mode bug. The script deleted the deltoid instead of mixing it. 
+> This blender script is an improved version that's based on the mix weight transfer solution for the inverted bone bug and photo mode bug. The script deleted the `Ab-L-Deltoid` and `Ab-R-Deltoid` vertex weights instead of mixing it. The rest would be the same as before.
 
 ![image21](https://github.com/user-attachments/assets/a2227025-89c7-4256-b645-ef80368c2540)
 
