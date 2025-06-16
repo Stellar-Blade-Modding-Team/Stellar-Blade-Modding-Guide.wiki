@@ -45,9 +45,9 @@ Before we import the extracted .psk file in blender, you need to have PSK plugin
 ## Step 2: Mesh Import
 Once Import Setting is done you can start import your extracted asset into blender scene.
 
-> File> Import> Unreal model (.psk)
+> File> Import> Unreal PSK (.psk/.pskx)
 
-![Capture5](https://github.com/user-attachments/assets/c71cc28d-91dc-47c7-bd04-f73f42d9e2d6)
+![Capture5](https://github.com/user-attachments/assets/5ecf4a33-e4ab-4201-883f-977ec4e1b543)
 
 > (Outdated) Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
 
