@@ -30,7 +30,7 @@ Browse to the asset you looking for:
 
 ![Capture2](https://github.com/user-attachments/assets/65e6b3b6-b8f7-458a-8c45-276164022455)
 
-Follow the setting in the image:
+You can change export folder in your favor on your disk. Follow the setting in the image:
 
 ![Capture3](https://github.com/user-attachments/assets/7d6d569d-e1ec-4cce-873b-cde0e8f79cda)
 
