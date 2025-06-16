@@ -8,6 +8,8 @@
 
 • [UassetGUI](https://github.com/atenfyr/UAssetGUI)
 
+• [Umodel](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/umodel_stellar_blade_v4.zip)
+
 ## Model Import and Sculpting:
 
 • [Blender 4.0+](https://www.blender.org/download/)
