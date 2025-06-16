@@ -463,7 +463,7 @@ The result would be both mesh parts with the combined vertex weight assigned wil
 ![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
 
 
-### Method 1.2 : Mix Vertex Weight Transfer Script (by Lemi21)
+### Mix Vertex Weight Transfer Script (by Lemi21)
 
 ![image21](https://github.com/user-attachments/assets/a2227025-89c7-4256-b645-ef80368c2540)
 
