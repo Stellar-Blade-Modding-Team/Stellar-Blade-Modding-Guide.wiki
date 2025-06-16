@@ -36,15 +36,15 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 ### OPTION 1 - Use for MIs which have static flags:
 
-1) Create a Material (not an MI), and name it with the same name as the original game MI whose properties you want to inherit. We will call it MI_Source , but its name and directory must exactly match the original game MI whose properties you want.
+1) Create a Material (not an MI), and name it with the same name as the original game MI whose properties you want to inherit. We will call it `MI_Source` , but its name and directory must exactly match the original game MI whose properties you want.
 
 2) Right-click on the MI_Source material, and select scripted actions->Import MI JSON 2 MM and select your MI JSON.
 
-3) Create an instance of MI_Source and give it the name of the MI you want to replace, which I will call MI_Target. If you are not modding a mesh, then the MI_Target name and directory must exactly match the original game MI pointed to by the mesh, but if that's already the MI you used in step (1) as MI_Source, then you need to change the name of the target MI and mod the mesh to point to your new target MI.
+3) Create an instance of `MI_Source` and give it the name of the MI you want to replace, which I will call `MI_Target`. If you are not modding a mesh, then the `MI_Target` name and directory must exactly match the original game MI pointed to by the mesh, but if that's already the MI you used in step (1) as `MI_Source`, then you need to change the name of the target MI and mod the mesh to point to your new target MI.
 
 4) Right-click on MI_Target, select scripted actions->Import JSON 2 MI and select your MI JSON.
 
-5) Only include MI_Target in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (e.g., MI_Source) in your chunk.
+5) Only include `MI_Target` in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (e.g., `MI_Source`) in your chunk.
 
 ### OPTION 2 - It should work without modifying any meshes, but may have issues if the MI has static flags:
 
@@ -65,9 +65,9 @@ The dummy material hooks up all the parameters in the instance as nodes which fe
 ![Screenshot_1619](https://github.com/user-attachments/assets/414a33da-b019-4655-a7f6-ccf9f189045a)
 
 > [!NOTE]
-> It's a dummy material created by Scripted Actions->Import MI JSON 2 MM and selecting  MI_CH_P_EVE_09_Suit.json .  
+> It's a dummy material created by Scripted Actions->Import MI JSON 2 MM and selecting  `MI_CH_P_EVE_09_Suit.json` .  
 
-Since it's a dummy, If you include it in your mod's chunk, it will crash the game.  But now, you can create an instance from it (e.g., an MI) called MI_CH_P_EVE_09_Suit and now run scripted actions->Import JSON 2 MI> again selecting MI_CH_P_EVE_09_Suit.json, which will populate all those parameters with specific textures etc. You can now modify that MI and point it to your own custom textures and include the MI in your chunk.
+Since it's a dummy, If you include it in your mod's chunk, it will crash the game.  But now, you can create an instance from it (e.g., an MI) called `MI_CH_P_EVE_09_Suit` and now run scripted actions->Import JSON 2 MI> again selecting `MI_CH_P_EVE_09_Suit.json`, which will populate all those parameters with specific textures etc. You can now modify that MI and point it to your own custom textures and include the MI in your chunk.
 
 You can also replace an MI with your own custom MI which points to a different parent (e.g., a different dummy MM) having different properties. For example, if you have an MI for an opaque material and you want to make it semi-sheer. You can find a sheer material and corresponding MI, create a dummy MM and MI from it, and use that sheer MI instead of the original opaque one, pointing it to whatever textures you want.
 
