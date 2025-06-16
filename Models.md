@@ -429,10 +429,12 @@ However, we are still looking for better solution on this bug. Stay tuned.
 
 ## Photomode bug with model explosion & solution: 
 
+During mode reimport from blender, game asset will lose its negative scale value for bones and causing the game lose it's direction with wrong valued bones during animation which leads to what you see in the scene below.
+
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
 ### Method 1 : Vertex weight mix transfer (found by Insider)
-Since the bone assigned with its vertex weight group, the first solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
+Since the bone assigned with its vertex weight group, the solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
 
 In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
 
