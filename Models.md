@@ -474,8 +474,7 @@ To be sure if the script worked, just check the  `Ab-L-Breast` vertex group and 
 
 ![E183BA17-AB8D-4FAF-927F-81E6A3A38CF1](https://github.com/user-attachments/assets/6ec98587-1147-4ed9-9aaa-41b52369b7b7)
 
-> [!WARNING]
-> Make sure not to use the animBP from Invert bone fix if you are using this method or it will not work.
+
 
 
 
