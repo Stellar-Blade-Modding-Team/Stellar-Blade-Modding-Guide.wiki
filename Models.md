@@ -59,7 +59,7 @@ Once model is imported in your blender scene, you will see the object carries th
 
 ![CaptureaC](https://github.com/user-attachments/assets/42c5bfa0-7f0d-4a41-9c9e-cd70a09f9a92)
 
-> *example CH_P_EVE_09_LOD0_Skeleton > Armature
+> *example CH_P_EVE_09_LOD0> Armature
 
 > [!TIP]
 > You can make any edits on the imported model in blender. However for the purpose of verifying if your model is successfully imported in game, we suggest  you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform on your model.
