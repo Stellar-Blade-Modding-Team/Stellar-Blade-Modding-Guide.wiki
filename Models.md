@@ -19,7 +19,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 # Importing to Blender
 > [!NOTE]
-> Keep in mind that `.psk` format still works but we will be mainly using `.uemodel` format as example for this guide.
+> Keep in mind that `.psk` format from Umodel works with some known bugs instead of Fmodels extracted asset so we will be mainly using `.psk` format as example for this guide.
 
 ## Required plugins
 [Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)
@@ -29,12 +29,12 @@ For previewing, simply double click on the uasset that's for the model inside th
 ## Step 1: Import Setting
 Launch Blender. Remove object, camera and light from the default scene.
 
-Before we import the extracted uemodel file in blender, you need to have ueformat plugin installed and finish import settings down below.
+Before we import the extracted .psk file in blender, you need to have PSK plugin installed and finish import settings down below.
 
 > [!TIP]
-> If your blender scene doesn't show a drop-addon lists, click the `<` button which sits on the bordline in-between the object menu and main scene window.
+> (Outdated)If your blender scene doesn't show a drop-addon lists, click the `<` button which sits on the bordline in-between the object menu and main scene window.
 
-> Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
+> (Outdated)Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
 
 > On the right side click in Scene> Units> change Unit scale from 1 to 0.01
 
@@ -43,11 +43,11 @@ Before we import the extracted uemodel file in blender, you need to have ueforma
 ## Step 2: Mesh Import
 Once Import Setting is done you can start import your extracted asset into blender scene.
 
-> File> Import> Unreal model (.uemodel)
+> File> Import> Unreal model (.psk)
 
 ![Capture5](https://github.com/user-attachments/assets/c71cc28d-91dc-47c7-bd04-f73f42d9e2d6)
 
-Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
+> (Outdated)Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
 
 Click `Import Model`.
 
