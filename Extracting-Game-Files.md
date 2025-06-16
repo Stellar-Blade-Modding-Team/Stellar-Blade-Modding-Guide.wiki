@@ -78,7 +78,7 @@ If you want to extract any contents you looking for:
 
 > Click Save folder's packages textures / Save folder's packages models 
 
-> Click Save folder's packages properties(.json) for material.uasset
+> Click Save folder's packages properties (.json) for material.uasset
 
 Go back to step 3 and find where your extracted file are located.
 
