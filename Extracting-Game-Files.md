@@ -7,7 +7,7 @@
 
 ### **Step 1: Umodel Setting**
 > [!WARNING]
-> Make sure you have the mod removed from ~mods folder before you launchUmodel or it will extract your installed mod asset instead of the games.
+> Make sure you have any mods removed from ~mods folder before you launch Umodel or it will extract your installed mod asset instead of the games.
 
 Launch Umodel:
 
