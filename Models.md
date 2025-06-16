@@ -465,9 +465,12 @@ The result would be both mesh parts with the combined vertex weight assigned wil
 
 ### Mix Vertex Weight Transfer Script (by Lemi21)
 
+> [!NOTE]
+> This blender script is an improved version that's based on the mix weight transfer solution for the inverted bone bug and photo mode bug. The script deleted the deltoid instead of mixing it. 
+
 ![image21](https://github.com/user-attachments/assets/a2227025-89c7-4256-b645-ef80368c2540)
 
-This blender script is an improved version that's based on the mix weight transfer solution for the inverted bone bug and photo mode bug. The script deleted the deltoid instead of mixing it. The deformation on shoulder looks better. You can check the difference from the image below.
+You can check the difference from the image below. The deformation on shoulder looks better. 
 
 ![6F191204-8236-4B84-935E-09685B1E0AF42](https://github.com/user-attachments/assets/c645179a-3d63-4a21-9792-2301206fbe9f)
 
