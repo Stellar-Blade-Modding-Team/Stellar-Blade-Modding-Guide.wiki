@@ -214,39 +214,12 @@ Click `Save All` once done.
 > [!NOTE]
 > For stellar blade eve's body models, no matter you export the asset as in `.uemodel` or `.psk` format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
 
-There are two methods that's been found by our community which would solve this problem.
+There's a method that's been found by our community which would solve this problem.
 
-### Method 1 : Vertex weight mix transfer (found by Insider)
-Since the bone assigned with its vertex weight group, the first solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
+### Method 1: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
 
-In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
-
-Transfer the problematic Weight A into a close Weight B that doesn't deform that much and that is also close to it, then clear Weight A entirely. The following weights can be mixed with no visible issues.
-
-`Ab-R-Breast` > `Ab-L-Breast`
-
-`Ab-L-BrochiUp` > `Ab-L-UpperArm-Tw1`
-
-`Ab-R-BrochiUp` > `Ab-R-UpperArm-Tw1`
-
-`Ab-L-Deltoid` > `Ab-L-Trape1`
-
-`Ab-R-Deltoid` > `Ab-R-Trape1`
-
-Use vertex weight mix modifier to combine the two vertex groups.
-
-> click on the model in blender scene> find modifiers tag and click> add vertex weight mix modifier
-
-![image11111](https://github.com/user-attachments/assets/74349c0b-bd37-4f18-8340-2d51ecf35072)
-
-After combining you can remove the previous vertex group that was assigned to the issued bone.
-
-The result would be both mesh parts with the combined vertex weight assigned will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by `Ab-L-Breast` Bone in the game.
-
-![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
-
-
-### Method 2: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
+> [!NOTE]
+> This method only works for fixing model deformation during gameplay and pause menu. It doesn't fix model explosion bug in Photo mode.
 
 > [!NOTE]
 > Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
@@ -458,9 +431,43 @@ However, we are still looking for better solution on this bug. Stay tuned.
 
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
-### Method 1: Mix Vertex Weight Transfer Script (found by Lemi21)
+### Method 1 : Vertex weight mix transfer (found by Insider)
+Since the bone assigned with its vertex weight group, the first solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
 
-This is somehow closed to the mix weight transfer solution for the inverted bone bugs. We basically need to mix vertex weight from some troubled bones to prevent the model behave wrongly in photo mode since the game decide to do it with reimported skeleton mesh. 
+In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
+
+Transfer the problematic Weight A into a close Weight B that doesn't deform that much and that is also close to it, then clear Weight A entirely. The following weights can be mixed with no visible issues.
+
+`Ab-R-Breast` > `Ab-L-Breast`
+
+`Ab-L-BrochiUp` > `Ab-L-UpperArm-Tw1`
+
+`Ab-R-BrochiUp` > `Ab-R-UpperArm-Tw1`
+
+`Ab-L-Deltoid` > `Ab-L-Trape1`
+
+`Ab-R-Deltoid` > `Ab-R-Trape1`
+
+Use vertex weight mix modifier to combine the two vertex groups.
+
+> click on the model in blender scene> find modifiers tag and click> add vertex weight mix modifier
+
+![image11111](https://github.com/user-attachments/assets/74349c0b-bd37-4f18-8340-2d51ecf35072)
+
+After combining you can remove the previous vertex group that was assigned to the issued bone.
+
+The result would be both mesh parts with the combined vertex weight assigned will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by `Ab-L-Breast` Bone in the game.
+
+![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
+
+
+### Method 1.2 : Mix Vertex Weight Transfer Script (found by Lemi21)
+
+![image21](https://github.com/user-attachments/assets/a2227025-89c7-4256-b645-ef80368c2540)
+
+This blender script is an improved version that's based on the mix weight transfer solution for the inverted bone bugs. The script deleted the deltoid instead of mixing it. The deformation on shoulder looks better. You can check the difference from the image below.
+
+![6F191204-8236-4B84-935E-09685B1E0AF42](https://github.com/user-attachments/assets/c645179a-3d63-4a21-9792-2301206fbe9f)
 
 Download the Script from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/Mix_Vertex_Weight_Transfer_Script.txt) and copy the text from it :
 
