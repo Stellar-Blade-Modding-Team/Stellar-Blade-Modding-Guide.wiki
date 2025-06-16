@@ -434,7 +434,7 @@ During mode reimport from blender, game asset will lose its negative scale value
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
 ### Method 1 : Vertex weight mix transfer (found by Insider)
-Since the bone assigned with its vertex weight group, the solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones.
+Since the bone assigned with its vertex weight group, the solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones. This method also fixed the known [Inverted bone bugs](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution)
 
 In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
 
@@ -466,7 +466,7 @@ The result would be both mesh parts with the combined vertex weight assigned wil
 ### Mix Vertex Weight Transfer Script (by Lemi21)
 
 > [!NOTE]
-> This blender script is an improved version that's based on the mix weight transfer solution for the inverted bone bug and photo mode bug. The script deleted the `Ab-L-Deltoid` and `Ab-R-Deltoid` vertex weights instead of mixing it. The rest would be the same as before.
+> This blender script is an improved version that's based on the mix weight transfer solution for the Inverted bone bug and Photo mode bug. The script deleted the `Ab-L-Deltoid` and `Ab-R-Deltoid` vertex weights instead of mixing it. The rest would be the same as before.
 
 ![image21](https://github.com/user-attachments/assets/a2227025-89c7-4256-b645-ef80368c2540)
 
