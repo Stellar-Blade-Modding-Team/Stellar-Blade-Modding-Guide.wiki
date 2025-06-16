@@ -38,7 +38,7 @@ Before we import the extracted .psk file in blender, you need to have PSK plugin
 
 > (Outdated) Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
 
-> On the right side click in Scene> Units> change Unit scale from 1 to 0.01
+> On the right side click in Scene> Units> change Unit scale from 1 to 0.001
 
 ![Capture23](https://github.com/user-attachments/assets/da14ccf7-4277-4230-a249-3835b6883e82)
 
