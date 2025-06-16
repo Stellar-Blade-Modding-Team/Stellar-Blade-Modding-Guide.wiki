@@ -55,11 +55,12 @@ Click `Import Model`.
 
 ## Step 3: Mesh Export
 
-Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature.
+Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature. Remove `0.01` from model's name.
 
-![CaptureaC](https://github.com/user-attachments/assets/42c5bfa0-7f0d-4a41-9c9e-cd70a09f9a92)
+![Capture1112](https://github.com/user-attachments/assets/53c1e2f6-389a-4fc4-8505-7dba5d815702)
 
-> *example CH_P_EVE_09_LOD0> Armature
+> *example CH_P_EVE_09_LOD0> Armature for Skeleton
+> *example CH_P_EVE_09_LOD0.001> CH_P_EVE_09_LOD0 for Model
 
 > [!TIP]
 > You can make any edits on the imported model in blender. However for the purpose of verifying if your model is successfully imported in game, we suggest  you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform on your model.
