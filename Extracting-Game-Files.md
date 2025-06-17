@@ -1,45 +1,6 @@
-> [!IMPORTANT]
-> We will mainly use Umodel for model extraction with it's `.psk` format, since the extracted models from it supports fixes for serval known bugs during import instead of models from Fmodel extraction that gives error in Photo Pose mode from the game even with some available solutions. 
-
-## **Required Extraction Tools** 
-
-• [Umodel](https://drive.google.com/file/d/1VNeIShDeOyUuHZ13RQqZs7wzeuerL0j4/view?usp=drive_link)
-
-### **Step 1: Umodel Setting**
-> [!WARNING]
-> Make sure you have any mods removed from ~mods folder before you launch Umodel or it will extract your installed mod asset instead of the games.
-
-Launch Umodel:
-
-![Capture](https://github.com/user-attachments/assets/ad616261-a75e-4807-a4ec-38c09ae9439e)
-
-
-Path to game files: `\Steam\steamapps\common\StellarBlade`
-
-Tog on `Override game detection`
-
-Engine: `Unreal Engine 4`  `Unreal Engine 4.26`
-
-Press `Ok`
-
-### **Step 1: Asset extraction**
-
-Browse to the asset you looking for:
-
-> Right click > Export folder content
-
-![Capture2](https://github.com/user-attachments/assets/65e6b3b6-b8f7-458a-8c45-276164022455)
-
-You can change export folder in your favor on your disk. Follow the setting in the image:
-
-![Capture3](https://github.com/user-attachments/assets/7d6d569d-e1ec-4cce-873b-cde0e8f79cda)
-
-Press `Ok`
-
-You should be able to find extracted asset in the folder you selected from the setting.
 
 > [!IMPORTANT]
-For other assets from the game files we recommend you to use Fmodel for extraction. Although it was not recommended for model extraction for modding Stellar Blade, we still need to extract model by it with `.uemodel` format to fix the neck seam bug that `.psk`(Umodel) model has.  We also use Fmodel for inpsecting asset details later on so definitely have it installed. 
+> We will mainly use Fmodel for model extraction with it's `.uemodel` format, since the extracted models from it supports fixes for serval known bugs during import instead of models from Umodel extraction that gives error with neck seams. We also use Fmodel for inpsecting asset details later on so definitely have it installed. 
 
 ## **Required Extraction Tools** 
 
@@ -126,3 +87,42 @@ Go back to step 3 and find where your extracted file are located.
 > Make sure your Fmodel is always updated to the latest version to avoid unknown errors.
 
 
+> [!IMPORTANT]
+You can still use Umodel for extraction. Although it was not recommended for model extraction for modding Stellar Blade, If you are using PSK, we still need to extract model by it with `.psk` format to fix the neck seam bug that `.psk`(Fmodel) model has.  
+
+## **Required Extraction Tools** 
+
+• [Umodel](https://drive.google.com/file/d/1VNeIShDeOyUuHZ13RQqZs7wzeuerL0j4/view?usp=drive_link)
+
+### **Step 1: Umodel Setting**
+> [!WARNING]
+> Make sure you have any mods removed from ~mods folder before you launch Umodel or it will extract your installed mod asset instead of the games.
+
+Launch Umodel:
+
+![Capture](https://github.com/user-attachments/assets/ad616261-a75e-4807-a4ec-38c09ae9439e)
+
+
+Path to game files: `\Steam\steamapps\common\StellarBlade`
+
+Tog on `Override game detection`
+
+Engine: `Unreal Engine 4`  `Unreal Engine 4.26`
+
+Press `Ok`
+
+### **Step 1: Asset extraction**
+
+Browse to the asset you looking for:
+
+> Right click > Export folder content
+
+![Capture2](https://github.com/user-attachments/assets/65e6b3b6-b8f7-458a-8c45-276164022455)
+
+You can change export folder in your favor on your disk. Follow the setting in the image:
+
+![Capture3](https://github.com/user-attachments/assets/7d6d569d-e1ec-4cce-873b-cde0e8f79cda)
+
+Press `Ok`
+
+You should be able to find extracted asset in the folder you selected from the setting.
