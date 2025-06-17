@@ -34,9 +34,9 @@ Launch Blender. Remove object, camera and light from the default scene.
 Before we import the extracted .psk file in blender, you need to have PSK plugin installed and finish import settings down below.
 
 > [!TIP]
-> (Outdated) If your blender scene doesn't show a drop-addon lists, click the `<` button which sits on the bordline in-between the object menu and main scene window.
+> (UEFormat) If your blender scene doesn't show a drop-addon lists, click the `<` button which sits on the bordline in-between the object menu and main scene window.
 
-> (Outdated) Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
+> (UEFormat) Find UEFormat tag in the dropped menu and click in > change the general scale from 0.01 to 1
 
 > On the right side click in Scene> Units> change Unit scale from 1 to 0.001
 
@@ -49,7 +49,7 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 ![Capture5](https://github.com/user-attachments/assets/5ecf4a33-e4ab-4201-883f-977ec4e1b543)
 
-> (Outdated) Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
+> (UEFormat) Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
 
 Click `Import Model`.
 
