@@ -555,7 +555,7 @@ What we going to do is very simple, we import both skeletons using UEFormat and 
 
 ### Step 1: Import setting
 
-Before you import any asset in the blender scene make sure `unit scale` set to `0.01 `
+Before you import any asset in the blender scene make sure `scene unit scale` set to `0.01 `
 
 PSK Importer with scale of `1`
 
