@@ -19,24 +19,28 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 # Importing to Blender
 > [!NOTE]
-> Keep in mind that `.psk` format from Umodel works with some known bugs instead of Fmodels extracted asset so we will be mainly using `.psk` format as example for this guide. However we still included instruction for UEFormat import since its required for neck seam fix later.
+> Keep in mind that `.uemodel` format from Fmodel works with some known bugs without neck seam instead of Umodels extracted asset so we will be mainly using `.uemodel` format as example for this guide. However we still included instruction for `.psk` import.
 
 ## Required plugins
 
-[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa) (Recommended to use for photo pose mode bug fix)
+[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender) (Recommended for model import)
 
-[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender) (Required it's skeleton for Skeleton position transfer for neck seam bug fix on PSK)
+[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa) (Require fix  with neck seam issue)
+
+
 
 
 ## Step 1: Import Setting
 Launch Blender. Remove object, camera and light from the default scene.
 
-Before we import the extracted `.psk`/`.uemodel` file in blender, you need to have PSK and UEFormat plugin installed and finish import settings down below.
+Before we import the extracted `.uemodel`/`.psk` file in blender, you need to have PSK and UEFormat plugin installed and finish import settings down below.
 
 > [!TIP]
 > (UEFormat) If your blender scene doesn't show a drop-addon lists, click the `<` button which sits on the bordline in-between the object menu and main scene window.
 
 > (UEFormat) Find UEFormat tag in the dropped menu and click in > change the general scale from `0.01` to `1`
+
+> (UEFormat) Untickle `Import socket` option in UEFormat tag
 
 > On the right side click in Scene> Units> change Unit scale from `1` to `0.01`
 
@@ -49,17 +53,13 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 > (UEFormat) Click `Import Model` in UEFormat Tag 
 
-![Capture5](https://github.com/user-attachments/assets/5ecf4a33-e4ab-4201-883f-977ec4e1b543)
-
 ![Capture](https://github.com/user-attachments/assets/85d9639b-d5fa-40e1-b5d5-2d39c5af8b88)
 
-
-
-> (PSK) Inside the new window the `Scale` should have been `1` by default.
+![Capture5](https://github.com/user-attachments/assets/5ecf4a33-e4ab-4201-883f-977ec4e1b543)
 
 > (UEFormat) Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
 
-
+> (PSK) Inside the new window the `Scale` should have been `1` by default.
 
 Click `Import`/`Import Model`.
 
@@ -69,12 +69,11 @@ Once model is imported in your blender scene, you will see the object carries th
 
 ![Capture1112](https://github.com/user-attachments/assets/53c1e2f6-389a-4fc4-8505-7dba5d815702)
 
+> *example CH_P_EVE_09_LOD0_Skeleton> Armature for Skeleton(UEFormat)
 
 > *example CH_P_EVE_09> Armature for Skeleton(PSK)
 
 > *example CH_P_EVE_09.001> CH_P_EVE_09 for Model(PSK)
-
-> *example CH_P_EVE_09_LOD0_Skeleton> Armature for Skeleton(UEFormat)
 
 > [!TIP]
 > You can make any edits on the imported model in blender. However for the purpose of verifying if your model is successfully imported in game, we suggest  you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform on your model.
