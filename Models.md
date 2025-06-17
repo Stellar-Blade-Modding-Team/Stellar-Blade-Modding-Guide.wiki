@@ -50,6 +50,7 @@ Once Import Setting is done you can start import your extracted asset into blend
 ![Capture5](https://github.com/user-attachments/assets/5ecf4a33-e4ab-4201-883f-977ec4e1b543)
 
 > (UEFormat) Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
+
 > (PSK) Inside the new window the `Scale` should have been `1` by default.
 Click `Import Model`.
 
