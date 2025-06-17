@@ -18,7 +18,7 @@
 
 • [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
-• [Blender fbx exporter(Stellar Blade)](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/io_scene_fbx(Stellar_Blade).zip) (works for stellar blade for fixing Photo mode and inverted bone bug)
+• [Blender fbx exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (works for stellar blade for fixing Photo mode and inverted bone bug)
 
 ## Mod Packaging and UE related:
 
