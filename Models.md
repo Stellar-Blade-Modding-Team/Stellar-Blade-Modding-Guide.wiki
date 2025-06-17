@@ -61,7 +61,7 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 
 
-Click `Import Model`.
+Click `Import`/`Import Model`.
 
 ## Step 3: Mesh Export
 
