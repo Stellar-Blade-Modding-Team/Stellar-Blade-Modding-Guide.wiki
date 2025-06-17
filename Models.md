@@ -564,7 +564,7 @@ First of all make sure you extracted both `.psk` from Umodel and `.uemodel` from
 
 ![1](https://github.com/user-attachments/assets/d4617e37-6ae4-4e59-a9d6-0a5241eec169)
 
-What we going to do is very simple, we import both skeletons using UEFormat and PSK Import, After importing, make sure they're both same scale, then we going to use a custom script, to copy the position of the bones from the `.ueodel` to the `.psk` armature/skeleton bone positions.
+What we going to do is very simple, we import both skeletons using UEFormat and PSK Import, After importing, make sure they're both same scale, then we going to use a custom script, to copy and transfer the position of the bones from the `.ueodel` to the `.psk` armature/skeleton bone positions.
 
 ### Step 1: Import setting
 
