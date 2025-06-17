@@ -51,6 +51,10 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 ![Capture5](https://github.com/user-attachments/assets/5ecf4a33-e4ab-4201-883f-977ec4e1b543)
 
+![Capture](https://github.com/user-attachments/assets/85d9639b-d5fa-40e1-b5d5-2d39c5af8b88)
+
+
+
 > (PSK) Inside the new window the `Scale` should have been `1` by default.
 
 > (UEFormat) Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
@@ -64,6 +68,7 @@ Click `Import Model`.
 Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature. Remove `0.01` from model's name.
 
 ![Capture1112](https://github.com/user-attachments/assets/53c1e2f6-389a-4fc4-8505-7dba5d815702)
+
 
 > *example CH_P_EVE_09> Armature for Skeleton(PSK)
 
