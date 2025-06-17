@@ -33,7 +33,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 ## Step 1: Import Setting
 Launch Blender. Remove object, camera and light from the default scene.
 
-Before we import the extracted `.uemodel`/`.psk` file in blender, you need to have PSK and UEFormat plugin installed and finish import settings down below.
+Before we import the extracted `.uemodel`/`.psk` file in blender, you need to have  UEFormat and PSK plugin installed and finish import settings down below.
 
 > [!TIP]
 > (UEFormat) If your blender scene doesn't show a drop-addon lists, click the `<` button which sits on the bordline in-between the object menu and main scene window.
