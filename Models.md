@@ -553,7 +553,17 @@ First of all make sure you extracted both `.psk` from Umodel and `.uemodel` from
 
 What we going to do is very simple, we import both skeletons using UEModel, and PSK Import, After importing, make sure they're both same scale, then we going to use a custom script, to copy the position of the bones from the UEModel to the PSK armature/skeleton bone positions.
 
+### Step 1: Import setting
+
+Before you import any asset in the blender scene make sure `unit scale` set to `0.01 `
+
+PSK Importer with scale of `1`
+
+UEFormat scale with scale of `1`
+
 ![4](https://github.com/user-attachments/assets/f1fc3428-de5c-465a-90fd-6e3a7d87d60e)
+
+Step 2: Align two armatures and run Skeleton Position Transfer Script
 
 With both Skeletons/Armature aligned, we going to use the script to copy the position from Skeleton A to B.
 
