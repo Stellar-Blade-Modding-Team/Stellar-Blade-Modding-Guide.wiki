@@ -19,7 +19,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 # Importing to Blender
 > [!NOTE]
-> Keep in mind that `.psk` format from Umodel works with some known bugs instead of Fmodels extracted asset so we will be mainly using `.psk` format as example for this guide.
+> Keep in mind that `.psk` format from Umodel works with some known bugs instead of Fmodels extracted asset so we will be mainly using `.psk` format as example for this guide. However we still included instruction for UEFormat import since its required for neck seam fix later.
 
 ## Required plugins
 
@@ -31,7 +31,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 ## Step 1: Import Setting
 Launch Blender. Remove object, camera and light from the default scene.
 
-Before we import the extracted .psk file in blender, you need to have PSK plugin installed and finish import settings down below.
+Before we import the extracted `.psk`/`.uemodel` file in blender, you need to have PSK and UEFormat plugin installed and finish import settings down below.
 
 > [!TIP]
 > (UEFormat) If your blender scene doesn't show a drop-addon lists, click the `<` button which sits on the bordline in-between the object menu and main scene window.
@@ -45,7 +45,9 @@ Before we import the extracted .psk file in blender, you need to have PSK plugin
 ## Step 2: Mesh Import
 Once Import Setting is done you can start import your extracted asset into blender scene.
 
-> File> Import> Unreal PSK (.psk/.pskx)
+> (PSK) File> Import> Unreal PSK (.psk/.pskx) 
+
+> (UEFormat) Click `Import Model` in UEFormat Tag 
 
 ![Capture5](https://github.com/user-attachments/assets/5ecf4a33-e4ab-4201-883f-977ec4e1b543)
 
