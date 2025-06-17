@@ -63,6 +63,20 @@ Once Import Setting is done you can start import your extracted asset into blend
 
 Click `Import`/`Import Model`.
 
+> [!TIP]
+> You can save your preset so the setting will always be applied when you launch your blender file. 
+
+Open new blender project:
+
+> Set units to 0.01
+
+> Import > Ueformat > Set scale to 1.00 > Cancel import
+
+> Files> Default> Save Startup File
+
+![image](https://github.com/user-attachments/assets/c330b228-68a7-4599-8240-99bcf98610b4)
+
+
 ## Step 3: Mesh Export
 
 Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature. Remove `0.01` from model's name if it's there.
