@@ -85,7 +85,7 @@ Once your finished mesh editing, It's time to export.
 
 > [!WARNING]
 > In export setting: 
-Disable `add leaf bones` in Armature section and change other settings as the image shows.
+Disable `Add leaf bones` in Armature section and change other settings as the image shows.
 
 ![Capture](https://github.com/user-attachments/assets/cd1b05aa-8a1a-44c8-9c7d-5ed3eb4a40bb)
 ![Capture2](https://github.com/user-attachments/assets/b1108947-0265-4685-9124-d2e6e817e895)
