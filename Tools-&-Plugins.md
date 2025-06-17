@@ -18,6 +18,8 @@
 
 • [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
+• [Blender fbx exporter(Stellar Blade)](https://drive.google.com/file/d/1MSmlZXW_Poj64OPjtZ0F_23a9tRM4V4X/view?usp=drive_link) (works for stellar blade for fixing Photo mode and inverted bone bug)
+
 ## Mod Packaging and UE related:
 
 • [Visual Studio Installer](https://visualstudio.microsoft.com/downloads/) (must to be installed with its component or unavailable to package in UE)
