@@ -65,7 +65,7 @@ Click `Import`/`Import Model`.
 
 ## Step 3: Mesh Export
 
-Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature. Remove `0.01` from model's name.
+Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature. Remove `0.01` from model's name if it's there.
 
 ![Capture1112](https://github.com/user-attachments/assets/53c1e2f6-389a-4fc4-8505-7dba5d815702)
 
