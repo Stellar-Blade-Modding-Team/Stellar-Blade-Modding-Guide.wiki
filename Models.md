@@ -23,9 +23,9 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 ## Required plugins
 
-[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa) (Recommended for model extraction)
+[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa) (Recommended to use for Photo mod bug fix)
 
-[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender) (Required for Skeleton position transfer for neck seam fix)
+[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender) (Required it's skeleton for Skeleton position transfer for neck seam fix)
 
 
 ## Step 1: Import Setting
