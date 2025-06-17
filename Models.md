@@ -571,15 +571,15 @@ Object Mode:
 
 > First select .uemodel Skeleton 
 
-> Hold Shift and select .psk Skeleton
+> Hold Ctrl and select .psk Skeleton
 
 > Open new Text Editor and past script in there then click Run button
 
-
-
-
-
 ![3](https://github.com/user-attachments/assets/22ffa47f-7ab5-4487-81db-11670b2a4c56)
+
+Video version down below: 
+
+https://github.com/user-attachments/assets/8064e4c0-81d1-48f9-b82c-b8cc9e22ffbb
 
 Download the script from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/Skeleton_Position_Transfer_Script.txt).
 
