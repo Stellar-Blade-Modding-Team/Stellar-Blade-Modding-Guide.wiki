@@ -569,11 +569,11 @@ With both Skeletons/Armature aligned, we going to use the script to copy the pos
 
 Object Mode:
 
-> First select UEFormat Skeleton 
+> First select .uemodel Skeleton 
 
-> Hold Shift and select PSK Skeleton
+> Hold Shift and select .psk Skeleton
 
-> Open new Text Editor and past script in there then click Run buttom
+> Open new Text Editor and past script in there then click Run button
 
 
 
