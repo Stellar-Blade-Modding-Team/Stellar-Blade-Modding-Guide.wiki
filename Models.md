@@ -52,6 +52,7 @@ Once Import Setting is done you can start import your extracted asset into blend
 > (UEFormat) Inside the new window the `General Scale` should have been `1` if you done everything correct in the previous step.
 
 > (PSK) Inside the new window the `Scale` should have been `1` by default.
+
 Click `Import Model`.
 
 ## Step 3: Mesh Export
@@ -60,9 +61,11 @@ Once model is imported in your blender scene, you will see the object carries th
 
 ![Capture1112](https://github.com/user-attachments/assets/53c1e2f6-389a-4fc4-8505-7dba5d815702)
 
-> *example CH_P_EVE_09_LOD0> Armature for Skeleton
+> *example CH_P_EVE_09_LOD0> Armature for Skeleton(PSK)
 
-> *example CH_P_EVE_09_LOD0.001> CH_P_EVE_09_LOD0 for Model
+> *example CH_P_EVE_09_LOD0.001> CH_P_EVE_09_LOD0 for Model(PSK)
+
+> *example CH_P_EVE_09_LOD0_Skeleton> Armature for Skeleton(UEFormat)
 
 > [!TIP]
 > You can make any edits on the imported model in blender. However for the purpose of verifying if your model is successfully imported in game, we suggest  you to make some obvious changes on the mesh such as removing vertices on capes, gloves or any parts of the model, or use sculpt brush to make a drastic deform on your model.
