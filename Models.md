@@ -70,7 +70,7 @@ Open new blender project:
 
 > Set units to 0.01
 
-> Import > Ueformat > Set scale to 1.00 > Cancel import
+> Import > UEFormat > Set scale to 1.00 > Cancel import
 
 > Files> Default> Save Startup File
 
