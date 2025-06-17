@@ -40,11 +40,11 @@ Before we import the extracted `.uemodel`/`.psk` file in blender, you need to ha
 
 > (UEFormat) Find UEFormat tag in the dropped menu and click in > change the general scale from `0.01` to `1`
 
-> (UEFormat) Untickle `Import socket` option in UEFormat tag
+> (UEFormat) Untickle `Import Sockets` option in UEFormat tag
 
 > On the right side click in Scene> Units> change Unit scale from `1` to `0.01`
 
-![Capture23](https://github.com/user-attachments/assets/da14ccf7-4277-4230-a249-3835b6883e82)
+![451267215-da14ccf7-4277-4230-a249-3835b6883e8222](https://github.com/user-attachments/assets/a7cba55c-e0b7-4e0f-85dd-273a71b7da4b)
 
 ## Step 2: Mesh Import
 Once Import Setting is done you can start import your extracted asset into blender scene.
