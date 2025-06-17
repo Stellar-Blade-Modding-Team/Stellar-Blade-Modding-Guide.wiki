@@ -39,7 +39,7 @@ Press `Ok`
 You should be able to find extracted asset in the folder you selected from the setting.
 
 > [!IMPORTANT]
-For other assets from the game files we recommend you to use Fmodel for extraction. Although it was not recommended for model extraction for modding Stellar Blade, we still use Fmodel for inpsecting asset details later on so definitely have it installed. 
+For other assets from the game files we recommend you to use Fmodel for extraction. Although it was not recommended for model extraction for modding Stellar Blade, we still need to extract model by it with `.uemodel` format to fix the neck seam bug that `.psk`(Umodel) model has.  We also use Fmodel for inpsecting asset details later on so definitely have it installed. 
 
 ## **Required Extraction Tools** 
 
