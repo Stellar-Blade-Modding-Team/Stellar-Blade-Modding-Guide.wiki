@@ -88,7 +88,7 @@ Go back to step 3 and find where your extracted file are located.
 
 
 > [!IMPORTANT]
-You can still use Umodel for extraction. Although it was not recommended for model extraction for modding Stellar Blade, If you are using PSK, we still need to extract model by it with `.psk` format to fix the neck seam bug that `.psk`(Fmodel) model has.  
+You can still use Umodel for extraction. Although it was not recommended for model extraction for modding Stellar Blade, If you are using PSK this app is recommended.
 
 ## **Required Extraction Tools** 
 
