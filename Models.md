@@ -567,6 +567,18 @@ UEFormat scale with scale of `1`
 
 With both Skeletons/Armature aligned, we going to use the script to copy the position from Skeleton A to B.
 
+Object Mode:
+
+> First select UEFormat Skeleton 
+
+> Hold Shift and select PSK Skeleton
+
+> Open new Text Editor and past script in there then click Run buttom
+
+
+
+
+
 ![3](https://github.com/user-attachments/assets/22ffa47f-7ab5-4487-81db-11670b2a4c56)
 
 Download the script from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/Skeleton_Position_Transfer_Script.txt).
