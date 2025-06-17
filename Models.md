@@ -578,7 +578,7 @@ UEFormat scale with scale of `1`
 
 ### Step 2: Align two Skeletons and run Skeleton Position Transfer Script
 
-With both Skeletons/Armature aligned, we going to use the script to copy the position from Skeleton A to B.
+With both Skeletons/Armature aligned by correct import setting, we going to use the script to copy the position from Skeleton A to B.
 
 Object Mode:
 
