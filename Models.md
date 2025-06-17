@@ -563,7 +563,7 @@ UEFormat scale with scale of `1`
 
 ![4](https://github.com/user-attachments/assets/f1fc3428-de5c-465a-90fd-6e3a7d87d60e)
 
-Step 2: Align two armatures and run Skeleton Position Transfer Script
+### Step 2: Align two armatures and run Skeleton Position Transfer Script
 
 With both Skeletons/Armature aligned, we going to use the script to copy the position from Skeleton A to B.
 
