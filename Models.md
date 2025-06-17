@@ -587,7 +587,7 @@ For reference, here's the same bone from both armature, very small difference in
 
 ![Capture22](https://github.com/user-attachments/assets/4662a5ad-57cd-4c2a-a9a7-b7c2b4aa82ff)
 
-Once done you can remove Uemodel armature.
+Once done you can remove `.uemodel` armature.
 
 
 
