@@ -1,6 +1,6 @@
 
 > [!IMPORTANT]
-> We will mainly use Fmodel for model extraction with it's `.uemodel` format, since the extracted models from it supports fixes for serval known bugs during import instead of models from Umodel extraction that gives error with neck seams. We also use Fmodel for inpsecting asset details later on so definitely have it installed. 
+> We will mainly use Fmodel for model extraction with it's `.uemodel` format, since the extracted models from it supports fixes for serval known bugs during import while Umodel extraction gives error with neck seams. We also use Fmodel for inpsecting asset details later on so definitely have it installed. 
 
 ## **Required Extraction Tools** 
 
