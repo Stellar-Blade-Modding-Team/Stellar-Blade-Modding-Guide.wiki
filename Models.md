@@ -22,7 +22,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 > Keep in mind that `.uemodel` format from Fmodel works with some known bugs without neck seam because it's correct bone position upon export. So we will be mainly using `.uemodel` format as example for this guide. However we still included instruction for `.psk` import.
 
 > [!NOTE]
-> Use Blender FBX Exporter Fixes and tog on this option (image below) to export fbx for Stellar Blade. This exporter will fix inverted bone bug upon export. Tog off the option if you want the setting back to default exporter.
+> Use Blender FBX Exporter Fixes and tog on `Inverted Bone Fix` option to export fbx for Stellar Blade. This exporter will fix inverted bone bug upon export. Tog off the option if you want the setting back to default exporter.
 
 ![image](https://github.com/user-attachments/assets/e18d38b2-3cf4-4721-bd5a-41329023161a)
 
