@@ -183,11 +183,11 @@ If the area of mesh has semi weight( green) and your brush has 0 strength, when 
 > [!TIP]
 > If your target model has physic part like ties, ribbon and cloth physics that doesn't fit your custom model upon weight transfer, you can simply remove those vertex weights in Data> Vertex Group on your custom model.
 
-Stellar Blade uses total 8 for weight limits. It means each vertices of your model can have max 8 vertex weights instead of 4.
+Stellar Blade uses total `8` for weight limits. It means each vertices of your model can have max `8` vertex weights instead of `4`.
 
-Limit total defaults is 4 in blender, set it to 8 for all groups after weight transfer.
+Limit total defaults is `4` in blender, set it to `8` for all groups after weight transfer.
 
-At last you want to Smooth weights for all groups.
+At last you want to `Smooth` weights for `All Groups`.
 
 > Select model> Go Weight Paint Mode> Weights> Limit Weights> Set 8 in Limit bar
 
