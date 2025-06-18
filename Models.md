@@ -92,7 +92,7 @@ Once model is imported in your blender scene, you will see the object carries th
 
 > *example CH_P_EVE_09_LOD0 for Model(UEFormat)
 
-![Capture3333](https://github.com/user-attachments/assets/bcad6b1d-a5a9-4fbd-bc6d-544bba1ce6a2)
+![Capture3333](https://github.com/user-attachments/assets/2f57fa8b-064b-4e5a-8ff4-3183ea9dce74)
 
 > *example CH_P_EVE_09> Armature for Skeleton(PSK)
 
