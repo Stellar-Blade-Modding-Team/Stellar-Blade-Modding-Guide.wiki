@@ -20,7 +20,7 @@
 
 • [Blender FBX Exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) ( built for stellar blade by Lemi for fixing Photo mode and inverted bone bug.) 
 
-• [Blender FBX Exporter(Stellar Blade) Forked version](https://github.com/Njaecha/Blender_SB_FBX_Fixes) (forked version by Njaecha which fixed some issues. It has now been merged with Lemi's branch)
+• [Blender FBX Exporter(Stellar Blade) Forked version](https://github.com/Njaecha/Blender_SB_FBX_Fixes) (forked version by Njaecha. It has now been merged with Lemi's branch)
 
 ## Mod Packaging and UE related:
 
