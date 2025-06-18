@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > Textures plays a big role for in game meshes. It can be from any custom models or some edits with the game texture you try to import back to Stellar Blade. It's also for in game UI mods since a lot UI and background papers are basically textures. We will cover details of how to covert and import it to UE with information of each texture types.
 
-Gratefully appreciate supports by Modder **Minervha** for providing useful information on textures.
+Gratefully appreciate supports by Modder **Minervha** for providing useful information and source document on textures import settings.
 
 > [!TIP]
 > You can also check out our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Texture Mod video tutorial](https://www.youtube.com/watch?v=luQeGkxQdj4) for texture import.
