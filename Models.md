@@ -22,7 +22,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 > Keep in mind that `.uemodel` format from Fmodel works with some known bugs without neck seam instead of Umodels extracted asset so we will be mainly using `.uemodel` format as example for this guide. However we still included instruction for `.psk` import.
 
 > [!NOTE]
-> Use Blender FBX exporter Fix and tog on this option to export fbx for Stellar Blade. This exporter will fix inverted bone bug upon export.
+> Use Blender FBX Exporter Fixes and tog on this option to export fbx for Stellar Blade. This exporter will fix inverted bone bug upon export.
 
 ![image](https://github.com/user-attachments/assets/e18d38b2-3cf4-4721-bd5a-41329023161a)
 
@@ -34,7 +34,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa) (Require fix with neck seam issue)
 
-[Blender FBX exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (Recommended for fixing inverted bone bug upon export)
+[Blender FBX Exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (Recommended for fixing inverted bone bug upon export)
 
 
 ## Step 1: Import Setting
