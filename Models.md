@@ -30,11 +30,11 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 ## Required plugins
 
-[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender) (Recommended for model import)
+[Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender) (Recommended for correct bone position with model import)
 
-[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa) (Require fix  with neck seam issue)
+[Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa) (Require fix with neck seam issue)
 
-[Blender FBX exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes)
+[Blender FBX exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (Recommended for fixing inverted bone bug upon export)
 
 
 ## Step 1: Import Setting
