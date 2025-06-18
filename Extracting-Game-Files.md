@@ -53,6 +53,15 @@ Mesh Format: Recommended to use `.uemodel` as extracted format.
 
 Texture format: `TGA`
 
+> [!WARNING]
+> If you select `.psk ` for Mesh Format, you need to select `Don't export Bone Sockets`.
+
+![Capture2](https://github.com/user-attachments/assets/41c6d787-aa18-450c-aef2-3e144776072b)
+
+
+
+
+
 > [!NOTE]
 > If this is your first time launching the app then click ok on the setting menu. Your app should require a restart. If nothing happens it means your fmodel is updated and new setting is applied.
 
