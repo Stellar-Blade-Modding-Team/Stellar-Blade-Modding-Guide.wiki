@@ -153,7 +153,7 @@ https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 ![Capture555](https://github.com/user-attachments/assets/29d51a5f-b52e-44c5-bde3-ed1291431c4a)
 
 > [!WARNING]
-> Make sure to change other Export setting as well by following [Step 6](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Import-Guide#step-6-exporting-custom-model)
+> Make sure to change other Export setting as well by following [Step 7](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Import-Guide#step-7-exporting-custom-model)
 
 ### Step 5: Fixing Weights for Custom Model
 
@@ -233,7 +233,7 @@ If your mod requires more textures than the target model supports, consider merg
 > [!NOTE]
 > Alternatively with custom material you can break this rule but we can cover that later.
 
-### Step 6: Exporting custom model
+### Step 7: Exporting custom model
 
 Exporting your custom model from blender would be the same as what been mentioned earlier in Model page. Follow the export setting from [Mesh Export](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#step-3-mesh-export).
 
