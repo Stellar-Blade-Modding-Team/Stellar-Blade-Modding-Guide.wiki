@@ -20,6 +20,8 @@
 
 • [Blender FBX Exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (still work in progress, built for stellar blade for fixing Photo mode and inverted bone bug) 
 
+• [Blender FBX Exporter(Stellar Blade)Fixed](https://github.com/Njaecha/Blender_SB_FBX_Fixes) 
+
 ## Mod Packaging and UE related:
 
 • [Visual Studio Installer](https://visualstudio.microsoft.com/downloads/) (must to be installed with its component or unavailable to package in UE)
