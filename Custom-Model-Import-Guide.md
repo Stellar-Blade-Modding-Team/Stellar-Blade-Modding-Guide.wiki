@@ -146,7 +146,7 @@ In the video below we showed Weight Transfer between custom model and target mod
 https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 
 
-Stellar Blade uses total 8 for weight limits.
+Stellar Blade uses total 8 for weight limits. It means each vertices of your model can have max 8 vertex weights instead of 4.
 
 Limit total defaults is 4 in blender, set it to 8 for all groups after weight transfer.
 
