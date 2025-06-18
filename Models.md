@@ -92,6 +92,8 @@ Once model is imported in your blender scene, you will see the object carries th
 
 > *example CH_P_EVE_09_LOD0_Skeleton> Armature for Skeleton(UEFormat)
 
+> *example CH_P_EVE_09_LOD0 for Model(UEFormat)
+
 > *example CH_P_EVE_09> Armature for Skeleton(PSK)
 
 > *example CH_P_EVE_09.001> CH_P_EVE_09 for Model(PSK)
