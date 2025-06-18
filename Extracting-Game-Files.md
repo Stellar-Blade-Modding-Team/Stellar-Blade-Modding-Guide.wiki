@@ -56,9 +56,7 @@ Texture format: `TGA`
 > [!WARNING]
 > If you select `.psk ` for Mesh Format, you need to select `Don't export Bone Sockets`.
 
-![Capture2](https://github.com/user-attachments/assets/50a78bf1-ed8d-4754-8918-c02d634a061c)
-
-
+![Capture2](https://github.com/user-attachments/assets/dc71dce1-6cf8-43c7-a1ea-1d5fc551f581)
 
 
 
