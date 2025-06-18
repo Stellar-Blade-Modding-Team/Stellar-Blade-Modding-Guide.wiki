@@ -39,7 +39,10 @@ For previewing, simply double click on the uasset that's for the model inside th
 PS: Thanks to both [Lemi21](https://github.com/ByLemi21) and [Njaecha](https://github.com/Njaecha) for merging the updated FBX Exporter.
 
 > [!WARNING]
-> Install the FBX Exporter manually by dragging 'io_scene_fbx' folder from the zip into 'Blender\blender-4.x.x-windows-x64\4.x\scripts\addons_core\io_scene_fbx'
+> Install the FBX Exporter manually by dragging 'io_scene_fbx' folder from the zip into 'blender-4.x.x-windows-x64\4.x\scripts\addons_core\io_scene_fbx'
+
+![Capture222](https://github.com/user-attachments/assets/d783bb95-d206-491e-91a4-9288dd8585ba)
+
 
 
 
