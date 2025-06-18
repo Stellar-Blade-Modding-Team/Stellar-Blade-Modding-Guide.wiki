@@ -190,8 +190,11 @@ Example of how to set weight limits on your custom model:
 
 https://github.com/user-attachments/assets/aa983fa4-5ca3-47b2-9725-89fbef35c59c
 
+At last you need to select model and go weight paint mode:
 
+> Weights> Smooth> Select All Groups
 
+![Capture3](https://github.com/user-attachments/assets/6cd1e7cd-c0ab-4da6-9cdb-297089eef959)
 
 
 
