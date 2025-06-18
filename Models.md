@@ -88,6 +88,8 @@ Open new blender project:
 
 Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature. Remove `0.01` from model's name if it's there.
 
+![Capture3333](https://github.com/user-attachments/assets/bcad6b1d-a5a9-4fbd-bc6d-544bba1ce6a2)
+
 ![Capture1112](https://github.com/user-attachments/assets/53c1e2f6-389a-4fc4-8505-7dba5d815702)
 
 > *example CH_P_EVE_09_LOD0_Skeleton> Armature for Skeleton(UEFormat)
