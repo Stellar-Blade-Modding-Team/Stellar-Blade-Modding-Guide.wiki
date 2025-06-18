@@ -186,7 +186,7 @@ Stellar Blade uses total 8 for weight limits. It means each vertices of your mod
 
 Limit total defaults is 4 in blender, set it to 8 for all groups after weight transfer.
 
-Example of how to set weight limits on your custom model:
+Example of how to set weight limits on your custom model in weight paint mode:
 
 https://github.com/user-attachments/assets/aa983fa4-5ca3-47b2-9725-89fbef35c59c
 
