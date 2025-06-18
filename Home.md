@@ -33,6 +33,10 @@ One experienced UE Modder and youtuber known for his video tutorial across diffe
 
 One experienced UE Modder who provided source document and tips on Materials section.
 
+• -_[Njaecha](https://github.com/Njaecha)_
+
+One experienced script maker who improved fbx exporter for Stellar Blade.
+
 • -_**[HaiseSaeye](https://github.com/HaiseSaeye)**_
 
 One experienced UE Modder who provided supports on IDs Collecting.
@@ -112,8 +116,6 @@ One passionate UE Modder who provided suggestion on adding notes of Visual Studi
 
 One experienced UE Modder who provided the script fix and fbx exporter for the known bugs.
 
-• -_[Njaecha](https://github.com/Njaecha)_
 
-One experienced script maker who improved fbx exporter for Stellar Blade.
 
 More to be added.
