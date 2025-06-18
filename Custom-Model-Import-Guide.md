@@ -206,7 +206,7 @@ https://github.com/user-attachments/assets/c210a48f-c5db-4b37-924f-989467d69fa6
 ### Head Rigging Tutorial
 
 
-### Step 5: Materials for custom model
+### Step 6: Materials for custom model
 
 Once rigging is done for your custom mesh, you need to inspect it's materials for your custom model.
 
