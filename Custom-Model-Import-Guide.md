@@ -188,7 +188,7 @@ Limit total defaults is 4 in blender, set it to 8 for all groups after weight tr
 
 At last you want to Smooth weights for all groups.
 
-> Select model> >Go Weight Paint Mode> Weights> Limit Weights> Set 8 in Limit total bar
+> Select model> Go Weight Paint Mode> Weights> Limit Weights> Set 8 in Limit total bar
 
 > Weights> Smooth> Select "All Groups" in the Smooth Vertex Weights Tab
 
