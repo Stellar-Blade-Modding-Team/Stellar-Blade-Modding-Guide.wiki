@@ -1,6 +1,6 @@
 # Overview
 > [!IMPORTANT]
-> This section is written by our member [peek6](https://github.com/peek6). In this document we will be introducing how to import MIs(Material Instance) and dummy MMs(Master Material) in Unreal Editor for Stellar Blade.
+> This section was written by our member [peek6](https://github.com/peek6). In this document we will be introducing how to import MIs(Material Instance) and dummy MMs(Master Material) in Unreal Editor for Stellar Blade.
 
 Appreciate Modder [peek6](https://github.com/peek6) for providing source document and tips.
 
