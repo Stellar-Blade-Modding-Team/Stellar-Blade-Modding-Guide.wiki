@@ -54,7 +54,7 @@ Mesh Format: Recommended to use `.uemodel` as extracted format.
 Texture format: `TGA`
 
 > [!WARNING]
-> If you select `.psk ` for Mesh Format, you need to select `Don't export Bone Sockets` for Socket Format.
+> If you select `.psk ` for Mesh Format, you need to select `Don't Export Bone Sockets` for Socket Format.
 
 ![Capture2](https://github.com/user-attachments/assets/1e22718a-95ba-4fb4-8706-03d5e3fe976c)
 
