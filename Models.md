@@ -56,9 +56,9 @@ Before we import the extracted `.uemodel`/`.psk` file in blender, you need to ha
 ## Step 2: Mesh Import
 Once Import Setting is done you can start import your extracted asset into blender scene.
 
-> (PSK) Go File> Import> Unreal PSK (.psk/.pskx) 
-
 > (UEFormat) Click `Import Model` in UEFormat Tag 
+
+> (PSK) Go File> Import> Unreal PSK (.psk/.pskx) 
 
 ![Capture](https://github.com/user-attachments/assets/85d9639b-d5fa-40e1-b5d5-2d39c5af8b88)
 
