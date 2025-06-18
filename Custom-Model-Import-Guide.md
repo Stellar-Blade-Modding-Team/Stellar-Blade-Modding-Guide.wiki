@@ -186,15 +186,15 @@ Stellar Blade uses total 8 for weight limits. It means each vertices of your mod
 
 Limit total defaults is 4 in blender, set it to 8 for all groups after weight transfer.
 
-Example of how to set weight limits on your custom model in weight paint mode:
+At last you want to Smooth weights for all groups.
 
-https://github.com/user-attachments/assets/aa983fa4-5ca3-47b2-9725-89fbef35c59c
-
-At last you need to select model and go weight paint mode:
+> Select model> >Go Weight Paint Mode> Weights> Limit Weights> Set 8 in Limit total bar
 
 > Weights> Smooth> Select "All Groups" in the Smooth Vertex Weights Tab
 
-![Capture3](https://github.com/user-attachments/assets/6cd1e7cd-c0ab-4da6-9cdb-297089eef959)
+https://github.com/user-attachments/assets/c210a48f-c5db-4b37-924f-989467d69fa6
+
+
 
 
 
