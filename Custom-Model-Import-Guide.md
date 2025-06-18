@@ -141,18 +141,9 @@ You will need both vertex weights and bones to have your model performing moveme
 In the video below we showed Weight Transfer between custom model and target model for you to understand the workflow.
 
 
-
-
 https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 
 
-Stellar Blade uses total 8 for weight limits. It means each vertices of your model can have max 8 vertex weights instead of 4.
-
-Limit total defaults is 4 in blender, set it to 8 for all groups after weight transfer.
-
-Example of how to set weight limits:
-
-https://github.com/user-attachments/assets/aa983fa4-5ca3-47b2-9725-89fbef35c59c
 
 > [!TIP]
 > You can delete the target model and old Skeleton like in the video. You can also keep it all in blender scene after the custom model is parented. If you want to keep target model for material slots reference, during export you will have to select your custom model and target Armature then do selective export.
@@ -191,6 +182,13 @@ If the area of mesh has semi weight( green) and your brush has 0 strength, when 
 > [!TIP]
 > If your target model has physic part like ties, ribbon and cloth physics that doesn't fit your custom model upon weight transfer, you can simply remove those vertex weights in Data> Vertex Group on your custom model.
 
+Stellar Blade uses total 8 for weight limits. It means each vertices of your model can have max 8 vertex weights instead of 4.
+
+Limit total defaults is 4 in blender, set it to 8 for all groups after weight transfer.
+
+Example of how to set weight limits on your custom model:
+
+https://github.com/user-attachments/assets/aa983fa4-5ca3-47b2-9725-89fbef35c59c
 
 
 
