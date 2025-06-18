@@ -36,7 +36,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 [Blender FBX Exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (Recommended for fixing inverted bone bug upon export)
 
-PS: Thanks to both Lemi and Njaecha for merging the updated FBX Exporter.
+PS: Thanks to both [Lemi21](https://github.com/ByLemi21) and [Njaecha](https://github.com/Njaecha) for merging the updated FBX Exporter.
 
 
 ## Step 1: Import Setting
