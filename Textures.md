@@ -196,10 +196,10 @@ Then Go back to UE window
 
 At last don't forget to save in UE.
 
-## Texture Import Setting
+## Texture Import Setting 
 
-Fmodel are informative, explain a bit where to look to know what parameters to set in UE, and UE screens are where those parameters are.
-On fmodel screen, we first check what texture is it, D for diffuse, N for normal etc... then we check what format compression it uses. Once imported we have to match settings in UE.
+> [!NOTE]
+> This section is written by **Minervha**. Fmodel are informative, explain a bit where to look to know what parameters to set in UE, and UE screens are where those parameters are. On fmodel screen, we first check what texture is it, D for diffuse, N for normal etc... then we check what format compression it uses. Once imported we have to match settings in UE.
 
 
 ### • Base Color map
