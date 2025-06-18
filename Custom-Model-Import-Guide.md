@@ -146,6 +146,14 @@ In the video below we showed Weight Transfer between custom model and target mod
 https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 
 
+Stellar Blade uses total 8 for weight limits.
+
+Limit total defaults is 4 in blender, set it to 8 for all groups after weight transfer.
+
+Example of how to set weight limits:
+
+https://github.com/user-attachments/assets/aa983fa4-5ca3-47b2-9725-89fbef35c59c
+
 > [!TIP]
 > You can delete the target model and old Skeleton like in the video. You can also keep it all in blender scene after the custom model is parented. If you want to keep target model for material slots reference, during export you will have to select your custom model and target Armature then do selective export.
 
