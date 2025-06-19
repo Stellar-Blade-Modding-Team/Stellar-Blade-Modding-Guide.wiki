@@ -77,6 +77,10 @@ One experienced UE Modder & Researcher who provided the best solution of known b
 
 One new uprising website Developer and UE Modder who provided guidelines of using github.
 
+• -_[Minervha](https://github.com/Minervha)_
+
+One experienced UE Modder who provided useful knowledges on Textures section.
+
 • -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
 
 One casual UE Modder and 3D Artist who scripted overall documents on most sections and designer of headlines.
@@ -87,10 +91,6 @@ One casual UE Modder and 3D Artist who scripted overall documents on most sectio
 • -_**Insider**_
 
 One helpful UE Modder who provided the legacy solution for known bugs.
-
-• -_**Minervha**_
-
-One experienced UE Modder who provided useful knowledges on Textures section.
 
 • -_**OrisuB**_
 
