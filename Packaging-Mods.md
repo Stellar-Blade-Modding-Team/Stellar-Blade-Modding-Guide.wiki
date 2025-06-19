@@ -34,7 +34,7 @@ Click `Save All` in UE.
 
 > Textures(red): Assign
 
-> AnimBP(orange): Don't assign if it's dummy AnimBP. Assign only if you are using koenjis Invert fix animBP.
+> AnimBP(orange): Don't assign if it's dummy AnimBP. Assign only if you are using koenji's [Invert fix AnimBP](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#install-fixed-animbp-for-your-project).
 
 > PhysicsAsset(yellow): Assign if customized.
 
