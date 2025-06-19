@@ -34,7 +34,7 @@ Click `Save All` in UE.
 
 > Textures(red): Assign
 
-> AnimBP(orange): Don't assign if it's dummy animBP. Assign only if you are using koenjis Invert fix animBP.
+> AnimBP(orange): Don't assign if it's dummy AnimBP. Assign only if you are using koenjis Invert fix animBP.
 
 > PhysicsAsset(yellow): Assign if customized.
 
