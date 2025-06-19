@@ -505,7 +505,7 @@ https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
 > Assign dummy AnimBP to model, do not assign it to PrimaryAssetLabel
 
 > [!WARNING]
-If you assign dummy AnimBp to your Skeleton Mesh, you basically can't add your own post process physics so make your own choice what's good for your mods.
+If you assign dummy AnimBP to your Skeleton Mesh, you basically can't add your own post process physics so make your own choice what's good for your mods.
 
 Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
