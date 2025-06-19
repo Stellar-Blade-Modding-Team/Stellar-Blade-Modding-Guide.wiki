@@ -116,7 +116,12 @@ One passionate UE Modder who provided solution and collected problematic negativ
 
 One passionate UE Modder who provided suggestion on adding notes of Visual Studio installation.
 
+• -_**Swood Aneue**_
 
+One passionate UE Modder who provided solution for missing clothing physic bugs.
 
+• -_**kesshin7**_
+
+One passionate UE Modder who provided solution for missing clothing physic bugs.
 
 More to be added.
