@@ -488,7 +488,7 @@ By weight painting on the part that has physics missing, it means the new physic
 
 ### Method 2: Assign dummy Animation Blueprints(found by Swood Aneue/kesshin7/[Minervha](https://github.com/Minervha))
 
-The simple fix for missing cloth physic is by creating a dummy animBP and assign it to your skeleton mesh in UE. However, do not assign chunk or add the dummy animBP in PrimaryAssetLabel.
+The simple fix for missing cloth physic is by creating a dummy AnimBP and assign it to your skeleton mesh in UE. However, do not assign chunk or add the dummy AnimBP in PrimaryAssetLabel.
 
 https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
 
@@ -502,7 +502,7 @@ https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
 > 
 > Rename and move AnimBP accordingly (check for vanilla path and name in FModel)
 
-> Assign dummy AnimBP to model, do not assign it to Asset Label
+> Assign dummy AnimBP to model, do not assign it to PrimaryAssetLabel
 
 Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
