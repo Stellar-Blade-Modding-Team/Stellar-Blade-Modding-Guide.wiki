@@ -218,12 +218,12 @@ Click on the model.uasset in Fmodel and you should be able to find PhysicsAssset
 
 Click on the model.uasset in Fmodel:
 
-> Ctrl+F >Type Physic and search
+> Ctrl+F >Type anim and search
 
 ![Capture2](https://github.com/user-attachments/assets/903e3adf-fa7b-4de8-a2a6-2f85118bb499)
 
 > [!WARNING]
-> You need to create a dummy animBP for your Skeleton Mesh and assign with it. Otherwise your mesh will have missing cloth physics in the game. Make sure to follow the name and filepath for your dummy animBP.
+> You need to create a dummy animBP for your Skeleton Mesh and assign with it. Otherwise your mesh will have missing cloth physics from the original model in the game. Make sure to follow the name and filepath for your dummy animBP. If you assign dummy bp you basically can't add your own  post process physics so make your own choice what's good for your mods.
 
 
 ### Inspect Materials info
@@ -503,6 +503,9 @@ https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
 > Rename and move AnimBP accordingly (check for vanilla path and name in FModel)
 
 > Assign dummy AnimBP to model, do not assign it to PrimaryAssetLabel
+
+> [!WARNING]
+If you assign dummy AnimBp to your Skeleton Mesh, you basically can't add your own post process physics so make your own choice what's good for your mods.
 
 Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
