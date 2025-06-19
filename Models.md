@@ -214,6 +214,18 @@ Click on the model.uasset in Fmodel and you should be able to find PhysicsAssset
 > [!WARNING]
 > If you are not planning to assign PhysicsAsset in PrimaryAssetLabel then don't rename it and leave it as named as `CH_P_EVE_09_Physics`, otherwise your model will be invisible in game.
 
+### Inspect Animation Blueprints info
+
+Click on the model.uasset in Fmodel:
+
+> Ctrl+F >Type Physic and search
+
+![Capture2](https://github.com/user-attachments/assets/903e3adf-fa7b-4de8-a2a6-2f85118bb499)
+
+> [!WARNING]
+> You need to create a dummy animBP for your Skeleton Mesh and assign with it. Otherwise your mesh will have missing cloth physics in the game. Make sure to follow the name and filepath for your dummy animBP.
+
+
 ### Inspect Materials info
 
 Material name in UE should match with what you see in Fmodel. Rename your materials that came with to the correct one in UE if names are miss-matched. Move it to the right filepath.
