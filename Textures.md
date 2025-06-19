@@ -78,6 +78,8 @@ Probably Subsurface Scattering mask.
 
 ### C Map
 > *Suffix example Tex_P_EVE_Head_C
+C stands for Cosmetic, so this map is used to apply makeup on eve's face.
+
 
 ### O Map
 > *Suffix example Tex_P_EVE_eyebrow_O
