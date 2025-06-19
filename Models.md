@@ -223,7 +223,7 @@ Click on the model.uasset in Fmodel:
 ![Capture2](https://github.com/user-attachments/assets/903e3adf-fa7b-4de8-a2a6-2f85118bb499)
 
 > [!WARNING]
-> You need to create a dummy animBP for your Skeleton Mesh and assign with it. Otherwise your mesh will have missing cloth physics from the original model in the game. Make sure to follow the name and filepath for your dummy animBP. If you assign dummy bp you basically can't add your own  post process physics so make your own choice what's good for your mods.
+> You need to create a dummy animBP for your Skeleton Mesh and assign with it. Otherwise your mesh will have missing cloth physics from the original model in the game. Make sure to follow the name and filepath for your dummy animBP. If you assign dummy bp you basically can't add your own post process physics, for example making physics with spring controllers. so make your own choice what's good for your mods.
 
 
 ### Inspect Materials info
