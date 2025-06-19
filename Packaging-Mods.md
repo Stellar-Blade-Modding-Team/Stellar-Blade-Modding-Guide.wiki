@@ -50,7 +50,7 @@ Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a nu
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
 
 > [!WARNING]
-> Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh), textures and AnimBP. It's not necessary to assign PhysicsAsset if you didn't swap any models or have it customized. If you haven't modified material assets then don't assign it either.
+> Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh) and textures . It's not necessary to assign PhysicsAsset if you didn't swap any models or have it customized. If you haven't modified material assets then don't assign it either. If you are not using koenji's InvertFix AnimBP then dont assign Animation Blueprint.
 
 > Skeleton Mesh(purple) : Assign
 
