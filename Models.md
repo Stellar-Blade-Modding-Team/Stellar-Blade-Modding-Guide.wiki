@@ -84,9 +84,9 @@ Click `Import`/`Import Model`.
 
 Open new blender project:
 
-> Set units to 0.01
+> Set units to `0.01`
 
-> Import > UEFormat > Set scale to 1.00 > Cancel import
+> Import > UEFormat > Set scale to `1.00` > Cancel import
 
 > Files> Default> Save Startup File
 
