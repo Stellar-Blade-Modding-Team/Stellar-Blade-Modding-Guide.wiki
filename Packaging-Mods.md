@@ -56,13 +56,13 @@ Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a nu
 
 > Skeleton(blue): Don't assign
 
-> Textures(red): No need to assign if already added in PrimaryAssetLabel.
+> Textures(red): Assign
 
-> AnimBP(orange): No need to assign if already added in PrimaryAssetLabel.
+> AnimBP(orange): Don't assign if it's dummy AnimBP. Assign only if you are using koenji's [InvertFix AnimBP](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#install-fixed-animbp-for-your-project).
 
-> PhysicsAsset(yellow): No need to assign if already added in PrimaryAssetLabel.
+> PhysicsAsset(yellow): Assign if customized.
 
-> Material(green): Assign only if modified. No need to assign if already added in PrimaryAssetLabel.
+> Material(green):Assign only if modified.
 
 Click `Save All`  in your uproject after all sets up to apply the changes before packaging.
 
