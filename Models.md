@@ -486,7 +486,27 @@ To bring the physic back from missing, you'll have to weight-paint that part of 
 
 By weight painting on the part that has physics missing, it means the new physics you made wont have the same result as what the original physic game has on your mesh.
 
-However, we are still looking for better solution on this bug. Stay tuned.
+### Method 2: Assign dummy Animation Blueprints(found by Swood Aneue/kesshin7/[Minervha](https://github.com/Minervha))
+
+The simple fix for missing cloth physic is by creating a dummy animBP and assign it to your skeleton mesh in UE. However, do not assign chunk or add the dummy animBP in PrimaryAssetLabel.
+
+https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
+
+> Import .uemodel with "Import Sockets" disabled
+
+> Export .fbx using Njaecha and ByLemi21's FBX importer (Invert Bones Fix enabled)
+
+> Import .fbx to UE
+
+> Right-click model and create new Animation Blueprint
+> 
+> Rename and move AnimBP accordingly (check for vanilla path and name in FModel)
+
+> Assign dummy AnimBP to model, do not assign it to Asset Label
+
+Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+
+
 
 
 ## Photomode bug with model explosion & solution: 
