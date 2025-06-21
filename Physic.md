@@ -81,6 +81,6 @@ These are the only settings you need to change. Keep in mind for ingame you need
 
 Make sure you package the animation blueprint with your mod and thats it.
 
-## Cloth Simulation
+## Cloth System
 
 Work in pogress.
