@@ -101,9 +101,11 @@ This allows for realistic draping and movement of clothing on animated character
 ### 1.Creating a Cloth Asset
 
 Import or create a cloth mesh:
+
 This can be a separate mesh or a part of an existing character mesh. 
 
 Alternatively, use the Clothing Tools in the Editor:
+
 This workflow enables direct authoring of clothing assets within the engine. 
 
 
