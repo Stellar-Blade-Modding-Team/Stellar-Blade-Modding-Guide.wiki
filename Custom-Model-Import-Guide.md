@@ -323,6 +323,6 @@ You will now have the Textures, Skeleton Mesh, Skeleton, Animation Blueprints an
 
 ### Step 3: Packaging your Custom Model Mod
 
-Once all your asset names and filepath are matched in UE according to Fmodel, you can start cooking your mod by following steps from [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+Once all your asset names and filepath are matched in UE according to Fmodel, you can start cooking your mod in UE by following steps from [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
 
