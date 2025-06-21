@@ -25,7 +25,7 @@ For bone physic, currently we don't have kawaii addon working for Stellar Blade 
 https://github.com/user-attachments/assets/5cae5090-005a-4194-b6f6-18b4c5d431d1
 
 
-As long the model have its physic part assigned with vertex weights and bones it will work in UE for AnimDynamics.
+AnimDynamics in UE relies on a character's existing bone structure to simulate dynamic secondary animations. It uses the bones as a framework for creating chains and applying constraints, allowing for realistic movement and collisions. As long the model have its physic part assigned with vertex weights and bones it will work in UE for AnimDynamics.
 
 
 
@@ -35,6 +35,7 @@ As long the model have its physic part assigned with vertex weights and bones it
 > In UE game development, both AnimDynamics and cloth systems are used for creating realistic movement, but they serve different purposes. AnimDynamics is a low-performance physics solver for secondary animation, while cloth systems simulate the behavior of fabric, like clothing, often using more complex simulations. AnimDynamics is useful for items like necklaces or wires, while cloth systems are used for more complex, deformable objects like clothing.  You can also use both methods to reach the result you want for your mods.
 
 ## AnimDynamics 
+
 > [!TIP]
 > Here is a short introduction of every settings and options. Each options has its own roles within AnimDynamics in UE.
 
