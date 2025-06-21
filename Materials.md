@@ -38,7 +38,7 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 1) Create a Material (not an MI), and name it with the same name as the original game MI whose properties you want to inherit. We will call it `MI_Source` , but its name and directory must exactly match the original game MI whose properties you want. 
 
-If you have your own dummy material from blender then rename the material in UE to the same name of the game MI you want to inherit with it's properties.
+   If you have your own dummy material from blender then rename the material in UE to the same name of the game MI you want to inherit with it's properties.
 
 2) Right-click on the MI_Source material, and select scripted actions->Import MI JSON 2 MM and select your MI JSON.
 
