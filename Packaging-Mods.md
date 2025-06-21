@@ -34,7 +34,7 @@ Click `Save All` in UE.
 
 > Textures(red): Assign
 
-> AnimBP(orange): Don't assign if it's dummy AnimBP. Assign only if you are using koenji's [InvertFix AnimBP](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#install-fixed-animbp-for-your-project).
+> AnimBP(orange): Don't assign if it's dummy AnimBP. 
 
 > PhysicsAsset(yellow): Assign if customized.
 
@@ -58,7 +58,7 @@ Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a nu
 
 > Textures(red): Assign
 
-> AnimBP(orange): Don't assign if it's dummy AnimBP. Assign only if you are using koenji's [InvertFix AnimBP](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#install-fixed-animbp-for-your-project).
+> AnimBP(orange): Don't assign if it's dummy AnimBP. 
 
 > PhysicsAsset(yellow): Assign if customized.
 
