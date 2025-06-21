@@ -28,7 +28,7 @@ For bone physic, currently we don't have kawaii addon working for Stellar Blade 
 
 ## AnimDynamics 
 
-Before we continue, here's a short explanation of what each setting does for AnimDynmaic.
+Before we continue, here's a short explanation of what each setting does for AnimDynamic.
 
 `Reference Point`: AnimDynamics uses a bone as a reference to determine where the dynamic motion should be applied. For example, you might select a character's arm bone as the reference for a dynamic shoulder pad. 
 
