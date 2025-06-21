@@ -284,7 +284,7 @@ These are not actual material names for your asset.
 
 ![Capture](https://github.com/user-attachments/assets/0fcdd846-45b8-4e50-9cb4-adf030462a2f)
 
-If you already renamed material slots of your custom model following by what source model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the `Slot Name` to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
+If you already renamed material slots of your custom model following by what target model uses in blender, then the created material names in UE will already be correct, or you can inspect it in Fmodel see if name is matched. After model is imported you can rename the `Slot Name` to anything else in Asset Details but its pointless since it no longer synced with actual material names. "Slot Name" doesn't matter as long you know which material its for.
 
 ![Capture3](https://github.com/user-attachments/assets/9500cd09-ed92-4487-af24-49b1c8fdb19a)
 
