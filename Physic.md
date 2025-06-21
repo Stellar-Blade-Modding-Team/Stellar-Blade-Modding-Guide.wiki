@@ -1,12 +1,15 @@
 # Overview
-In this document we will be scripting how to make physic with your custom model or modified in game model for Stellar Blade.
+> [!IMPORTANT]
+> In this document we will be scripting how to make physic with your custom model or modified in game model for Stellar Blade.
+There are two different methods for Physic editing which are Cloth System(Apex/nvcloth) and Bone physic(Kawaii/AnimDynamic).
 
-There are two different methods for Physic editing which are Clothing Simulation and Bone(Kawaii) Physic. You can also use both methods to reach the result you want.
+In game development, both AnimDynamics and cloth systems are used for creating realistic movement, but they serve different purposes. AnimDynamics is a low-performance physics solver for secondary animation, while cloth systems simulate the behavior of fabric, like clothing, often using more complex simulations. AnimDynamics is useful for items like necklaces or wires, while cloth systems are used for more complex, deformable objects like clothing.  You can also use both methods to reach the result you want.
 
 ## Required Tools & Plugin
+
 For Clothing Simulation it's inbuild in UE which means you only need to have the engine installed.
 
-For bone physic alternatively you can install [Kawaii Physics Addon](https://github.com/pafuhana1213/KawaiiPhysics/releases/tag/20201202-v1.7.0)
+For bone physic, currently we don't have kawaii addon working for Stellar Blade so we will be introducing AnimDynamic.
 
 
 
