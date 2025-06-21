@@ -287,7 +287,7 @@ For stellar blade eve's body models, no matter you export the asset as in `.uemo
 ### Legacy Method 1: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
 
 > [!TIP]
-> This method only works for fixing model deformation during gameplay and pause menu. It doesn't prevent model to explode in Photo mode. For the best solution that fix both Inverted Bone Bug and Photo Mode Bug check the [Vertex weight mix transfer method](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider) .
+> This method only works for fixing model deformation during gameplay and pause menu. It doesn't prevent model to explode in Photo mode. For the best solution that fix both Inverted Bone Bug and Photo Mode Bug check the [FBX Exporter](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) .
 
 > [!NOTE]
 > Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
