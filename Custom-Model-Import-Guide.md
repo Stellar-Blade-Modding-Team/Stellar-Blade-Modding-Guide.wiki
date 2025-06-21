@@ -165,7 +165,7 @@ In the video below we showed some basic quick fix on weights issue.
 https://github.com/user-attachments/assets/4814e246-1300-49f7-91d3-0f13da0ca01a
 
 > [!NOTE]
-> Weight has strength range from 0 to 1. The strength define how much would the painted area of model be affected by the assigned bone. 
+> Weight has strength range from `0` to `1`. The strength define how much would the painted area of model be affected by the assigned bone. 
 In visual of color:
 
 > Blue - 0 weight
@@ -181,7 +181,7 @@ In visual of color:
 If the area of mesh has semi weight( green) and your brush has 0 strength, when you paint on the area it will weaken the weight, so as other way around. This is why its called Weight Painting.
 
 > [!TIP]
-> If your source model has physic part like ties, ribbon and cloth physics that doesn't fit your custom model upon weight transfer, you can simply remove those vertex weights in Data> Vertex Group on your custom model.
+> If your source model has physic part like ties, ribbon and cloth physics that doesn't fit your custom model upon weight transfer, you can simply remove those vertex weights in `Data`> `Vertex Group` on your custom model.
 
 Stellar Blade uses total `8` for weight limits. It means each vertices of your model can have max `8` vertex weights instead of `4`.
 
