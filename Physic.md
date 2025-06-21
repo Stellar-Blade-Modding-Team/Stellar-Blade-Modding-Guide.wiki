@@ -22,7 +22,9 @@ For bone physic, currently we don't have kawaii addon working for Stellar Blade 
 
 > *Example AP_CapeR02
 
-![Capture2](https://github.com/user-attachments/assets/037d8c5d-580e-433e-87a5-5353a07a1d3c)
+
+https://github.com/user-attachments/assets/5cae5090-005a-4194-b6f6-18b4c5d431d1
+
 
 As long the model have its physic part assigned with vertex weights and bones it will work in UE for AnimDynamics.
 
