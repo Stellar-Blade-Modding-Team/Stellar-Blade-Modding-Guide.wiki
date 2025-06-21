@@ -321,7 +321,7 @@ As mentioned earlier during the [Import process to Unreal Engine](https://github
 You will now have the Textures, Skeleton Mesh, Skeleton, Animation Blueprints and PhysicsAsset ready for packaging.
 
 
-### Step 3: Packaging your Custom Model MOD
+### Step 3: Packaging your Custom Model Mod
 
 Once all your asset names and filepath are matched in UE according to Fmodel, you can start cooking your mod by following steps from [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
