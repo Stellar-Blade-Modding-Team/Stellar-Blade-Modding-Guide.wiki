@@ -273,18 +273,18 @@ Click `Save All` once done.
 
 ![image222](https://github.com/user-attachments/assets/15865ca2-89fd-4360-80ee-ce7bbe22ca65)
 
+
+For stellar blade eve's body models, no matter you export the asset as in `.uemodel` or `.psk` format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
+
 > [!NOTE]
-> For stellar blade eve's body models, no matter you export the asset as in `.uemodel` or `.psk` format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
-
-> [!IMPORTANT]
-> You can download the FBX Exporter to fix inverted bone bugs. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
+> You can now download the FBX Exporter to fix inverted bone bugs. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
 
 
-Legacy methods:
 
-There's a method that's been found by our community which would solve this problem.
 
-### Method 1: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
+
+
+### Legacy Method 1: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
 
 > [!TIP]
 > This method only works for fixing model deformation during gameplay and pause menu. It doesn't prevent model to explode in Photo mode. For the best solution that fix both Inverted Bone Bug and Photo Mode Bug check the [Vertex weight mix transfer method](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider) .
@@ -524,17 +524,17 @@ During mode reimport from blender, game asset will lose its negative scale value
 
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
-> [!IMPORTANT]
-> You can download the FBX Exporter to fix inverted bone bugs in Photo Mode. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
+> [!NOTE]
+> You can now download the FBX Exporter to fix inverted bone bugs in Photo Mode. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
 
 If you are using UEFormat plugin, make sure you togged off `Import sockets` option before importing your model as `.uemodel` in blender. 
 
 If you are using PSK then select `Don't Export Bone Sockets` in Model Setting for Fmodel.
 
 
-Legacy method:
 
-### Method 1 : Vertex weight mix transfer (found by Insider)
+
+### Legacy Method 1 : Vertex weight mix transfer (found by Insider)
 
 > [!TIP]
 > This method also fixed the known [Inverted Bone Bug](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution).
