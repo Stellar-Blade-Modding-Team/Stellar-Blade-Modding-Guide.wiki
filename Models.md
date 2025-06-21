@@ -276,6 +276,11 @@ Click `Save All` once done.
 > [!NOTE]
 > For stellar blade eve's body models, no matter you export the asset as in `.uemodel` or `.psk` format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
 
+You can download the FBX Exporter to fix inverted bone bugs. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
+
+
+Legacy methods:
+
 There's a method that's been found by our community which would solve this problem.
 
 ### Method 1: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
@@ -517,6 +522,13 @@ Package your project by following this [page](https://github.com/Stellar-Blade-M
 During mode reimport from blender, game asset will lose its negative scale value for bones and causing the game lose it's direction with wrong valued bones during animation which leads to what you see in the scene below.
 
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
+
+You can download the FBX Exporter to fix inverted bone bugs. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
+
+Make sure you togged off `Import sockets` for `.uemodel`. If you are using PSK then select `Don't export Bone Sockets" in Model Setting for Fmodel.
+
+
+Legacy method:
 
 ### Method 1 : Vertex weight mix transfer (found by Insider)
 
