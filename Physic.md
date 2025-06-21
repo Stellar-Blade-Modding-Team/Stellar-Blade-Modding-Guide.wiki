@@ -147,6 +147,6 @@ Optimize for Performance:
 
 Consider optimizing the simulation for performance, especially for real-time applications. Techniques like LOD (Level of Detail) and caching can help. 
 
-By following these steps, you can effectively integrate cloth simulations into your Unreal Engine projects, creating more realistic and dynamic character clothing. 
+By following these steps, you can effectively integrate cloth simulations into your UE projects, creating more realistic and dynamic character clothing for your mods. 
 
 Work in progress.
