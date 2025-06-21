@@ -142,7 +142,8 @@ This will ensure blender only export fbx file for the selected objects from the 
 > [!NOTE]
 > Use Blender FBX Exporter Fixes and tog on `Inverted Bone Fix` option to export fbx for Stellar Blade. This exporter will fix inverted bone bug upon export. Tog off the option if you want the setting back to default exporter. 
 
-![image](https://github.com/user-attachments/assets/e18d38b2-3cf4-4721-bd5a-41329023161a)
+![Capture2](https://github.com/user-attachments/assets/e58e399d-de2e-4417-aaae-c48f4c090f19)
+
 
 
 # Importing to UE
