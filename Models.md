@@ -28,7 +28,7 @@ For previewing, simply double click on the uasset that's for the model inside th
 
 [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa) (Require fix with neck seam issue by incorrect bone position)
 
-[Blender FBX Exporter(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (Recommended for fixing inverted bone bug upon export)
+[Blender FBX Exporter Fixes(Stellar Blade)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (Recommended for fixing inverted bone bug upon export)
 
 PS: Thanks to both [Lemi21](https://github.com/ByLemi21) and [Njaecha](https://github.com/Njaecha) for merging the updated FBX Exporter.
 
