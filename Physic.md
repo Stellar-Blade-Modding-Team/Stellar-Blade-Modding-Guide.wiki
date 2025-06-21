@@ -21,7 +21,7 @@ For bone physic, currently we don't have kawaii addon working for Stellar Blade 
 
 > *Example AP_CapeR02
 
-https://github.com/user-attachments/assets/f038e8bd-d3c2-4b1c-b85f-354520a09a62
+https://github.com/user-attachments/assets/5ee4a17b-8df4-46d2-bf15-23a3a3e69d62
 
 AnimDynamics in UE relies on a character's existing bone structure to simulate dynamic secondary animations. It uses the bones as a framework for creating chains and applying constraints, allowing for realistic movement and collisions. As long the model have its physic part assigned with vertex weights and bones it will work in UE for AnimDynamics.
 
