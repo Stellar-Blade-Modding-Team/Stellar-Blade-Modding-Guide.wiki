@@ -52,7 +52,7 @@ As long the model have its physic part assigned with vertex weights and bones it
 `Continuous Dynamic Chains`: You can also use AnimDynamics to create continuous dynamic chains of bones, where the motion of one bone affects the motion of the next. 
 
 
-
+Work in progress.
 
 
 
