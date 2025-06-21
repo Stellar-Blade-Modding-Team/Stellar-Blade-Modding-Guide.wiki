@@ -4,7 +4,7 @@
 > This document is scripted for people who already finished the guide of [Model Import](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models) for in game model. Now its time to learn how to import your custom model into the game.
 
 > [!NOTE]
-> Make sure you already have your target model extracted on your disk by following [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files).
+> Make sure you already have your source model extracted on your disk by following [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files).
 
 
 # Workflow in Blender
@@ -15,7 +15,7 @@
 > Before you import your own custom model in blender scene, make sure you have imported your target model from the game in blender for replacement by following [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender).
 
 
-We will replace Planet Dive Suit (7th) as target model for tutorial. We will also include Eve's head mesh in blender for reference so your custom model for body replacement wont clip with her head in game. Unless you want to make head accessories or hats, you will also need her hair mesh for reference but we will skip it this time.
+We will replace Planet Dive Suit (7th) as source model for tutorial. We will also include Eve's head mesh in blender for reference so your custom model for body replacement wont clip with her head in game. Unless you want to make head accessories or hats, you will also need her hair mesh for reference but we will skip it this time.
 
 > [!TIP]
 > You can create `collection` by right click in object menu. Click on the collection you want the model to be assigned and import model. Rename the collection to your favor for easier sorting. With this feature you can use hide & show function for all exclusive objects in that collection. It will be useful when we on posing and rigging steps.
@@ -42,7 +42,7 @@ You should be able to learn the basic of blender as to how to import your custom
 
 ### Step 2: Posing custom model
 
-The only goal to reach during posing steps is to match your custom models body with target models in the scene. Try your best to make two models as overlapped on each other as much as possible. Since we are not using any extensional scripts for tutorial, this is the most important step as preparation for convenience later when we work on the sculpting and rigging step.
+The only goal to reach during posing steps is to match your custom models body with source models in the scene. Try your best to make two models as overlapped on each other as much as possible. Since we are not using any extensional scripts for tutorial, this is the most important step as preparation for convenience later when we work on the sculpting and rigging step.
 
 Useful blender hotkeys:
 
@@ -62,9 +62,9 @@ Useful blender hotkeys:
 > In Object Mode: Press `H` key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold `S` key to rescale entire objects. Left click in the scene to confirm rescale.
 
 > [!NOTE]
-> In Pose Mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the pose of target model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative `-` or positive `+` you can keep it for each side. This way your bones will always be posing in a symmetry way.
+> In Pose Mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the pose of source model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative `-` or positive `+` you can keep it for each side. This way your bones will always be posing in a symmetry way.
   
-In the video below we showed process of posing arms from custom model to line up with target model. You would need to adjust more bone position and scale so the two models would be as overlapped as it can from it's topology. Fingers are the most time consuming part but it's in the same principle as what you do with other bones posing. 
+In the video below we showed process of posing arms from custom model to line up with source model. You would need to adjust more bone position and scale so the two models would be as overlapped as it can from it's topology. Fingers are the most time consuming part but it's in the same principle as what you do with other bones posing. 
 
 https://github.com/user-attachments/assets/7e01a0ee-364e-4c82-aa17-ead617e6d44f
 
@@ -138,7 +138,7 @@ You will need both vertex weights and bones to have your model performing moveme
 
 > Object Mode: Rename your custom model mesh to target model's name
 
-In the video below we showed Weight Transfer between custom model and target model for you to understand the workflow.
+In the video below we showed Weight Transfer between custom model and source model for you to understand the workflow.
 
 
 https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
@@ -146,7 +146,7 @@ https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 
 
 > [!TIP]
-> You can delete the target model and old Skeleton like in the video. You can also keep it all in blender scene after the custom model is parented. If you want to keep target model for material slots reference, during export you will have to select your custom model and target Armature then do selective export.
+> You can delete the source model and old Skeleton like in the video. You can also keep it all in blender scene after the custom model is parented. If you want to keep source model for material slots reference, during export you will have to select your custom model and target Armature then do selective export.
 
 > Select target Armature and custom model> File> Export> .fbx> In export setting tickle "Selected Objects"
 
@@ -181,7 +181,7 @@ In visual of color:
 If the area of mesh has semi weight( green) and your brush has 0 strength, when you paint on the area it will weaken the weight, so as other way around. This is why its called Weight Painting.
 
 > [!TIP]
-> If your target model has physic part like ties, ribbon and cloth physics that doesn't fit your custom model upon weight transfer, you can simply remove those vertex weights in Data> Vertex Group on your custom model.
+> If your source model has physic part like ties, ribbon and cloth physics that doesn't fit your custom model upon weight transfer, you can simply remove those vertex weights in Data> Vertex Group on your custom model.
 
 Stellar Blade uses total `8` for weight limits. It means each vertices of your model can have max `8` vertex weights instead of `4`.
 
@@ -214,15 +214,15 @@ Once rigging is done for your custom mesh, you need to inspect it's materials fo
 
 The material names that you see in `material property` in blender shouldn't matter in unreal. What matter is what materials you assign in unreal directly. Now, it's very convenient that the material slot names match from the get go so that when you import your mesh in UE, it automatically creates the material assets with the correct name and you only have to move them to the correct folder.
 
-It is recommended to use the same materials as the target model you're replacing to avoid conflicting with other mods or other outfits, but you're technically not restricted to do that.
+It is recommended to use the same materials as the source model you're replacing to avoid conflicting with other mods or other outfits, but you're technically not restricted to do that.
 
-Be aware that the target model you want to replace has a limited number of texture slots available. When adding or replacing textures in your mod, ensure you do not exceed this limit. 
+Be aware that the source model you want to replace has a limited number of texture slots available. When adding or replacing textures in your mod, ensure you do not exceed this limit. 
 
 Typically but not always: each material uses one diffuse texture, one normal map, and potentially one ORM texture (occlusion, roughness, metallic).
 
 ![Capture](https://github.com/user-attachments/assets/cc162075-5b03-48a6-a266-f50a2cf80659)
 
-Before proceeding, inspect the target model you're replacing using FModel to determine how many textures are available for modification. When baking and preparing your own textures, stay within this limit to avoid issues.
+Before proceeding, inspect the source model you're replacing using FModel to determine how many textures are available for modification. When baking and preparing your own textures, stay within this limit to avoid issues.
 
 For easier understanding, EVE09 has 7 material slots in blender, but these material slots doesn't mean they have 7 different set of textures. It can be that it has two material slots that share the same texture set. When it comes to replacing, your custom mesh can contain as many material slots you want, as long the total texture slots it's containing are not more than what EVE09 can have.
 
