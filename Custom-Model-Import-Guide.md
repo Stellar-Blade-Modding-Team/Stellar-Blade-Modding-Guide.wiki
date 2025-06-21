@@ -316,7 +316,7 @@ As mentioned earlier during the [Import process to Unreal Engine](https://github
 > For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath in UE according to Fmodel.
 
 > [!WARNING]
-> You need to create dummy Animation Blueprints to fix missing physics in game if you are keeping source models physic. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-assign-dummy-animation-blueprintsfound-by-swood-aneuekesshin7minervha)
+> You need to create dummy Animation Blueprints to fix some missing physics in game if you are keeping source models physic. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-assign-dummy-animation-blueprintsfound-by-swood-aneuekesshin7minervha)
 
 You will now have the Textures, Skeleton Mesh, Skeleton, Animation Blueprints and PhysicsAsset ready for packaging.
 
