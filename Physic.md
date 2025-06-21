@@ -105,8 +105,7 @@ This can be a separate mesh or a part of an existing character mesh.
 
 Alternatively, use the Clothing Tools in the Editor:
 This workflow enables direct authoring of clothing assets within the engine. 
-Optionally use external tools:
-You can also utilize DCC packages like Houdini to simulate the cloth and then import it into Unreal Engine as a Geometry Cache. 
+
 
 ### 2.Binding the Cloth to a Skeletal Mesh
 
