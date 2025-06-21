@@ -7,9 +7,9 @@ In game development, both AnimDynamics and cloth systems are used for creating r
 
 ## Required Tools & Plugin
 
-For Clothing Simulation it's inbuild in UE which means you only need to have the engine installed.
+For Cloth System it's an inbuild feature in UE which means you only need to have the engine installed.
 
-For bone physic, currently we don't have kawaii addon working for Stellar Blade so we will be introducing AnimDynamic.
+For bone physic, currently we don't have kawaii addon working for Stellar Blade so we will be introducing AnimDynamics which is also an inbuild feature in UE.
 
 
 
