@@ -1,5 +1,7 @@
 # Overview
-Work in pogress.
+
+> [!IMPORTANT]
+> This section was written by our wiki team member [Tobi](https://github.com/BruhLookAtThis). In this document we will be introducing how to import custom Audio files and replacing in game for Stellar Blade.
 
 # Workflow
 
