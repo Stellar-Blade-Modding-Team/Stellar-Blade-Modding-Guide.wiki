@@ -102,12 +102,12 @@ Useful blender hotkeys:
 
 > Ctrl + P - Parent selected model with selected skeleton
 
-Your custom model should be already rigged with it's skeleton. However for the custom model to be working when imported to the game, we need to unparent the model from it's old skeleton and rigg it with target model's skeleton.
+Your custom model should be already rigged with it's skeleton. However for the custom model to be working when imported to the game, we need to unparent the model from it's old skeleton and rigg it with source model's skeleton.
 
 You will need both vertex weights and bones to have your model performing movement and animations in game. Vertex weights are assigned with bones, bones movement controls how your model deforms with it's assigned vertex weights. Which means we need to ensure your custom model has vertex weights assigned. 
 
 > [!NOTE]
-> Vertex weight mix modifier - For the original vertex weights which came from your model, you have options to remove it or use vertex weight mix modifier to combine the two vertex groups between your custom model and target model. Here's an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider)  for using vertex weight mix modifier.
+> Vertex weight mix modifier - For the original vertex weights which came from your model, you have options to remove it or use vertex weight mix modifier to combine the two vertex groups between your custom model and source model. Here's an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider)  for using vertex weight mix modifier.
 
 > [!NOTE]
 > Weight Transfer - You can also fully assigns vertex weights from the target model to your custom model by transferring weights.
@@ -126,7 +126,7 @@ You will need both vertex weights and bones to have your model performing moveme
 
 > Object Mode: Select custom model> Go in data> Delete All Groups
 
-> Select target Armature> Go Pose mode> Select custom model> Ctrl P> Armature Deform
+> Select source model's Armature> Go Pose mode> Select custom model> Ctrl P> Armature Deform
 
 > Object Mode: Select target model>  Select custom model> Go weight paint mode> Weights> Transfer Weight 
 
@@ -146,9 +146,9 @@ https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 
 
 > [!TIP]
-> You can delete the source model and old Skeleton like in the video. You can also keep it all in blender scene after the custom model is parented. If you want to keep source model for material slots reference, during export you will have to select your custom model and target Armature then do selective export.
+> You can delete the source model and old Skeleton like in the video. You can also keep it all in blender scene after the custom model is parented. If you want to keep source model for material slots reference, during export you will have to select your custom model and source model's Armature then do selective export.
 
-> Select target Armature and custom model> File> Export> .fbx> In export setting tickle "Selected Objects"
+> Select source model's Armature and custom model> File> Export> .fbx> In export setting tickle "Selected Objects"
 
 ![Capture555](https://github.com/user-attachments/assets/29d51a5f-b52e-44c5-bde3-ed1291431c4a)
 
