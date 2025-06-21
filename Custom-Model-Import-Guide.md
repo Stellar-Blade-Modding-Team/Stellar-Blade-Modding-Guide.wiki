@@ -228,7 +228,7 @@ For easier understanding, EVE09 has 7 material slots in blender, but these mater
 
 That means you can separate your mesh into 100 pieces for 100 material slots, as long they are not using more than what eve09 can have for texture slots.
 
-If your mod requires more textures than the target model supports, consider merging some of them and adjusting your UVs accordingly. 
+If your mod requires more textures than the source model supports, consider merging some of them and adjusting your UVs accordingly. 
 
 > [!NOTE]
 > Alternatively with custom material you can break this rule but we can cover that later.
