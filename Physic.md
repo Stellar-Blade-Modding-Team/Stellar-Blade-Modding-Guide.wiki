@@ -20,6 +20,13 @@ For bone physic, currently we don't have kawaii addon working for Stellar Blade 
 > [!NOTE]
 > In Unreal Engine's AnimDynamics, bones are used as reference points for applying simulated physics to objects, such as accessories or clothing on a character. The AnimDynamics node allows you to select a bone on a skeletal mesh and apply dynamic motion to it, controlling how it reacts to the character's animation and other forces. For that to work in the first place, you would need to have your mesh assigned with bones for physics.
 
+> *Example AP_CapeR02
+
+![Capture2](https://github.com/user-attachments/assets/037d8c5d-580e-433e-87a5-5353a07a1d3c)
+
+As long the model have its physic part assigned with vertex weights and bones it will work in UE for AnimDynamics.
+
+
 
 # Workflow in UE 
 
