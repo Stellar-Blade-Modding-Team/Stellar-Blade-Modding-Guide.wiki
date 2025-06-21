@@ -525,7 +525,9 @@ https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
 You can download the FBX Exporter to fix inverted bone bugs. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
 
-Make sure you togged off `Import sockets` for `.uemodel`. If you are using PSK then select `Don't export Bone Sockets" in Model Setting for Fmodel.
+If you are using UEFormat plugin, make sure you togged off `Import sockets` option before importing your model `.uemodel`. 
+
+If you are using PSK then select `Don't Export Bone Sockets` in Model Setting for Fmodel.
 
 
 Legacy method:
