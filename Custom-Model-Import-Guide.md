@@ -128,15 +128,15 @@ You will need both vertex weights and bones to have your model performing moveme
 
 > Select source model's Armature> Go Pose mode> Select custom model> Ctrl P> Armature Deform
 
-> Object Mode: Select target model>  Select custom model> Go weight paint mode> Weights> Transfer Weight 
+> Object Mode: Select source model>  Select custom model> Go weight paint mode> Weights> Transfer Weight 
 
 > Change Transfer Mesh Data settings follow by the image below:
 
 ![Capture33](https://github.com/user-attachments/assets/27a346c6-c44f-4ac4-884d-a008c63bbbc5)
 
-> Object Mode: Rename your target models skeleton to Armature
+> Object Mode: Rename your source models skeleton to Armature
 
-> Object Mode: Rename your custom model mesh to target model's name
+> Object Mode: Rename your custom model mesh to source model's name
 
 In the video below we showed Weight Transfer between custom model and source model for you to understand the workflow.
 
@@ -158,7 +158,7 @@ https://github.com/user-attachments/assets/27bf656e-651b-4490-bd86-49f5e29e8db4
 ### Step 5: Fixing weights for custom model
 
 > [!NOTE]
-> Fixing weights: After your custom model successfully assigned with target vertex weights, you will need to adjust weights on model to make it look natural during deform. We recommend you to use blur feature in Weight paint mode to adjust weights on the model.
+> Fixing weights: After your custom model successfully assigned with source vertex weights, you will need to adjust weights on model to make it look natural during deform. We recommend you to use blur feature in Weight paint mode to adjust weights on the model.
 
 In the video below we showed some basic quick fix on weights issue.
 
