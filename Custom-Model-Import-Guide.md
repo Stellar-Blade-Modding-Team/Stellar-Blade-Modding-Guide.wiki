@@ -110,7 +110,7 @@ You will need both vertex weights and bones to have your model performing moveme
 > Vertex weight mix modifier - For the original vertex weights which came from your model, you have options to remove it or use vertex weight mix modifier to combine the two vertex groups between your custom model and target model. Here's an [example](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-1--vertex-weight-mix-transfer-found-by-insider)  for using vertex weight mix modifier.
 
 > [!NOTE]
-> Weight Transfer - You can also fully assigns vertex weights from the source model to your custom model by transferring weights.
+> Weight Transfer - You can also fully assigns vertex weights from the target model to your custom model by transferring weights.
 
 > [!TIP]
 > Merge your custom models parts into one single mesh for convenience during rigging.
