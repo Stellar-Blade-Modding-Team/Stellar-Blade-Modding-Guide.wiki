@@ -14,7 +14,7 @@ For bone physic, currently we don't have kawaii addon working for Stellar Blade 
 
 # Workflow in Blender
 
-## AnimDynamics
+## For AnimDynamics
 
 > [!NOTE]
 > In Unreal Engine's AnimDynamics, bones are used as reference points for applying simulated physics to objects, such as accessories or clothing on a character. The AnimDynamics node allows you to select a bone on a skeletal mesh and apply dynamic motion to it, controlling how it reacts to the character's animation and other forces. For that to work in the first place, you would need to have your mesh assigned with bones for physics.
@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/5cae5090-005a-4194-b6f6-18b4c5d431d1
 
 AnimDynamics in UE relies on a character's existing bone structure to simulate dynamic secondary animations. It uses the bones as a framework for creating chains and applying constraints, allowing for realistic movement and collisions. As long the model have its physic part assigned with vertex weights and bones it will work in UE for AnimDynamics.
 
-## Cloth System
+## For Cloth System
 
 Work in progress.
 
@@ -36,7 +36,7 @@ Work in progress.
 > [!NOTE]
 > In UE game development, both AnimDynamics and cloth systems are used for creating realistic movement, but they serve different purposes. AnimDynamics is a low-performance physics solver for secondary animation, while cloth systems simulate the behavior of fabric, like clothing, often using more complex simulations. AnimDynamics is useful for items like necklaces or wires, while cloth systems are used for more complex, deformable objects like clothing.  You can also use both methods to reach the result you want for your mods.
 
-## AnimDynamics 
+## For AnimDynamics 
 
 > [!TIP]
 > Here is a short introduction of every settings and options. Each options has its own roles within AnimDynamics in UE.
@@ -92,7 +92,7 @@ These are the only settings you need to change. Keep in mind for ingame you need
 
 Make sure you package the animation blueprint with your mod and thats it.
 
-## Cloth System
+## For Cloth System
 
 > [!NOTE]
 > The cloth system doesn't directly use bones for simulating cloth physics. Instead, it utilizes a particle-based system called Chaos Cloth, which simulates the behavior of cloth by treating it as a collection of interconnected particles. While bones are used for the underlying skeletal mesh and its animation, the cloth simulation itself is independent and interacts with the skeletal mesh through collision and influence. 
