@@ -287,7 +287,7 @@ For stellar blade eve's body models, no matter you export the asset as in `.uemo
 ### Legacy Method 1: Animation Blueprints fix (found by [koenji](https://github.com/koenjicode))
 
 > [!TIP]
-> This method only works for fixing model deformation during gameplay and pause menu. It doesn't prevent model to gets inverted bones in Photo mode. For the best solution that fix both Inverted Bone Bug and Photo Mode Bug check the [FBX Exporter](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) .
+> This method only works for fixing model deformation during gameplay and pause menu. It doesn't prevent model to gets inverted bones in Photo mode. For the best definitive solution that fix both Inverted Bone Bug and Photo Mode Bug use the [FBX Exporter](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) .
 
 > [!NOTE]
 > Animation Blueprints are specialized Blueprints that control the animation of a Skeletal Mesh during simulation or gameplay, we can run this in Blueprints or in Skeletal Meshes as a Post Process Animation Blueprint.
@@ -537,9 +537,9 @@ If you are using PSK then select `Don't Export Bone Sockets` in Model Setting fo
 ### Legacy Method 1 : Vertex weight mix transfer (found by Insider)
 
 > [!TIP]
-> This method also fixed the known [Inverted Bone Bug](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution).
+> This method also fixed the known [Inverted Bone Bug](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution). But its modifying the vertex weights which isn't perfect. For the new definitive solution that fix both Inverted Bone Bug and Photo Mode Bug use the [FBX Exporter](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) .
 
-Since the bone assigned with its vertex weight group, the solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones. 
+Since the bone assigned with its vertex weight group, this solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones. 
 
 In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
 
