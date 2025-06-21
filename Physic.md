@@ -60,13 +60,13 @@ Work in progress.
 
 This is a tutorial on how to enable jiggle physics for breast and literally everything you want.
 
-1. First you need to create an animation Blueprint on your mesh which will be assigned to the skeleton automatically ONLY, you cannot duplicate or reuse it for another skeleton later, it is strictly bound to the one you created it for. 
+1) First you need to create an animation Blueprint on your mesh which will be assigned to the skeleton automatically ONLY, you cannot duplicate or reuse it for another skeleton later, it is strictly bound to the one you created it for. 
 
-2. Then you create the nodes from the video(to be added), and one "Spring Controller" for each Bone you want to assign jiggle movement to.
+2) Then you create the nodes from the video(to be added), and one "Spring Controller" for each Bone you want to assign jiggle movement to.
 
 The Jiggle will only affect the weight painted areas that are assigned to the bones
 
-3. After that you set up the values. 
+3) After that you set up the values. 
 
 The Values for each Bone are as followed:
 
@@ -83,12 +83,62 @@ For Breasts you should start with 400 stiffness, 10 Damping and 3 max displaceme
 
 These are the only settings you need to change. Keep in mind for ingame you need to crank up the damping alot more cause the movement is way more than in the lobby. I set it to 120 for my Squirrel Girl mod.
 
-4. After you created the nodes, you can test the jiggle a bit when you press "Compile" in the left preview window multiple times, thats the only preview you get in the engine.
+4) After you created the nodes, you can test the jiggle a bit when you press "Compile" in the left preview window multiple times, thats the only preview you get in the engine.
 
-5. The last step is to add the Blueprint as "post processing animation blueprint" inside the settings for your Mesh.
+5) The last step is to add the Blueprint as "post processing animation blueprint" inside the settings for your Mesh.
 
 Make sure you package the animation blueprint with your mod and thats it.
 
 ## Cloth System
 
-Work in pogress.
+This allows for realistic draping and movement of clothing on animated characters. The process involves creating a cloth asset, configuring its properties, and then binding it to a specific bone or set of bones within the character's skeleton. 
+
+### 1) Creating a Cloth Asset
+
+Import or create a cloth mesh:
+This can be a separate mesh or a part of an existing character mesh. 
+
+Alternatively, use the Clothing Tools in the Editor:
+This workflow enables direct authoring of clothing assets within the engine. 
+Optionally use external tools:
+You can also utilize DCC packages like Houdini to simulate the cloth and then import it into Unreal Engine as a Geometry Cache. 
+
+### 2) Binding the Cloth to a Skeletal Mesh
+
+Add a Chaos Cloth Component:
+
+This component is added to the skeletal mesh actor in the level. 
+
+Assign the Cloth Asset:
+
+You select the cloth asset you created earlier and assign it to the Chaos Cloth component. 
+
+Configure Collision:
+
+You can set up collision between the cloth and other objects in the scene, including the character's own body. 
+
+Adjust Simulation Parameters:
+
+The Chaos Cloth component provides various parameters for controlling the cloth's behavior, such as stiffness, damping, and collision settings. 
+
+### 3) Bone Binding
+
+Define Bone Influence:
+
+The cloth simulation can be influenced by specific bones in the skeletal mesh. This is typically done through skin weights, which define how much each bone affects the cloth's movement. 
+
+Collision with Bones:
+
+You can also set up collision between the cloth and individual bones, or groups of bones, to prevent the cloth from penetrating the character's body. 
+
+### 4) Testing and Iteration
+
+Simulate in Editor:
+
+Use the editor's play mode to test the cloth simulation in real-time and make adjustments to the cloth asset or its parameters. 
+
+Optimize for Performance:
+
+Consider optimizing the simulation for performance, especially for real-time applications. Techniques like LOD (Level of Detail) and caching can help. 
+
+By following these steps, you can effectively integrate cloth simulations into your Unreal Engine projects, creating more realistic and dynamic character clothing. 
