@@ -126,7 +126,7 @@ You will need both vertex weights and bones to have your model performing moveme
 
 > Object Mode: Select custom model> Go in data> Delete All Groups
 
-> Select source model's Armature> Go Pose mode> Select custom model> Ctrl P> Armature Deform
+> Select source model's skeleton> Go Pose mode> Select custom model> Ctrl P> Armature Deform
 
 > Object Mode: Select source model>  Select custom model> Go weight paint mode> Weights> Transfer Weight 
 
@@ -134,7 +134,7 @@ You will need both vertex weights and bones to have your model performing moveme
 
 ![Capture33](https://github.com/user-attachments/assets/27a346c6-c44f-4ac4-884d-a008c63bbbc5)
 
-> Object Mode: Rename your source models skeleton to Armature
+> Object Mode: Rename your source model's skeleton to Armature
 
 > Object Mode: Rename your custom model mesh to source model's name
 
