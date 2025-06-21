@@ -100,7 +100,7 @@ Make sure you package the animation blueprint with your mod and thats it.
 
 This allows for realistic draping and movement of clothing on animated characters. The process involves creating a cloth asset, configuring its properties, and then binding it to a specific bone or set of bones within the character's skeleton. 
 
-### Step 1.Creating a Cloth Asset
+### Step 1: Creating a Cloth Asset
 
 Import or create a cloth mesh:
 
@@ -111,7 +111,7 @@ Alternatively, use the Clothing Tools in the Editor:
 This workflow enables direct authoring of clothing assets within the engine. 
 
 
-### Step 2.Binding the Cloth to a Skeletal Mesh
+### Step 2: Binding the Cloth to a Skeletal Mesh
 
 Add a Chaos Cloth Component:
 
@@ -129,7 +129,7 @@ Adjust Simulation Parameters:
 
 The Chaos Cloth component provides various parameters for controlling the cloth's behavior, such as stiffness, damping, and collision settings. 
 
-### Step 3.Bone Binding
+### Step 3: Bone Binding
 
 Define Bone Influence:
 
@@ -139,7 +139,7 @@ Collision with Bones:
 
 You can also set up collision between the cloth and individual bones, or groups of bones, to prevent the cloth from penetrating the character's body. 
 
-### Step 4.Testing and Iteration
+### Step 4: Testing and Iteration
 
 Simulate in Editor:
 
