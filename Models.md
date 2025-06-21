@@ -276,7 +276,8 @@ Click `Save All` once done.
 > [!NOTE]
 > For stellar blade eve's body models, no matter you export the asset as in `.uemodel` or `.psk` format, it comes with issue that causes some part of the model deformed by the corresponded bones when imported it back to game. 
 
-You can download the FBX Exporter to fix inverted bone bugs. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
+> [!IMPORTANT]
+> You can download the FBX Exporter to fix inverted bone bugs. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
 
 
 Legacy methods:
@@ -523,7 +524,8 @@ During mode reimport from blender, game asset will lose its negative scale value
 
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
-You can download the FBX Exporter to fix inverted bone bugs. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
+> [!IMPORTANT]
+> You can download the FBX Exporter to fix inverted bone bugs in Photo Mode. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
 
 If you are using UEFormat plugin, make sure you togged off `Import sockets` option before importing your model `.uemodel`. 
 
