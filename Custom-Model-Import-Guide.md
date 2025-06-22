@@ -207,17 +207,17 @@ https://github.com/user-attachments/assets/c210a48f-c5db-4b37-924f-989467d69fa6
 > [!NOTE]
 Before you start this tutorial, you need to have the custom head reshaped and parented to the target head's Armature just like custom body models. Follow the same rigging process of custom body model from above.
 
-We hade made a video tutorial to show you the whole process of creating shape keys on your custom head model for replacing Target Head model in game.
-
-https://github.com/user-attachments/assets/7cd46c9a-805d-4a7a-b20d-10a4c62f81c1
-
 For Stellar Blade head model it uses shape keys for facial expressions. It means theres no facial bones from Eve's head for example, which means we can't rigg custom heads base on bones for the game. We need to create our own shape keys for custom model's head.
 
 Select Eve's head in object mode and go to `data`> `Shape Keys`, you will see all shape keys that's included with the head during import. In `Relative` section you can find `value`. change the value from 0 to 1 will show morphed deformation the Shape key contents.
 
 https://github.com/user-attachments/assets/13a39827-03c2-4790-ad4f-d26f0e7d114f
 
-We will create shape keys on custom head base on what Eve's head has with it's shape keys. For example `sadSmile_left` and `sadSmile_right`.
+We will create shape keys on custom head base on what Eve's head has with it's shape keys. In this tutorial we will create two shape keys named `sadSmile_left` and `sadSmile_right`.
+
+We hade made a video tutorial to show you the whole process of creating shape keys on your custom head model for replacing Target Head model in game.
+
+https://github.com/user-attachments/assets/7cd46c9a-805d-4a7a-b20d-10a4c62f81c1
 
 In object mode select your custom head model.
 
