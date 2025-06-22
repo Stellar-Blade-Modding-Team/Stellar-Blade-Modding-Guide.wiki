@@ -50,7 +50,7 @@ Before we import the extracted `.uemodel`/`.psk` file in blender, you need to ha
 
 > (UEFormat) Find UEFormat tag in the dropped menu and click in > change the general scale from `0.01` to `1`
 
-> (UEFormat) Untickle `Import Sockets` option in UEFormat tag
+> (UEFormat) Tog off `Import Sockets` option in UEFormat tag
 
 > On the right side click in Scene> Units> change Unit scale from `1` to `0.01`
 
