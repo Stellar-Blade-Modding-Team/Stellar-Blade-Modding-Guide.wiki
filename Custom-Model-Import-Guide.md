@@ -229,7 +229,7 @@ The created shape key is called `Basis` which is your default shape of the head 
 
 
 > [!WARNING]
-> Since you are looking at the head from the front, from the perspective of your eyes its the opposite of what left and right actually is. Keep that in mind and don't make mistake on naming shape keys on each side.
+> Since you are looking at the head from the front, from the perspective of your eyes it's the opposite of what left and right actually is. Keep that in mind and don't make mistake when naming shape keys for each side of the model.
 
 Next we will use proportion editing for the facial morph. Select the vertices in Edit Mode and press G to grab and move it to the ideal position. 
 
