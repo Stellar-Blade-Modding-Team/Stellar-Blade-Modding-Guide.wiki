@@ -232,7 +232,8 @@ The created shape key is called `basis` which is your default shape of the head 
 
 Next We will use proportion editing for the facial morph. Select the vertices in Edit Mode and press G to grab and move it to the ideal position. 
 
-![Capture7](https://github.com/user-attachments/assets/3a0e3979-2775-496f-b67d-d2d9273f510d)
+![Capture7](https://github.com/user-attachments/assets/7b8cab5b-9d7c-4e6e-88ea-9c6680072cfb)
+
 
 Once done, you can adjust value in `relative` section to see the morph you made.
 
