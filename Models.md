@@ -528,7 +528,7 @@ During mode reimport from blender, game asset will lose its negative scale value
 https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
 
 > [!NOTE]
-> You can now download the FBX Exporter to fix inverted bone bugs in Photo Mode. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tickle `Inverted Bones Fix` in export setting. Export your model. 
+> You can now download the FBX Exporter to fix inverted bone bugs in Photo Mode. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tog on `Inverted Bones Fix` in export setting. Export your model. 
 
 If you are using UEFormat plugin, make sure you togged off `Import Sockets` option before importing your model as `.uemodel` in blender. 
 
@@ -608,6 +608,8 @@ To be sure if the script worked, just check the  `Ab-L-Breast` vertex group and 
 
 ![Desktop_Screenshot_2025 06 11_-_00 17 11 5822](https://github.com/user-attachments/assets/1db3aa8f-2d75-416a-8543-9979aebf7219)
 
+
+
 Once imported your fbx in UE, you will see the scene being empty from the first sight during the model is being positioned to the sky above as image showed.
 
 The reason here is because one bone from model was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to. Model wasn't actually floating, root was still at 0,0,0. It was just the floor moved down to the bottom socket bone.
@@ -616,7 +618,16 @@ The reason here is because one bone from model was way below the floor in the ps
 
 https://github.com/user-attachments/assets/f10a0ba0-bf65-4f25-b331-3456e7232c3c
 
-### Method 1: Remove FX_GunFire_Rail_End bone (found by [Ridog](https://github.com/Ridog8) and Salt)
+> [!NOTE]
+> This only happens when you imported your model with socket bones. If you imported a model without socket bones it will appear normal on the floor in UE. 
+
+If you are using UEFormat plugin, make sure you togged off `Import Sockets` option before importing your model as `.uemodel` in blender. 
+
+If you are using PSK then select `Don't Export Bone Sockets` in Model Setting for Fmodel.
+
+
+
+### Legacy Method 1: Remove FX_GunFire_Rail_End bone (found by [Ridog](https://github.com/Ridog8) and Salt)
 
 Delete the bone in blender before exporting to fbx . The model will be positioned on the ground once imported in UE.
 
@@ -628,7 +639,7 @@ Now the model in UE preview should be placed on the floor as in the right positi
 
 ![Desktop_Screenshot_2025 06 11_-_00 18 14 502](https://github.com/user-attachments/assets/2cf7a1ad-2644-4aad-a2e6-ac804c7d9ad2)
 
-### Method 2: Turn off Auto align floor to Mesh (found by Salt)
+### Legacy Method 2: Turn off Auto align floor to Mesh (found by Salt)
 
 
 Turn of the setting showed above will disable UE align floor to the bottom bone of model.
