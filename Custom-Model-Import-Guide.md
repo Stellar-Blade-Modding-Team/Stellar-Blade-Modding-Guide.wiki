@@ -225,29 +225,32 @@ The created shape key is called `Basis` which is your default shape of the head 
 
 > Press `+` buttom to Add Shape a new shape key >Rename it to `sadSmile_left` 
 
-![Capture2](https://github.com/user-attachments/assets/aa6195de-0f32-4295-996b-80895c36f6d8)
+![Capture2](https://github.com/user-attachments/assets/4b6eb2c8-1ccc-4844-82fa-321b51913794)
+
 
 > [!WARNING]
 > Since you are looking at the head from the front, from the perspective of your eyes its the opposite of what left and right actually is. Keep that in mind and don't make mistake on naming shape keys on each side.
 
 Next We will use proportion editing for the facial morph. Select the vertices in Edit Mode and press G to grab and move it to the ideal position. 
 
-![Capture7](https://github.com/user-attachments/assets/7b8cab5b-9d7c-4e6e-88ea-9c6680072cfb)
+![Capture3](https://github.com/user-attachments/assets/44e71e13-a1bb-40d0-9140-fe16b873be32)
 
 
 Once done, you can adjust value in `relative` section to see the morph you made.
 
 For mirrored shape keys, select the sadSmile_left` and click the drop down arrow button> `New shape from mix`. It will create a new shape key called key 2.
 
-![Capture3](https://github.com/user-attachments/assets/2590b4cf-1b89-45d5-80e7-0af218ea9f14)
+![Capture4](https://github.com/user-attachments/assets/82b8699d-25a2-429d-9580-facfe2b28397)
+
 
 Click on the new shape key 2 and go drop down arrow button> `Mirror Shape Key`
 
-![Capture4](https://github.com/user-attachments/assets/5f6847dd-319c-4d92-b2b1-04354d851955)
+![Capture5](https://github.com/user-attachments/assets/93a6eebd-7922-41e9-8079-8e6f33a63187)
+
 
 This will make the shape key 2 being mirrored of what your earlier shape key is. Rename the mirrored shape key to `sadSmile_right` 
 
-![Capture5](https://github.com/user-attachments/assets/aa66ddcf-2c61-4346-9812-ae431908871e)
+![Capture6](https://github.com/user-attachments/assets/19548926-0761-4349-b810-b9ecdb5072e1)
 
 Make sure all your created shape keys name on custom head model are correct following by what Eve's head model uses.
 
