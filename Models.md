@@ -497,7 +497,7 @@ By weight painting on the part that has physics missing, it means the new physic
 
 ### Method 2: Assign dummy Animation Blueprints(found by Swood Aneue/kesshin7/[Minervha](https://github.com/Minervha))
 
-The simple fix for missing cloth physic is by creating a dummy AnimBP and assign it to your skeleton mesh in UE. However, do not assign chunk or add the dummy AnimBP in PrimaryAssetLabel. However, this method  works only for bone based physics. For suits like Crimson Wings that use Chaoscloth which is a different physics implementation, you will have to create chaos cloth physics manually.
+The simple fix for missing cloth physic is by creating a dummy AnimBP and assign it to your skeleton mesh in UE. Do not assign chunk or add the dummy AnimBP in PrimaryAssetLabel. However, this method  works only for bone based physics. For suits like Crimson Wings that use Chaoscloth which is a different physics implementation, you will have to create chaos cloth physics manually.
 
 https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
 
