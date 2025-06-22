@@ -258,7 +258,7 @@ We hade made a video tutorial to show you the whole process of creating shape ke
 
 https://github.com/user-attachments/assets/7cd46c9a-805d-4a7a-b20d-10a4c62f81c1
 
-The quality of your morphed result depends on how well you reshaped your mesh during the process. Keep in mind to rename `Basis` to `Default` and tog on `Import morphed target` option when import in UE.
+The quality of your morphed result depends on how well you reshaped your mesh during the process. Keep in mind to rename `Basis` to `Default` for the root shape key and tog on `Import morphed target` option when import in UE.
 
 
 
