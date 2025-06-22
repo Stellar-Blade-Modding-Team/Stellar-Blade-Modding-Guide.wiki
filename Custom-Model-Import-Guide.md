@@ -236,7 +236,7 @@ Next We will use proportion editing for the facial morph. Select the vertices in
 ![Capture3](https://github.com/user-attachments/assets/44e71e13-a1bb-40d0-9140-fe16b873be32)
 
 
-Once done, you can adjust value in `relative` section to see the morph you made.
+Once done, you can adjust value in `relative` section to see the morphed result you made.
 
 For mirrored shape keys, select the sadSmile_left` and click the drop down arrow button> `New shape from mix`. It will create a new shape key called key 2.
 
