@@ -223,7 +223,7 @@ In object mode select your custom head model.
 
 The created shape key is called `Basis` which is your default shape of the head model on standby. Rename it to `Default` like Eve's head has. Its the starting point of any shape keys you will build later.
 
-> Press `+` buttom to Add Shape a new shape key >Rename it to `sadSmile_left` 
+> Press `+` button to add a new shape key >Rename it to `sadSmile_left` 
 
 ![Capture2](https://github.com/user-attachments/assets/4b6eb2c8-1ccc-4844-82fa-321b51913794)
 
