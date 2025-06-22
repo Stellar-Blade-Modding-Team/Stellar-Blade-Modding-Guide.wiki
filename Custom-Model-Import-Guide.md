@@ -209,7 +209,7 @@ Before you continue this guide, you need to have the custom head has weight tran
 
 For Stellar Blade head model it uses shape keys for facial expressions, we won't have facial bones from Eve's head since it doesn't exists. That means we can't rigg custom heads base on facial vertex weights and bones for the game. We need to create our own shape keys for custom model's head.
 
-Select Eve's head in object mode and go to `data`> `Shape Keys`, you will see all shape keys that's included with the head during import. In `Relative` section you can find `value`. Change the value from `0` to `1` will leads to morphed result the shape key contents.
+Select Eve's head in object mode and go to `data`> `Shape Keys`, you will see all shape keys that's included for the head during import. In `Relative` section you can find `value`. Change the value from `0` to `1` will leads to morphed result the shape key contents.
 
 https://github.com/user-attachments/assets/13a39827-03c2-4790-ad4f-d26f0e7d114f
 
