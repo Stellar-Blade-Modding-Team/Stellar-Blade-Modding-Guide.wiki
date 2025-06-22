@@ -215,10 +215,6 @@ https://github.com/user-attachments/assets/13a39827-03c2-4790-ad4f-d26f0e7d114f
 
 We will create shape keys on custom head base on what Eve's head has with it's shape keys. In this tutorial we will create two shape keys named `sadSmile_left` and `sadSmile_right`.
 
-We hade made a video tutorial to show you the whole process of creating shape keys on your custom head model for replacing Target Head model in game.
-
-https://github.com/user-attachments/assets/7cd46c9a-805d-4a7a-b20d-10a4c62f81c1
-
 In object mode select your custom head model.
 
 > Go to Data> Shape Keys > Press `+` buttom to Add Shape Keys
@@ -242,7 +238,7 @@ For mirrored shape keys, select the sadSmile_left` and click the drop down arrow
 
 ![Capture3](https://github.com/user-attachments/assets/2590b4cf-1b89-45d5-80e7-0af218ea9f14)
 
-Click on the new shape key 2 and go drop down arrow buttom> `Mirror Shape Key`
+Click on the new shape key 2 and go drop down arrow button> `Mirror Shape Key`
 
 ![Capture4](https://github.com/user-attachments/assets/5f6847dd-319c-4d92-b2b1-04354d851955)
 
@@ -252,7 +248,9 @@ This will make the shape key 2 being mirrored of what your earlier shape key is.
 
 Make sure all your created shape keys name on custom head model are correct following by what Eve's head model uses.
 
+We hade made a video tutorial to show you the whole process of creating shape keys on your custom head model for replacing Target Head model in game.
 
+https://github.com/user-attachments/assets/7cd46c9a-805d-4a7a-b20d-10a4c62f81c1
 
 
 
