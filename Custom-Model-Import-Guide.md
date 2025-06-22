@@ -252,7 +252,7 @@ This will make the shape key 2 being mirrored of what your earlier shape key is.
 
 ![Capture6](https://github.com/user-attachments/assets/19548926-0761-4349-b810-b9ecdb5072e1)
 
-Make sure all your created shape keys name on custom head model are correct following by what Eve's head model uses.
+Make sure all your created shape keys names on custom head model are correct following by what Eve's head model uses.
 
 We hade made a video tutorial to show you the whole process of creating shape keys on your custom head model for replacing Target Head model in game.
 
