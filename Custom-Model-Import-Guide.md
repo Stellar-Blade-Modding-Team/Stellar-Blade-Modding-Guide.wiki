@@ -244,8 +244,6 @@ Click on the new shape key 2 and go drop down arrow buttom> `Mirror Shape Key`
 
 This will make the shape key 2 being mirrored of what your earlier shape key is. Rename the mirrored shape key to `sadSmile_right` 
 
-![Capture4](https://github.com/user-attachments/assets/c3e0250d-7475-4c5e-a098-a1e59d1bc7a5)
-
 ![Capture5](https://github.com/user-attachments/assets/aa66ddcf-2c61-4346-9812-ae431908871e)
 
 Make sure all your created shape keys name on custom head model are correct according to what Eve's head model uses.
