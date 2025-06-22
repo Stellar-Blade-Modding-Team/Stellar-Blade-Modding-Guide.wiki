@@ -205,6 +205,8 @@ https://github.com/user-attachments/assets/c210a48f-c5db-4b37-924f-989467d69fa6
 
 ### Head Rigging Tutorial
 
+First you need to have the custom head reshaped and parented to the target head's Armature just like body models.
+
 For Stellar Blade head model it uses shape keys for facial expressions. It means theres no facial bones from Eve's head for example, which means we can't rigg head base on bones. We need to create our own shape keys for custom model's head.
 
 Select Eve's head in object mode and go to `data`> `Shape Keys`, you will see all shape keys that's included with the head during import. In `Relative` section you can find `value`. change the value from 0 to 1 will show morphed deformation the Shape key contents.
@@ -215,23 +217,40 @@ We will create shape keys on custom head base on what Eve's head has with it's s
 
 In object mode select your custom head model.
 
-> Go to Data> Shape Keys > Press `+` buttom to add shapekeys
+> Go to Data> Shape Keys > Press `+` buttom to Add Shape Keys
 
 ![Capture](https://github.com/user-attachments/assets/18ef831e-3381-46dd-be28-ad639eee690c)
 
-The created Shapekey is called `basis` which is your default shape of the head model. Its the starting point of any Shapekeys you will build later.
+The created shape key is called `basis` which is your default shape of the head model on standby. Its the starting point of any shape keys you will build later.
+
+> Press `+` buttom to Add Shape a new shape key >Rename it to `sadSmile_left` 
+
+![Capture2](https://github.com/user-attachments/assets/aa6195de-0f32-4295-996b-80895c36f6d8)
+
+> [!WARNING]
+> Since you are looking at the head from the front, from the perspective of your eyes its the opposite of what left and right actually is. Keep that in mind and don't make mistake on naming shape keys on each side.
+
+Next We will use proportion editing for the facial morph. Select the vertices in Edit Mode and press G to grab and move it to the ideal position. 
+
+Once done, you can adjust value in `relative` section to see the morph you made.
+
+For mirrored shape keys, select the sadSmile_left` and click the drop down arrow button> `New shape from mix`. It will create a new shape key called key 2.
+
+![Capture3](https://github.com/user-attachments/assets/2590b4cf-1b89-45d5-80e7-0af218ea9f14)
+
+Click on the new shape key 2 and go drop down arrow buttom> `Mirror Shape Key`
+
+![Capture4](https://github.com/user-attachments/assets/5f6847dd-319c-4d92-b2b1-04354d851955)
+
+This will make the shape key 2 being mirrored of what your earlier shape key is. Rename the mirrored shape key to `sadSmile_right` 
+
+![Capture4](https://github.com/user-attachments/assets/c3e0250d-7475-4c5e-a098-a1e59d1bc7a5)
+
+![Capture5](https://github.com/user-attachments/assets/aa66ddcf-2c61-4346-9812-ae431908871e)
+
+Make sure all your created shape keys name on custom head model are correct according to what Eve's head model uses.
 
 
-
-
-
-
-
-
-
-
-
-We will use proportion editing for the facial morph. Select the vertices in Edit Mode and press G to grab and move it to the ideal position. 
 
 
 
