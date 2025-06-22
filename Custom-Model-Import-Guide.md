@@ -191,7 +191,7 @@ At last you want to `Smooth` weights for `All Groups`.
 
 > Select model> Go Weight Paint Mode> Weights> Limit Weights> Set 8 in Limit bar
 
-> Weights> Smooth> Select "All Groups" in the Smooth Vertex Weights Tab
+> Weights> Smooth> Select `All Groups` in the Smooth Vertex Weights Tab
 
 https://github.com/user-attachments/assets/c210a48f-c5db-4b37-924f-989467d69fa6
 
@@ -204,6 +204,36 @@ https://github.com/user-attachments/assets/c210a48f-c5db-4b37-924f-989467d69fa6
 
 
 ### Head Rigging Tutorial
+
+For Stellar Blade head model it uses shape keys for facial expressions. It means theres no facial bones from Eve's head for example, which means we can't rigg head base on bones. We need to create our own shape keys for custom model's head.
+
+Select Eve's head in object mode and go to `data`> `Shape Keys`, you will see all shape keys that's included with the head during import. In `Relative` section you can find `value`. change the value from 0 to 1 will show morphed deformation the Shape key contents.
+
+https://github.com/user-attachments/assets/13a39827-03c2-4790-ad4f-d26f0e7d114f
+
+We will create shape keys on custom head base on what Eve's head has with it's shape keys. For example `sadSmile_left` and `sadSmile_right`.
+
+In object mode select your custom head model.
+
+> Go to Data> Shape Keys > Press `+` buttom to add shapekeys
+
+The created Shapekey is called `basis` which is your default shape of the head model. Its the starting point of any Shapekeys you will build later.
+
+
+
+
+
+
+
+
+
+
+
+We will use proportion editing for the facial morph. Select the vertices in Edit Mode and press G to grab and move it to the ideal position. 
+
+
+
+
 
 
 ### Step 6: Materials for custom model
