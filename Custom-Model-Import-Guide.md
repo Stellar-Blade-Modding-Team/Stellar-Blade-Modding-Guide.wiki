@@ -217,6 +217,8 @@ In object mode select your custom head model.
 
 > Go to Data> Shape Keys > Press `+` buttom to add shapekeys
 
+![Capture](https://github.com/user-attachments/assets/18ef831e-3381-46dd-be28-ad639eee690c)
+
 The created Shapekey is called `basis` which is your default shape of the head model. Its the starting point of any Shapekeys you will build later.
 
 
