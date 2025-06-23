@@ -742,7 +742,7 @@ You can mark red as merged seams ,yellow are unmerged boundaries.
 
 ![image4](https://github.com/user-attachments/assets/9bdd3080-4c50-47a8-bcf8-65b0f389f2a8)
 
-After the seams are selected, You can do `merge by distance` for those selected vertices. If you want to be extra safe you could separate your model by material first.
+After the seams are selected, You can do `Merge By Distance` for those selected vertices. If you want to be extra safe you could separate your model by material first.
 
 > Select your model> Edit Mode> Press A to Select all> Go Select> Select Loops> Select Boundary Loops>
 
