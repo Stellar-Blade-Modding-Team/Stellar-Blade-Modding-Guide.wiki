@@ -107,4 +107,4 @@ Below will be the written version of this same guide.
 
 ## Installing Mod
 
-### Follow the steps [from this page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods) to install the mods.
+ Follow the steps [from this page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods) to install the mods.
