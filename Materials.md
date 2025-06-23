@@ -82,7 +82,11 @@ As long as you can find a different MI to instance off which has the properties 
 
 ![image](https://github.com/user-attachments/assets/ed53e8e8-68c0-44f1-9c00-0bb3ee1beb41)
 
-First, enable skinning cache in the project options.
+First enable skinning cache in the project options.
+
+> Edit> Project Setting> Engine(Rendering)> Optimizations> Enable `Support Compute Skin Cache`
+
+Restart your UE to apply changed settings.
 
 ![2](https://github.com/user-attachments/assets/aeb978e5-1fe1-4149-b3b4-08fdc3962b81)
 
