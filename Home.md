@@ -77,6 +77,10 @@ One experienced UE Modder & Researcher who provided the best solution of known b
 
 One new uprising website Developer and UE Modder who provided guidelines of using github.
 
+• -_[Lady-420](https://github.com/Lady-420)
+
+One passionate UE Modder who provide support for scripting in Audio section.
+
 • -_[Minervha](https://github.com/Minervha)_
 
 One experienced UE Modder who provided useful knowledges on Textures section.
@@ -123,5 +127,9 @@ One passionate UE Modder who provided solution for missing clothing physic bugs.
 • -_**kesshin7**_
 
 One passionate UE Modder who provided solution for missing clothing physic bugs.
+
+• -_**11001011**_
+
+One supportive UE modder who provider solution for armpit joint shadow bug.
 
 More to be added.
