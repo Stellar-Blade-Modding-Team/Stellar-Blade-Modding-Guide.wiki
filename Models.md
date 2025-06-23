@@ -746,7 +746,7 @@ Red is seams it merged, yellow are unmerged boundaries.
 
 You can do `Select all` in edit mode on your model, then `Select Boundary Loops` to limit to those seams. Then `merge by distance` those selected vertices. If you want to be extra safe you could separate your model by material first.
 
-Select your model> Edit Mode> Press A to Select all> Go Select> Select Loops> Select Boundary Lopps>
+> Select your model> Edit Mode> Press A to Select all> Go Select> Select Loops> Select Boundary Lopps>
 
 > Mesh> Merge> By Distance
 
