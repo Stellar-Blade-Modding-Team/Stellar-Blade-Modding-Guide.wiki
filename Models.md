@@ -742,7 +742,7 @@ You will see all the unmerged vertices display in yellow.
 
 After boundary loops are selected, Ctrl + E and select Mark Seam. It will mark the unmerged vertices as red. 
 
-![Capture5](https://github.com/user-attachments/assets/0a917abf-f3c9-42bc-89a6-a1d016fc5adb)
+![Capture5](https://github.com/user-attachments/assets/f2e6e31f-a378-4dbb-b031-d2ec20a6e81f)
 
 After the seams are selected, You can do `Merge By Distance` for those selected vertices. If you want to be extra safe you could separate your model by material first.
 
