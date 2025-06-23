@@ -732,13 +732,13 @@ Here's a video we made to show how to merge vertices in blender.
 
 https://github.com/user-attachments/assets/c355b3fc-9eda-46c6-a800-a9b9e12d4673
 
-To visualize merged and unmerged vertices with red color in Blender, you need to use Mark seam feature in Edit mode.
-
 > Select your model> Edit Mode> Press A(Select all)> Go Select> Select Loops> Select Boundary Loops>
 
 ![Capture](https://github.com/user-attachments/assets/8c4a76ad-3856-489b-870f-bd582504615e)
 
 You will see all the unmerged vertices display in yellow.
+
+To visualize merged and unmerged vertices with red color in Blender, you need to use Mark seam feature in Edit mode.
 
 After boundary loops are selected, Ctrl + E and select Mark Seam. It will mark the unmerged vertices as red. 
 
