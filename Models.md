@@ -711,4 +711,28 @@ For reference, here's the same bone from both armature, very small difference in
 Once done you can remove `.uemodel` armature.
 
 
+## Seams on model when import in UE & solution: 
+
+![image2](https://github.com/user-attachments/assets/e12cbcec-625b-4c6b-a69e-14a132247f63)
+
+
+### Method 1: Enable Import Normals (by Salt)
+
+When you import a uemodel/psk into blender, the mesh has it's vertices ripped along all UV seams (this is normal for game engines). It looks seamless in Blender because the mesh normals hide the seams. You can either merge all vertices in blender, or just import the normals in Unreal. But you probably want to import normals anyways because it affects the neck seam with the head mesh in game.
+
+When import your model in UE , change the Normal import method from Compute Normals to  `Import Normals`
+
+![Capture2](https://github.com/user-attachments/assets/cd5dd27d-b17d-482c-bb20-da7ad2b31848)
+
+### Method 2: Merge splited vertices (by Salt)
+
+When you export/import a model to unreal engine (or any game engine) the model is split along it's UV seams. If it wasn't split, the textures would stretch between UV islands from the vertices be in 2 different coordinates. When making the model it's safe to merge those seams, they were merged when the original artist worked on it.
+
+Red is seams it merged, yellow are unmerged boundaries.
+
+![image4](https://github.com/user-attachments/assets/9bdd3080-4c50-47a8-bcf8-65b0f389f2a8)
+
+you can do `select all` in edit mode, then `select boundary loops` to limit to those seams. Then `merge by distance` those selected vertices. If you want to be extra safe you could separate your model by material first.
+
+![image3](https://github.com/user-attachments/assets/fb52de9e-23e0-4266-babd-3429f552d26b)
 
