@@ -130,7 +130,7 @@ One passionate UE Modder who provided solution for missing clothing physic bugs.
 
 • -_**11001011**_
 
-One supportive UE modder who provider solution for armpit joint shadow bug.
+One helpful UE modder who provider solution for armpit joint shadow bug.
 
 • -_**Godefroy de Bouillon**_ 
 
