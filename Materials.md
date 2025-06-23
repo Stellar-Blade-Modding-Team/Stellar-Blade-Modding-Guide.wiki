@@ -82,7 +82,7 @@ As long as you can find a different MI to instance off which has the properties 
 
 ![image](https://github.com/user-attachments/assets/ed53e8e8-68c0-44f1-9c00-0bb3ee1beb41)
 
-### Solution by (11001011):
+Method 1: Enable Compute Skin Cache (found by 11001011):
 
 First enable skinning cache in the project options.
 
