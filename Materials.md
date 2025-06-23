@@ -19,7 +19,7 @@ We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI 
 
 ## Step 1: Installing plugin
 
-Move the (branch = ff7rebirth_ue426) into your Content/Python directory.
+Move the (branch = ff7rebirth_ue426) into your Content/Python directory. Create a folder named `Python` if there isn't.
 
 ![Screenshot_1617](https://github.com/user-attachments/assets/c6f6406f-073c-4fa1-9fe7-1160368e1e81)
 
