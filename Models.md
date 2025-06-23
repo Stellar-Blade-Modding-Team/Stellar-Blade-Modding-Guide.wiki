@@ -748,6 +748,5 @@ After the seams are selected, You can do `merge by distance` for those selected 
 
 > Mesh> Merge> By Distance
 
-![Capture3](https://github.com/user-attachments/assets/716fbe6d-4dc5-45ce-aaf3-645ddda70e58)
-
+![Capture3](https://github.com/user-attachments/assets/4e42c836-19db-4c4b-99c9-a2a4c03652c1)
 
