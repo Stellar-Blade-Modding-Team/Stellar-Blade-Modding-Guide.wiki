@@ -77,7 +77,7 @@ One experienced UE Modder & Researcher who provided the best solution of known b
 
 One new uprising website Developer and UE Modder who provided guidelines of using github.
 
-• -_[Lady-420](https://github.com/Lady-420)
+• -_[Lady-420](https://github.com/Lady-420)_
 
 One passionate UE Modder who provide support for scripting in Audio section.
 
