@@ -76,3 +76,17 @@ You can also replace an MI with your own custom MI which points to a different p
 As long as you can find a different MI to instance off which has the properties you want to inherit, then the best approach is to create a material, give it the name of that MI (whose properties you want to inherit), create an instance of it, and name the instance the same as the MI you want to replace (e.g., the one the mesh already points to). Then only include the instance in the chunk .
 
 
+# Known Bugs and Issues
+
+## Armpit joint shadow bug & solution:
+
+![image](https://github.com/user-attachments/assets/ed53e8e8-68c0-44f1-9c00-0bb3ee1beb41)
+
+First, enable skinning cache in the project options.
+
+![2](https://github.com/user-attachments/assets/aeb978e5-1fe1-4149-b3b4-08fdc3962b81)
+
+Enable Recalculate Tangents in the LOD0 in your Material property.
+
+![3](https://github.com/user-attachments/assets/bdbbb698-b6aa-4996-b17d-b151def7f601)
+
