@@ -728,7 +728,12 @@ When import your model in UE , change the Normal Import Method from `Compute Nor
 
 When you export/import a model to unreal engine (or any game engine) the model is split along it's UV seams. If it wasn't split, the textures would stretch between UV islands from the vertices be in 2 different coordinates. When making the model it's safe to merge those seams, they were merged when the original artist worked on it.
 
-To visualize merged and unmerged vertices with red and yellow colors in Blender,
+To visualize merged and unmerged vertices with red and yellow colors in Blender, you need to enable the "Seams" display option. In the 3D Viewport, press N to open the sidebar, then navigate to Mesh Display and check the Seams box. This will highlight the edges that have been marked as seams, allowing you to see where the mesh will be unwrapped. 
+
+1. Enter Edit Mode: Select your object and press Tab to enter Edit Mode. 
+2. Open the Sidebar: Press N to open the right-hand sidebar. 
+3. Locate Mesh Display: Scroll down to the Mesh Display panel. 
+4. Enable Seams: Check the box next to Seams. 
 
 Red is seams it merged, yellow are unmerged boundaries.
 
