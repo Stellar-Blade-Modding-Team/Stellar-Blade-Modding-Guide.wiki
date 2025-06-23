@@ -720,7 +720,7 @@ Once done you can remove `.uemodel` armature.
 
 When you import a uemodel/psk into blender, the mesh has it's vertices ripped along all UV seams (this is normal for game engines). It looks seamless in Blender because the mesh normals hide the seams. You can either merge all vertices in blender, or just import the normals in Unreal. But you probably want to import normals anyways because it affects the neck seam with the head mesh in game.
 
-When import your model in UE , change the Normal import method from Compute Normals to  `Import Normals`
+When import your model in UE , change the Normal Import Method from `Compute Normals` to  `Import Normals`
 
 ![Capture2](https://github.com/user-attachments/assets/cd5dd27d-b17d-482c-bb20-da7ad2b31848)
 
