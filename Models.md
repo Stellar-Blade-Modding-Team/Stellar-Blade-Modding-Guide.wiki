@@ -122,7 +122,7 @@ Disable `Add leaf bones` in Armature section and change other settings as the im
 ![Capture2](https://github.com/user-attachments/assets/b1108947-0265-4685-9124-d2e6e817e895)
 
 > [!WARNING]
-> If you are exporting head mesh with blendshapes (morph targets), you need to disable apply modifier.
+> If you are exporting head mesh with blendshapes (morph targets), you need to disable `Apply modifiers`.
 
 ![image](https://github.com/user-attachments/assets/c01f8e62-5916-44e1-90d5-8129eacab334)
 
