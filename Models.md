@@ -121,6 +121,12 @@ Disable `Add leaf bones` in Armature section and change other settings as the im
 ![Capture](https://github.com/user-attachments/assets/cd1b05aa-8a1a-44c8-9c7d-5ed3eb4a40bb)
 ![Capture2](https://github.com/user-attachments/assets/b1108947-0265-4685-9124-d2e6e817e895)
 
+> [!WARNING]
+> If you are exporting head mesh with blendshapes (morph targets), you need to disable apply modifier.
+
+![image](https://github.com/user-attachments/assets/c01f8e62-5916-44e1-90d5-8129eacab334)
+
+
 If there's no other objects aside your game model in the blender scene, you can export it right away but make sure the name is identical as what the model.uasset uses.
 
 > *example CH_P_EVE_09.fbx
