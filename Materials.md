@@ -86,9 +86,9 @@ First enable skinning cache in the project options.
 
 > Edit> Project Setting> Engine(Rendering)> Optimizations> Enable `Support Compute Skin Cache`
 
-Restart your UE to apply changed settings.
-
 ![2](https://github.com/user-attachments/assets/aeb978e5-1fe1-4149-b3b4-08fdc3962b81)
+
+Restart your UE to apply changed settings.
 
 Enable Recalculate Tangents in the LOD0 in your Material property.
 
