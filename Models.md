@@ -728,6 +728,10 @@ When import your model in UE , change the Normal Import Method from `Compute Nor
 
 When you export/import a model to unreal engine (or any game engine) the model is split along it's UV seams. If it wasn't split, the textures would stretch between UV islands from the vertices be in 2 different coordinates. When making the model it's safe to merge those seams, they were merged when the original artist worked on it.
 
+Here's a video we made to show how to merge vertices in blender.
+
+https://github.com/user-attachments/assets/c355b3fc-9eda-46c6-a800-a9b9e12d4673
+
 To visualize merged and unmerged vertices with red and yellow colors in Blender, you need to use Mark seam feature in Edit mode.
 
 > Select your model> Edit Mode> Press A to Select all> Go Select> Select Loops> Select Boundary Loops>
