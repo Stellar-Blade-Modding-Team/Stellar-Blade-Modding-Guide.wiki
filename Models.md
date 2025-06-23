@@ -728,22 +728,25 @@ When import your model in UE , change the Normal Import Method from `Compute Nor
 
 When you export/import a model to unreal engine (or any game engine) the model is split along it's UV seams. If it wasn't split, the textures would stretch between UV islands from the vertices be in 2 different coordinates. When making the model it's safe to merge those seams, they were merged when the original artist worked on it.
 
-To visualize merged and unmerged vertices with red and yellow colors in Blender, you need to enable the "Seams" display option. In the 3D Viewport, press N to open the sidebar, then navigate to Mesh Display and check the Seams box. This will highlight the edges that have been marked as seams, allowing you to see where the mesh will be unwrapped. 
+To visualize merged and unmerged vertices with red and yellow colors in Blender, you need to use Mark seam feature in Edit mode.
 
-1. Enter Edit Mode: Select your object and press Tab to enter Edit Mode. 
-2. Open the Sidebar: Press N to open the right-hand sidebar. 
-3. Locate Mesh Display: Scroll down to the Mesh Display panel. 
-4. Enable Seams: Check the box next to Seams. 
+> Select your model> Edit Mode> Press A to Select all> Go Select> Select Loops> Select Boundary Loops>
 
-Red is seams it merged, yellow are unmerged boundaries.
+You will see all the unmerged vertices display in yellow.
+
+After boundary loops are selected, Ctrl + E and select Mark Seam. It will mark the unmerged vertices as red.
+
+![image3](https://github.com/user-attachments/assets/fb52de9e-23e0-4266-babd-3429f552d26b)
+
+You can mark red as merged seams ,yellow are unmerged boundaries.
 
 ![image4](https://github.com/user-attachments/assets/9bdd3080-4c50-47a8-bcf8-65b0f389f2a8)
 
-You can do `Select all` in edit mode on your model, then `Select Boundary Loops` to limit to those seams. Then `merge by distance` those selected vertices. If you want to be extra safe you could separate your model by material first.
+After the seams are selected, You can do `merge by distance` for those selected vertices. If you want to be extra safe you could separate your model by material first.
 
-> Select your model> Edit Mode> Press A to Select all> Go Select> Select Loops> Select Boundary Lopps>
+> Select your model> Edit Mode> Press A to Select all> Go Select> Select Loops> Select Boundary Loops>
 
 > Mesh> Merge> By Distance
 
-![image3](https://github.com/user-attachments/assets/fb52de9e-23e0-4266-babd-3429f552d26b)
+
 
