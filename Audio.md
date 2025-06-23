@@ -1,7 +1,7 @@
 # Overview
 
 > [!IMPORTANT]
-> This section was written by our wiki team member [Tobi Rama](https://github.com/BruhLookAtThis). In this document we will be introducing how to import custom Audio files and replacing in game for Stellar Blade.
+> This section was written by our wiki team member [Tobi Rama](https://github.com/BruhLookAtThis) and [Lady-420](https://github.com/Lady-420). In this document we will be introducing how to import custom Audio files and replacing in game for Stellar Blade.
 
 # Workflow
 
@@ -68,4 +68,43 @@ Below will be the written version of this same guide.
 
 ## Converting Game Files Into .Wav Files
 
-### (To Be Continued, Watch The Video Tutorial In The Meantime)
+- Copy your desired uasset/uexp files and go to the  folder that is inside the SMT_SB folder.
+> Each audio files always comes in pair, a uasset file and a uexp file. Make sure to copy both for each audios.
+- If the files that you copied are directly from the "Sound" folder found in "0-BASE-GAME-Files-Will-Be-Here" folder, then you can paste them inside the "1-Put-Your-CUSTOM-Files-Here" folder directly. But if your files are copied from the "L10N" folder instead, for example en folder, then you need to paste them inside the specific language folder that you will find in "PLACE-LANGUAGE-SPECIFIC-FILES-INSIDE-HERE".
+- Go back to the terminal and press "Enter" to go back to the main menu.
+- Press "2" on the keyboard to select option 2 (\*CONVERT\* Uaaset/Uexp Files To Wavs) and then press "Enter".
+- Since you already put the files in the required folder, you can just press "Enter" again and wait for it to be done.
+- In the SMT_SB folder, you will find a "x2-CONVERTED-Wav-Files-Are-Here" folder and it follows the same folder structure as the one you pasted in, so inside this you will find the converted wav files that you can double click and listen.
+
+## Making Audio Mod
+
+- Play the Wav files to determine which audio(s) you want to replace.
+- Get the custom audio wav file(s) that you want to use and rename it/them with the name(s) of the audio you want to replace.
+- Move the custom audio file(s) into "1-Put-Your-CUSTOM-Files-Here" folder according to the language.
+> If you want to silence a sound effect or dialogue or anything else, then copy those audios and go to "x100-EXTRA-Stuff-Is-In-Here" > "x102-SILENT-Stuff-Is-In-Here-(EXTRA)" > "A-Put-Files-To-Make-SILENT-Here" and then paste the files according to the language.
+
+> If you want to know/test which sound is played when, then copy those audios and go to "x100-EXTRA-Stuff-Is-In-Here" > "x103-TEST-Stuff-Is-In-Here-(EXTRA)" > "A-Put-Files-To-Make-TESTs-Here" and then paste the files according to the language.
+- Go back to the terminal and press "Enter" to go back to the main menu.
+- Type "1" on the keyboard to select option 1 (\*ORGANIZE\* Your Files Into Their Correct Folders) and then press "Enter".
+> For the silent ones, type "102" on keyboard to select option 102 (Create \*SILENT\* Versions Of Your Files) and then press "Enter".
+
+> For the test ones, type "103" on keyboard to select option 103 (Create \*TEST\* Versions Of Your Files) and then press "Enter".
+- Press "Enter" again after it's done.
+- In the SMT_SB folder, you will find a "x1-New-ORGANIZED-Files-Are-Here" folder, open it. You will find all your audio files organized into folders.
+> The silent ones will be inside "B-Your-New-SILENT-Files-Are-Here" Folder which was beside the "A-Put-Files-To-Make-SILENT-Here" folder earlier.
+
+> The test ones will be inside "B-Your-New-TEST-Files-Are-Here" Folder which was beside the "A-Put-Files-To-Make-TESTs-Here" folder earlier. Add "Title" in the sorting of windows folder so that you can see which number it will say.
+- Open Unreal Engine and drag and drop the organized folders onto Unreal Engine.
+- Type ".wav" in the filter to show all the audio files.
+- Select all the files and right click.
+- Hover over "Asset Actions" and then select "Assign to Chunk".
+- Put any number except 0 in the menu that popped up and press "Ok". For example, 199.
+- Click on "Save all" and then "Save Selected".
+- Click on "File" > "Package Project" > "Windows" > Select the folder you made the project in the beginning. Wait till it's done.
+- Click on "Show Output log" on the notification that said "Package Complete".
+- Near the bottom of the log, there will be "Copying NonUFSFiles to staging directory", copy the directory beside it and then close the log.
+- Go to the directory that you copied and you will find "SB>Content>Paks" where the you will find the mod files that has the same chunk number that you used earlier (that 199 for example)
+
+## Installing Mod
+
+### Follow the steps [from this page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Installing-Mods) to install the mods.
