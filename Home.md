@@ -132,4 +132,8 @@ One passionate UE Modder who provided solution for missing clothing physic bugs.
 
 One supportive UE modder who provider solution for armpit joint shadow bug.
 
+• -_**Godefroy de Bouillon**_ 
+
+One passionate UE Modder who provided support and tips for documents.
+
 More to be added.
