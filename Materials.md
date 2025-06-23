@@ -94,7 +94,7 @@ Restart your UE to apply changed settings.
 
 Enable Recalculate Tangents in the LOD0 in your material property.
 
-Double click on Skeleton mesh> Asset Details> LOD0> `Enable Recalculate Tangents`
+> Double click on Skeleton mesh> Asset Details> LOD0> `Enable Recalculate Tangents`
 
 ![3](https://github.com/user-attachments/assets/bdbbb698-b6aa-4996-b17d-b151def7f601)
 
