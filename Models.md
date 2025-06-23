@@ -728,6 +728,18 @@ When import your model in UE , change the Normal Import Method from `Compute Nor
 
 When you export/import a model to unreal engine (or any game engine) the model is split along it's UV seams. If it wasn't split, the textures would stretch between UV islands from the vertices be in 2 different coordinates. When making the model it's safe to merge those seams, they were merged when the original artist worked on it.
 
+To visualize merged and unmerged vertices with red and yellow colors in Blender, you can utilize vertex colors and a custom shader. First, assign vertex colors to your mesh, using one color for merged vertices and another for unmerged ones. Then, create a shader that displays these vertex colors based on their proximity or other criteria. 
+
+How to Assign Vertex Colors:
+
+1. Enter Edit Mode for your object.
+2. Select the vertices you want to color (e.g., merged vertices can be one color, unmerged another).
+3. In the Object Data Properties panel (under Vertex Colors), add a new Vertex Color layer.
+4. Switch to Vertex Paint mode.
+5. Use the color picker to choose your desired colors for merged and unmerged vertices.
+6. Paint the corresponding vertices with their respective colors.
+7. Return to Edit Mode.
+
 Red is seams it merged, yellow are unmerged boundaries.
 
 ![image4](https://github.com/user-attachments/assets/9bdd3080-4c50-47a8-bcf8-65b0f389f2a8)
