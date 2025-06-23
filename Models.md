@@ -740,9 +740,9 @@ To visualize merged and unmerged vertices with red color in Blender, you need to
 
 You will see all the unmerged vertices display in yellow.
 
-After boundary loops are selected, Ctrl + E and select Mark Seam. It will mark the unmerged vertices as red. You can mark red as merged seams ,yellow are unmerged boundaries.
+After boundary loops are selected, Ctrl + E and select Mark Seam. It will mark the unmerged vertices as red. 
 
-![image4](https://github.com/user-attachments/assets/9bdd3080-4c50-47a8-bcf8-65b0f389f2a8)
+![Capture5](https://github.com/user-attachments/assets/0a917abf-f3c9-42bc-89a6-a1d016fc5adb)
 
 After the seams are selected, You can do `Merge By Distance` for those selected vertices. If you want to be extra safe you could separate your model by material first.
 
