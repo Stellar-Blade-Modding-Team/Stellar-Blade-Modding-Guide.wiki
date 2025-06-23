@@ -732,7 +732,7 @@ Red is seams it merged, yellow are unmerged boundaries.
 
 ![image4](https://github.com/user-attachments/assets/9bdd3080-4c50-47a8-bcf8-65b0f389f2a8)
 
-you can do `select all` in edit mode, then `select boundary loops` to limit to those seams. Then `merge by distance` those selected vertices. If you want to be extra safe you could separate your model by material first.
+You can do `select all` in edit mode, then `select boundary loops` to limit to those seams. Then `merge by distance` those selected vertices. If you want to be extra safe you could separate your model by material first.
 
 ![image3](https://github.com/user-attachments/assets/fb52de9e-23e0-4266-babd-3429f552d26b)
 
