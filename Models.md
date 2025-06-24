@@ -231,14 +231,14 @@ Click on the model.uasset in Fmodel:
 
 ![Capture2](https://github.com/user-attachments/assets/903e3adf-fa7b-4de8-a2a6-2f85118bb499)
 
-> Right click on your skeleton mesh in UE> Create> Anim blueprint
+> Right click on your Skeleton Mesh in UE> Create> Anim Blueprint
 
 
 ![Capture2](https://github.com/user-attachments/assets/78b52523-08ee-4a62-a1df-d6f75e64ba2f)
 
 Rename the created dummy AnimBP following by inspecting in fmodel.
 
-Click on Skeleton Mesh and assign created AnimBP in Post Process animation Blueprint 
+Click on Skeleton Mesh and assign created AnimBP in Post Process Animation Blueprint 
 
 ![Capture3](https://github.com/user-attachments/assets/a9120a0a-8c2d-4e3a-a16b-59f892755631)
 
