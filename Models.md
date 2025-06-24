@@ -171,7 +171,8 @@ To import your model.fbx inside Uproject, you can simply drag and drop it to the
 
 Keep the import setting window as what the image showed below:
 
-![image22](https://github.com/user-attachments/assets/fb55ab50-8f39-496a-9b5c-3590844ea5f3)
+![Capture4](https://github.com/user-attachments/assets/1b151300-6418-4972-a909-17951f21ebb8)
+
 
 > [!NOTE]
 > Keep in mind that if its your first time import fbx file in UE, there won't be any existed `Skeleton` in the option to assign because you first need a mesh in unreal for the skeleton to be generated. You can continue without skeleton in option menu for the first time.
