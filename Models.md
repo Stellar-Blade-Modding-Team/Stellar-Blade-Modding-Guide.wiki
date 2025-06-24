@@ -231,6 +231,12 @@ Click on the model.uasset in Fmodel:
 
 ![Capture2](https://github.com/user-attachments/assets/903e3adf-fa7b-4de8-a2a6-2f85118bb499)
 
+> Right click on your skeleton mesh in UE> Create> Anim blueprint> Create and Assign
+
+![Capture2](https://github.com/user-attachments/assets/da4a8a09-3e01-4738-b2ac-31d4d47107cd)
+
+
+
 > [!WARNING]
 > If you assign dummy AnimBP you basically can't add your own post process physics, for example making physics with spring controllers. However for reimport original model from the game, you need to create a dummy AnimBP for your Skeleton Mesh and assign with it. Otherwise your mesh will have missing bone physics in game. But this wont bring back physic from the model that's using chaoscloth. Make sure to follow the name and filepath for your dummy AnimBP if you just want to reimport original models.  Make your own choice what's good for your mods and decide if you want to assign it or not.
 
