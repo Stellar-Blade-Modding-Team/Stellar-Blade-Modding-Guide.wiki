@@ -252,7 +252,7 @@ Assign the created AnimBP with your Skeleton Mesh.
 
 ![Capture3](https://github.com/user-attachments/assets/a9120a0a-8c2d-4e3a-a16b-59f892755631)
 
-
+Move it to Blueprints folder.
 
 
 
