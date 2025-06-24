@@ -240,11 +240,16 @@ Rename the created dummy AnimBP following by inspecting in fmodel.
 
 > *example CH_P_EVE_01_Skeleton_AnimBlueprint> CH_P_EVE_09_AnimBP
 
-![NVIDIA_Overlay_YKwbMpwjlm](https://github.com/user-attachments/assets/07e045c2-b201-45c4-b45a-a8c673a51175)
+![Capture](https://github.com/user-attachments/assets/e5110a3b-6c64-41a8-81a4-bdf5f9b2d3a2)
 
-Click on Skeleton Mesh and assign created AnimBP in `Post Process Animation Blueprint`
+Assign the created AnimBP with your Skeleton Mesh.
+
+> Double click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your created ABP> Save All
 
 ![Capture3](https://github.com/user-attachments/assets/a9120a0a-8c2d-4e3a-a16b-59f892755631)
+
+
+
 
 
 > [!WARNING]
@@ -329,17 +334,7 @@ Creating a Custom Post Process Animation Blueprint to Flip our Bones.
 
 1. Right Click your Model(Skeleton Mesh) and create a new Animation Blueprint, alternatively you can Right Click in your Content Browser, then go to Animation > Animation Blueprint and then select the SB Skeleton.
 
-Rename the created ABP to what the game has for your model.
-
-> *example CH_P_EVE_09_AnimBP
-
-![Capture](https://github.com/user-attachments/assets/e5110a3b-6c64-41a8-81a4-bdf5f9b2d3a2)
-
-Double click on your Skeleton Mesh. 
-
-> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your created ABP> Save All
-
-![Capture](https://github.com/user-attachments/assets/e9fc5e8b-fd14-4c8b-bf91-ab33b7ae704e)
+Rename the created ABP to what the game has for your model. Assign it to the Skeleton Mesh.
 
 ### Step 2: AnimBP Workflow
 
