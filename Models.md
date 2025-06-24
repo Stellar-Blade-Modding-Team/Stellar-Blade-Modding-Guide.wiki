@@ -180,7 +180,10 @@ Keep the import setting window as what the image showed below:
 > [!WARNING]
 > For head mesh import from Stellar Blade you need to have `Import morph Targets` option togged on or the shapekeys on head mesh will be missing during import in UE (static facial animation in game).
 
-![Capture2](https://github.com/user-attachments/assets/a413d322-8c6d-4fd9-8cba-be7eac01bcc3)
+![Capture666](https://github.com/user-attachments/assets/ed1e1cef-cf4a-4c8b-9edd-63b8ebff1b95)
+
+
+
 
 > Click "Import All"
 
