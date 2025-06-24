@@ -240,6 +240,8 @@ Rename the created dummy AnimBP following by inspecting in fmodel.
 
 > *example CH_P_EVE_01_Skeleton_AnimBlueprint> CH_P_EVE_09_AnimBP
 
+![NVIDIA_Overlay_YKwbMpwjlm](https://github.com/user-attachments/assets/07e045c2-b201-45c4-b45a-a8c673a51175)
+
 Click on Skeleton Mesh and assign created AnimBP in `Post Process Animation Blueprint`
 
 ![Capture3](https://github.com/user-attachments/assets/a9120a0a-8c2d-4e3a-a16b-59f892755631)
