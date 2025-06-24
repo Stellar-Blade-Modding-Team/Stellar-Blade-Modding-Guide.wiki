@@ -238,7 +238,7 @@ Click on the model.uasset in Fmodel:
 
 Rename the created dummy AnimBP following by inspecting in fmodel.
 
-Click on Skeleton mesh and assign created AnimBP in Post Process animation Blueprint 
+Click on Skeleton Mesh and assign created AnimBP in Post Process animation Blueprint 
 
 ![Capture3](https://github.com/user-attachments/assets/a9120a0a-8c2d-4e3a-a16b-59f892755631)
 
