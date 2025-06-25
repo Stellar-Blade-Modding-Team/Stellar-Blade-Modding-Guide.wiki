@@ -788,6 +788,11 @@ This is the default positioning after importing the original body and head model
 
 1. In Blender, enable Vertex Snapping and snap all torso vertices connected to the neck onto the neck vertices to ensure perfect alignment.
 
+
+https://github.com/user-attachments/assets/04d04d19-00dd-4e6f-8253-5d265369dd33
+
+An example of adjusted vertice position:
+
 ![image5](https://github.com/user-attachments/assets/dcca155a-b067-4c6d-816e-ab8b284a705f)
 
 Export as FBX → Import to UE → Package the mod via standard workflow.
