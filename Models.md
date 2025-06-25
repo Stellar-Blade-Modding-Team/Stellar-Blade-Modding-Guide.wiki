@@ -783,9 +783,16 @@ When you extract the mesh from Fmodel and reimport back to blender, the seam cam
 
 ![image2](https://github.com/user-attachments/assets/4c9d5788-0cf9-4efa-b5c3-735eb4036fdb)
 
-This method essentially requires exporting and moving vertices twice. It might seem tedious, but it works.
+This method essentially requires exporting and moving vertices twice. It might seem tedious, but it works. You need to have the head mesh in blender scene for reference.
+
+This is the default positioning after importing the original body and head models without any modifications.
+
+![image4](https://github.com/user-attachments/assets/8396556a-0890-45a2-b52d-223364301a65)
+
 
 1. In Blender, enable Vertex Snapping and snap all torso vertices connected to the neck onto the neck vertices to ensure perfect alignment.
+
+![image5](https://github.com/user-attachments/assets/dcca155a-b067-4c6d-816e-ab8b284a705f)
 
 Export as FBX → Import to UE → Package the mod via standard workflow.
 
