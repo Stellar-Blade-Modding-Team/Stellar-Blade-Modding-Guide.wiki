@@ -767,7 +767,7 @@ After the seams are selected, You can do `Merge By Distance` for those selected 
 
 ![Capture3](https://github.com/user-attachments/assets/4e42c836-19db-4c4b-99c9-a2a4c03652c1)
 
-Method 3: Vertex Snapping twice (by Kirisame_Morisa)
+### Method 3: Vertex Snapping twice (by Kirisame_Morisa)
 
 ![image](https://github.com/user-attachments/assets/a4aa25e8-c3bf-4815-9ae7-a35d032bc2f9)
 
