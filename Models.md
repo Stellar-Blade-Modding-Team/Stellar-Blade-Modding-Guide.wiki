@@ -813,7 +813,7 @@ You will see the vertices still won't fully align, but the offset distance will 
 
 ![image3](https://github.com/user-attachments/assets/4a883d6f-ea8e-401e-b515-37e04fa43767)
 
-A proof that the first import doesn't applies the adjustment from vertex snapping, but the 2nd import saved the adjustment, you can export the mod file once again and import back to blender. We will see the adjustment from your 2nd attempt is saved. 
+A proof that the first import doesn't applies the adjustment from vertex snapping, but the 2nd import saved the adjustment, you can extract the mod file once again and import the mesh back to blender. We will see the adjustment from your 2nd attempt is saved. 
 
 ![image7](https://github.com/user-attachments/assets/73e4cf57-eef8-4784-9bd9-567e2399470c)
 
