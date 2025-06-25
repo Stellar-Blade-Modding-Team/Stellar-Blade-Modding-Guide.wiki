@@ -812,7 +812,7 @@ A proof that the first import doesnt applies the adjustment from vertex snapping
 
 ![image7](https://github.com/user-attachments/assets/73e4cf57-eef8-4784-9bd9-567e2399470c)
 
-As image showed same as the second import, still shifted by -0.000234 mm 
+As image showed the result is same as the second import, still shifted by -0.000234 mm 
 
 
 
