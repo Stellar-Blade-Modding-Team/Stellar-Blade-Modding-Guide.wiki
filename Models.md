@@ -803,7 +803,7 @@ Export as FBX → Import to UE → Package the mod via standard workflow.
 
 ![image6](https://github.com/user-attachments/assets/9ff80ced-0013-4cbc-b767-db37670745be)
 
-Repeat Step 1: Snap torso vertices to neck vertices again (You can see it's still moved by -0.000234 mm)
+Repeat Step 1: Snap torso vertices to neck vertices again (You can see it's moved by -0.000234 mm)
 
 ![image7](https://github.com/user-attachments/assets/1dfa4c9f-e228-4285-930b-e50708df719b)
 
