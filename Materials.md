@@ -104,8 +104,6 @@ when you enable setting in LOD 0, the default is green channel  "Recompute Tange
 
 ![image2](https://github.com/user-attachments/assets/6c98dde3-e8e0-4a0f-a41b-c89255dca5cb)
 
-That means we need to have the neck part on body to have green as vertex color.
-
 Go to blender. enter vertex paint mode, use full 1.0 green with max brightness
 
 ![image3](https://github.com/user-attachments/assets/86ba9d70-2fda-4fc6-9b9c-d7963c6a4e3f)
