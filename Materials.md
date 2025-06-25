@@ -116,7 +116,8 @@ Select your model in object mode> Enter vertex paint mode> It's easier to see if
 
 Use full 1.0 green with max brightness: Hex code `#00FF00`. Paint the whole body to green expect neck line part , leave it as black.
 
-![Capture2](https://github.com/user-attachments/assets/01799bdb-8470-4f78-8ef4-3a310416c156)
+![2](https://github.com/user-attachments/assets/7f046627-57c5-4192-bdba-c938ee4b4460)
+
 
 
 
