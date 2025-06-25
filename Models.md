@@ -771,7 +771,7 @@ After the seams are selected, You can do `Merge By Distance` for those selected 
 
 ![image](https://github.com/user-attachments/assets/a4aa25e8-c3bf-4815-9ae7-a35d032bc2f9)
 
-You might have already done everything correct as said below but it still have seams.
+You might have already done everything correct as said below but it still have seams when try to import a body to align with head in game.
 
 > Imported to Blender using .uemodel>
 
