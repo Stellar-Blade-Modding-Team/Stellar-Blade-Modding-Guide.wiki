@@ -773,9 +773,9 @@ After the seams are selected, You can do `Merge By Distance` for those selected 
 
 You might have already done everything correct as said below but it still have seams.
 
-> Imported to Blender using .uemodel
+> Imported to Blender using .uemodel>
 
-> Exported with FBX Exporter Fixes (selected Face Smoothing under Geometry settings)
+> Exported with FBX Exporter Fixes (selected Face Smoothing under Geometry settings)>
 
 > Imported to UE with 'Import Normals' enabled
 
