@@ -110,13 +110,14 @@ In UE, when you enable setting in LOD 0 , the default is green channel  "Recompu
 
 ![image2](https://github.com/user-attachments/assets/6c98dde3-e8e0-4a0f-a41b-c89255dca5cb)
 
-Go to blender. Enter vertex paint mode> Use full 1.0 green with max brightness: Hex code `#00FF00`
+Go to blender. Enter vertex paint mode> Use full 1.0 green with max brightness: Hex code `#00FF00`. 
 
-![image3](https://github.com/user-attachments/assets/86ba9d70-2fda-4fc6-9b9c-d7963c6a4e3f)
+![Capture](https://github.com/user-attachments/assets/0334c254-e5a8-4abf-b74f-37e71960848a)
 
 It's easier to see if you set viewport lighting to flat. Paint the whole body to green expect neck line part , leave it as black.
 
-![Capture3](https://github.com/user-attachments/assets/4fb7ac6a-4fa8-4999-866e-b6aa8bbde7d1)
+![Capture2](https://github.com/user-attachments/assets/01799bdb-8470-4f78-8ef4-3a310416c156)
+
 
 
 
