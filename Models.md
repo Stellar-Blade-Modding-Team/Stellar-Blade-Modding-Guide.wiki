@@ -785,13 +785,13 @@ When you extract the mesh from Fmodel and reimport back to blender, the seam cam
 
 This method essentially requires exporting and moving vertices twice. It might seem tedious, but it works.
 
-In Blender, enable Vertex Snapping and snap all torso vertices connected to the neck onto the neck vertices to ensure perfect alignment.
+1. In Blender, enable Vertex Snapping and snap all torso vertices connected to the neck onto the neck vertices to ensure perfect alignment.
 
 Export as FBX → Import to UE → Package the mod via standard workflow.
 
-Place the packaged mod in the game's /Paks folder → Use FModel to extract this mod's mesh.
+2. Place the packaged mod in the game's /Paks folder → Use FModel to extract this mod's mesh.
 
-Re-import to Blender and repeat Step 1: Snap torso vertices to neck vertices again.
+3. Re-import to Blender and repeat Step 1: Snap torso vertices to neck vertices again.
 
 You will see the vertices still won't fully align, but the offset distance will be significantly smaller than the first attempt.
 
