@@ -106,7 +106,7 @@ However for custom model, you need your model painted with green vertex color. T
 ![image1](https://github.com/user-attachments/assets/ec85684a-d640-4618-b4dd-b598f7bebc80)
 
 
-IN UE, when you enable setting in LOD 0, the default is green channel  "Recompute Tangent Green". In Fmodel you can see game devs use this setting.
+In UE, when you enable setting in LOD 0 , the default is green channel  "Recompute Tangent Green". In Fmodel you can see game devs use this setting.
 
 ![image2](https://github.com/user-attachments/assets/6c98dde3-e8e0-4a0f-a41b-c89255dca5cb)
 
