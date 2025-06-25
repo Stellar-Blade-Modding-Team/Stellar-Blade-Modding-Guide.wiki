@@ -767,3 +767,33 @@ After the seams are selected, You can do `Merge By Distance` for those selected 
 
 ![Capture3](https://github.com/user-attachments/assets/4e42c836-19db-4c4b-99c9-a2a4c03652c1)
 
+Method 3: Vertex Snapping twice (by Kirisame_Morisa)
+
+![image](https://github.com/user-attachments/assets/a4aa25e8-c3bf-4815-9ae7-a35d032bc2f9)
+
+You might have already done everything correct as said below but it still have seams.
+
+> Imported to Blender using .uemodel
+
+> Exported with FBX Exporter Fixes (selected Face Smoothing under Geometry settings)
+
+> Imported to UE with 'Import Normals' enabled
+
+When you extract the mesh from Fmodel and reimport back to blender, the seam came back.
+
+![image2](https://github.com/user-attachments/assets/4c9d5788-0cf9-4efa-b5c3-735eb4036fdb)
+
+This method essentially requires exporting and moving vertices twice. It might seem tedious, but it works.
+
+In Blender, enable Vertex Snapping and snap all torso vertices connected to the neck onto the neck vertices to ensure perfect alignment.
+
+Export as FBX → Import to UE → Package the mod via standard workflow.
+
+Place the packaged mod in the game's /Paks folder → Use FModel to extract this mod's mesh.
+
+Re-import to Blender and repeat Step 1: Snap torso vertices to neck vertices again.
+
+You will see the vertices still won't fully align, but the offset distance will be significantly smaller than the first attempt.
+
+![image3](https://github.com/user-attachments/assets/4a883d6f-ea8e-401e-b515-37e04fa43767)
+
