@@ -798,8 +798,11 @@ Export as FBX → Import to UE → Package the mod via standard workflow.
 
 ![image6](https://github.com/user-attachments/assets/9ff80ced-0013-4cbc-b767-db37670745be)
 
+Repeat Step 1: Snap torso vertices to neck vertices again 
 
-Repeat Step 1: Snap torso vertices to neck vertices again and import to UE> Package
+![image7](https://github.com/user-attachments/assets/1dfa4c9f-e228-4285-930b-e50708df719b)
+
+Export FBX and import to UE> Package
 
 You will see the vertices still won't fully align, but the offset distance will be significantly smaller than the first attempt.
 
