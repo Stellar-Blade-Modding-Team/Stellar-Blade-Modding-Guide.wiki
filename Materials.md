@@ -99,3 +99,19 @@ Enable Recalculate Tangents in the LOD0 in your material property.
 ![3](https://github.com/user-attachments/assets/bdbbb698-b6aa-4996-b17d-b151def7f601)
 
 Click `Save All`.
+
+when you enable setting in LOD 0, the default is green channel  "Recompute Tangent Green". Game devs use this setting.
+
+That means we need to have the neck part on body to have green as vertex color.
+
+Go to blender. enter vertex paint mode, use full 1.0 green with max brightness
+
+![image3](https://github.com/user-attachments/assets/86ba9d70-2fda-4fc6-9b9c-d7963c6a4e3f)
+
+It's easier to see if you set viewport lighting to flat. Paint the whole body to green expect neck line part , leave it as black.
+
+![image4](https://github.com/user-attachments/assets/3b45b316-b246-4887-a0f5-cedd89b6c696)
+
+
+
+
