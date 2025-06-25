@@ -136,4 +136,8 @@ One helpful UE modder who provider solution for armpit joint shadow bug.
 
 One passionate UE Modder who provided support and tips for documents.
 
+• -_**Kirisame_Morisa**_ 
+
+One helpful UE modder who provider solution for neck seam bug.
+
 More to be added.
