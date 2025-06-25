@@ -779,10 +779,6 @@ You might have already done everything correct as said below but it still have s
 
 > Imported to UE with 'Import Normals' enabled
 
-When you extract the mesh from Fmodel and reimport back to blender, the seam came back.
-
-![image2](https://github.com/user-attachments/assets/4c9d5788-0cf9-4efa-b5c3-735eb4036fdb)
-
 This method essentially requires exporting and moving vertices twice. It might seem tedious, but it works. You need to have the head mesh in blender scene for reference.
 
 This is the default positioning after importing the original body and head models without any modifications.
@@ -798,7 +794,12 @@ Export as FBX → Import to UE → Package the mod via standard workflow.
 
 2. Place the packaged mod in the game's /Paks folder → Use FModel to extract this mod's mesh.
 
-3. Re-import to Blender and repeat Step 1: Snap torso vertices to neck vertices again.
+3. Re-import to Blender you will see the seam came back.
+
+![image6](https://github.com/user-attachments/assets/9ff80ced-0013-4cbc-b767-db37670745be)
+
+
+Repeat Step 1: Snap torso vertices to neck vertices again and import to UE> Package
 
 You will see the vertices still won't fully align, but the offset distance will be significantly smaller than the first attempt.
 
