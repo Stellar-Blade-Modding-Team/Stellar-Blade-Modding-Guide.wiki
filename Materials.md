@@ -116,7 +116,7 @@ Go to blender. Enter vertex paint mode> Use full 1.0 green with max brightness: 
 
 It's easier to see if you set viewport lighting to flat. Paint the whole body to green expect neck line part , leave it as black.
 
-![image4](https://github.com/user-attachments/assets/3b45b316-b246-4887-a0f5-cedd89b6c696)
+![Capture3](https://github.com/user-attachments/assets/4fb7ac6a-4fa8-4999-866e-b6aa8bbde7d1)
 
 
 
