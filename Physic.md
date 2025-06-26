@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/358d32d9-7ef5-4423-a861-217d79498394
 
 ### For custom model
 
-You will need to have your "ready for physic" mesh pieces parented to the Armature. If its for a dress for example, You are going to add cloth physics to main part of the dress later in UE . So, In blender you should assign weight with the correct vertex weights and bone on your dress since we need cloth physics below the hip '`Bip001-Pelvis`. That means your dress will follow the movement of your characters Hip bones.
+You will need to have your "ready for physic" mesh pieces parented to the Armature. If its for a dress for example, You are going to add cloth physics to main part of the dress later in UE . So, In blender you should assign the correct vertex weights and bone on your dress since we need cloth physics below the hip '`Bip001-Pelvis`. That means your dress will follow the movement of your characters Hip bones. For collision you also need to assign leg weights on your dress. 
 
 ![image](https://github.com/user-attachments/assets/62d9c507-9c37-47cd-a71e-786ee7591550)
 
