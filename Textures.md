@@ -158,7 +158,7 @@ After texture extraction, simply open the texture with Photoshop and make your e
 ![Capture5](https://github.com/user-attachments/assets/672a9c29-919a-457c-a5f0-a93b98bfb5dc)
 
 > [!NOTE]
-> If you tried to save as `.tga` but didn't find the option to it, its because the setting is disabled by default.  change preference > File Handling > Turn on Enable Legacy "Save as". Make sure the image > mode > set at 8-bits/channel. You can also do "save a copy" instead.
+> If you tried to save as `.tga` but didn't find the option to it, its because the setting is disabled by default.  Change preference > File Handling > Turn on Enable Legacy "Save as". Make sure the image > mode > set at 8-bits/channel. You can also do "save a copy" instead.
 
 
 
