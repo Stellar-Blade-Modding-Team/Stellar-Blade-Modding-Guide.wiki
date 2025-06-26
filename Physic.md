@@ -52,7 +52,7 @@ https://github.com/user-attachments/assets/50c0e3e3-c73a-4557-9c6d-a7f498fa226f
 
 
 
-Once you imported model in UE, Move everything to its folder and make sure names are correct by [Inpsecting asset info](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection). 
+Once you imported model in UE, Move everything to right folder and make sure names are correct by [Inpsecting asset info](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection). 
 
 Double click on the skeleton mesh. Enable `Select Section`.
 
