@@ -248,7 +248,7 @@ To bring the physic back from missing, you'll have to weight-paint that part of 
 
 ![image3](https://github.com/user-attachments/assets/8f9875ed-2c5f-4b5e-b4f7-6b208b581fe9)
 
-By weight painting on the part that has physics missing, it means the new physics you made wont have the same result as what the original physic game has on your mesh.
+By weight painting on the part that has physics missing in UE, it means the new physics you made wont have the same result as what the original physic game has on the mesh part. By making your own customized cloth sim physic on the cloth, it will at least not be static anymore.
 
 ### Method 2: Assign dummy Animation Blueprints(found by Swood Aneue/kesshin7/[Minervha](https://github.com/Minervha))
 
