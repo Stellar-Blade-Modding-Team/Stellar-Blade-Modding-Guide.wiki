@@ -91,7 +91,7 @@ Work in progress.
 
 
 
-# Cloth System (Chaos Cloth)
+# Chaos Cloth System 
 
 > [!NOTE]
 > The cloth system doesn't directly use bones for simulating cloth physics. Instead, it utilizes a particle-based system called Chaos Cloth, which simulates the behavior of cloth by treating it as a collection of interconnected particles. While bones are used for the underlying skeletal mesh and its animation, the cloth simulation itself is independent and interacts with the skeletal mesh through collision and influence. 
