@@ -172,8 +172,11 @@ For example `EVE_Costume_Temp_Inner_Skin_A`is the one await for replacement for 
 
 # Importing to UE
 
+
 > [!NOTE]
-> Before you import anything in UE, you need to build the folder structure in UE that corresponded to what you saw in fmodel for the texture you replacing. Names of sub folders in UE must be identical as the game has or it won't work. 
+> First make sure you completed the step of [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject). Before you import anything in UE, you need to build the folder structure in UE that corresponded to what you saw in fmodel for the texture you replacing. Names of sub folders in UE must be identical as the game has or it won't work. 
+
+
 
 > *example CH_P_EVE_09_Map01_D
 
