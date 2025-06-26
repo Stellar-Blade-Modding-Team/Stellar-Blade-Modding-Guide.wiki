@@ -19,11 +19,11 @@ For bone physic, currently we don't have kawaii addon working for Stellar Blade 
 
 ### For in game model
 
-In game model often have every thing parented and weighted properly since the game use both bone and cloth system as a combination. We will use 'CH_P_EVE_09' Diving Suit as example, the Wings will lost its physic during reimport in UE since its using Chaos Cloth. we will manually paint the physic back on the wings in UE to show you how it works with cloth simulation.
+In game model often have every thing parented and weighted properly since the game use both bone and cloth system as a combination. We will use `CH_P_EVE_09` Diving Suit as example, the Wings will lost its physic during reimport in UE since its using Chaos Cloth. we will manually paint the physic back on the wings in UE to show you how it works with cloth simulation.
 
 ### For custom model
 
-You will need to have your "ready for physic" mesh pieces parented to the Armature. If its for a dress for example, You are going to add cloth physics to bottom of the dress in UE later. So, In blender you should assign weight with the correct vertex weights and bone on your dress since we need cloth physics below the hip 'Bip001-Pelvis'. That means your dress will follow the movement of your characters Hip bones.
+You will need to have your "ready for physic" mesh pieces parented to the Armature. If its for a dress for example, You are going to add cloth physics to bottom of the dress in UE later. So, In blender you should assign weight with the correct vertex weights and bone on your dress since we need cloth physics below the hip '`Bip001-Pelvis`. That means your dress will follow the movement of your characters Hip bones.
 
 ![image](https://github.com/user-attachments/assets/62d9c507-9c37-47cd-a71e-786ee7591550)
 
