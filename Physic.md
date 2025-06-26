@@ -271,3 +271,27 @@ If you assign dummy AnimBP to your Skeleton Mesh, you basically can't add your o
 
 Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
+
+## Ragdoll bug with PhysicsAsset & solution: 
+
+
+https://github.com/user-attachments/assets/97f09897-33d8-4972-89fe-f5ee02ef832b
+
+
+> [!NOTE]
+> If you have PhysicsAssset renamed correctly according to Fmodel and added it in your PrimaryAssetLabel from step of [packaging mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods), It might leads to ragdoll bug and being invisible most of time after model sunk underground in game.
+
+### Method 1: Kinematic Physic (found by [Code Breaker Umbra](https://github.com/xCode-Breakerx))
+
+The bug has been confirmed as to be tied with `Physic Type` setting in PhysicsAsset. What you need to do to fix this bug is to go in your Uproject and find your PhysicsAsset:
+
+> Click and open PhysicsAsset> Select all of the constraints (green circles on top left)> Find "Physic" tab on the right> Set the physics type to "kinematic"
+
+![image](https://github.com/user-attachments/assets/b0f9600f-11d6-471f-9bc1-09e91da33447)
+
+Click `Save` in PhysicsAsset setting.
+
+Click `Save all` in UE.
+
+This will prevent it from ragdoll after you assigned PhysicsAsset in PrimaryAssetLabel. Make sure its assigned in your Skeleton Mesh as well.
+
