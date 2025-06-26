@@ -19,7 +19,7 @@ For bone physic, currently we don't have kawaii addon working for Stellar Blade 
 
 ### For in game model
 
-In game model often have every thing parented and weighted properly since the game use both bone and cloth system as a combination. We will use `CH_P_EVE_09` Diving Suit as example, the Wings will lost its physic during reimport in UE since its using Chaos Cloth. we will manually paint the physic back on the wings in UE to show you how it works with cloth simulation.
+In game model often have every thing parented and weighted properly since the game use both bone and cloth system as a combination. We will use `CH_P_EVE_09` Diving Suit as example, the "wings" that were wrapped around the arms will lost its physic during reimport in UE since its using Chaos Cloth. We will manually paint the physic back on the wings in UE to show you how it works with cloth simulation.
 
 ### For custom model
 
