@@ -138,6 +138,9 @@ One passionate UE Modder who provided support and tips for documents.
 
 • -_**Kirisame_Morisa**_ 
 
-One helpful UE modder who provider solution for neck seam bug.
+One helpful UE modder who provided solution for neck seam bug.
+
+• -_**JP**_ 
+One experienced UE modder who provided great tips and useful info for Cloth Simulation.
 
 More to be added.
