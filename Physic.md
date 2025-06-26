@@ -66,7 +66,7 @@ Black is value 0 and white/grey is increased weight.
 
 For the wings you can paint from bottom till the top for value `100` to `70` to `40` to `10` and so on.
 
-Use value `10` to `0` where the cloth is directly attached to the body. Since it will have movement with to bones we don't need it to have cloth physics assigned. So the cloth physics will mostly be noticeable for the rest part of the wings.
+Use value `10` to `0` where the cloth is directly attached to the body. Since it will have movement with shoulder bones we don't need it to have cloth physics assigned. So the cloth physics will mostly be noticeable for the rest part of the wings.
 
 
 Once you finished Painting, Click `Save` and Click `Deactivate Cloth Paint` in cloth tab.
