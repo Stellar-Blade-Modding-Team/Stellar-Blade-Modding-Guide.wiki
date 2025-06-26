@@ -28,9 +28,10 @@
 
 • [Physic](Physic)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
-  - [AnimDynamics](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#animdynamics)
+
   - [Cloth Simulation](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#cloth-simulation)
   - [Cloth System](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#cloth-system-chaos-cloth)
+  - [AnimDynamics](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#animdynamics)
   - [Spring Controller](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#spring-controller-for-jiggle-bone-physic--wrote-by-misberave)
 
 
