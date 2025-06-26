@@ -50,7 +50,7 @@ Black is value 100 and white/grey is reduced weight.
 
 For the wings you can paint from bottom till the top for value `100` to `70` to `40` to `10` and so on.
 
-
+Use value `10` to `0` where the cloth is directly attached to the body. Since it will have movement wrt to bones we don't need it to have cloth physics assigned. So the cloth physics will mostly be noticeable for the rest part of the wings.
 
 
 
