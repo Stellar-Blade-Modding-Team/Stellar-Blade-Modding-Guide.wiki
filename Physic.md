@@ -58,7 +58,7 @@ Double click on the skeleton mesh. Enable `Select Section`.
 
 Select the mesh part you want to add cloth physic with> Right click and create cloth data from section
 
-Right click again and `Apply Clothing Data`> Select the one you created for your Skeleton Mesh. Assign PhysicsAsset in the tab if it didn't.
+Right click again and `Apply Clothing Data`> Select the one you created for your Skeleton Mesh> Assign PhysicsAsset in the tab if it didn't
 
 Once its assigned with the Clothing Data, navigate to Clothing Tab and click `Activate Cloth Paint`
 
