@@ -34,11 +34,11 @@ You will need to have your "ready for physic" mesh pieces parented to the Armatu
 
 ### For in game model
 
-Once you imported model in UE, Double click on the skeleton mesh.
+Once you imported model in UE, Double click on the skeleton mesh. Enable `Select Section`.
 
-Select the mesh part you want to add cloth physic with> Right click and `Apply Clothing Data`> Select the PhysicAsset for your Skeleton Mesh.
+Select the mesh part you want to add cloth physic with> Right click and `Apply Clothing Data`> Select the PhysicsAsset for your Skeleton Mesh.
 
-Once its assigned with the Clothing Data, navigate to Clothing Tab and click `Activite Cloth Paint`
+Once its assigned with the Clothing Data, navigate to Clothing Tab and click `Activate Cloth Paint`
 
 The paint value is the key to how the physic behaves in game. In tool settings, you can change `Paint Value` from `100` to `0`. At the bottom of the wings it should be assigned with higher value since it doesn't attached to the body. From the top part of the wing it should have lower value since its getting closer to the actual body. For the part that gets directly attached to the body, you can leave it as not painted so it won't simulate with the cloth physic.
 
@@ -53,6 +53,9 @@ For the wings you can paint from bottom till the top for value `100` to `70` to 
 Use value `10` to `0` where the cloth is directly attached to the body. Since it will have movement wrt to bones we don't need it to have cloth physics assigned. So the cloth physics will mostly be noticeable for the rest part of the wings.
 
 
+Once you finished Painting, Click `Save` and Click `Deactivate Cloth Paint` in cloth tab.
+
+Make sure your PhysicsAsset is named properly for your Skeleton Mesh following by fmodel. We will need to assign it to PrimaryAssetLabel for collision data later. Make sure you changed physic type in PhysicsAsset to kinemtic following by this page.
 
 
 ### For custom model
@@ -196,3 +199,54 @@ These are the only settings you need to change. Keep in mind for ingame you need
 5) The last step is to add the Blueprint as "post processing animation blueprint" inside the settings for your Mesh.
 
 Make sure you package the animation blueprint with your mod and thats it.
+
+# Known Bugs and Issues
+
+## Missing physics after import & solution:
+
+Original unmodded model before import in game :
+
+https://github.com/user-attachments/assets/d730d351-ec56-42f1-a89b-afc71f8c8be1
+
+Imported model with missing physics on cloth in game:
+
+https://github.com/user-attachments/assets/f34b9a65-9551-40ed-a9b5-9c05413fb551
+
+> [!NOTE]
+> The model might missing some part of physics after importing to game since some part of the model are using chaoscloth for physics. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
+
+The part of the missing physics might already have been rigged. However, being rigged doesn't mean that game devs can't use chaoscloth with it.
+
+![image2](https://github.com/user-attachments/assets/f09777b5-7295-495b-ae4b-d4d6c0bbc0dd)
+
+### Method 1: Activate Cloth Paint
+
+To bring the physic back from missing, you'll have to weight-paint that part of the mesh with this UE inbuild `Acitive Cloth Paint` feature. 
+
+![image3](https://github.com/user-attachments/assets/8f9875ed-2c5f-4b5e-b4f7-6b208b581fe9)
+
+By weight painting on the part that has physics missing, it means the new physics you made wont have the same result as what the original physic game has on your mesh.
+
+### Method 2: Assign dummy Animation Blueprints(found by Swood Aneue/kesshin7/[Minervha](https://github.com/Minervha))
+
+The simple fix for missing cloth physic is by creating a dummy AnimBP and assign it to your skeleton mesh in UE. Do not assign chunk or add the dummy AnimBP in PrimaryAssetLabel. However, this method  works only for bone based physics. For suits like Crimson Wings that use Chaoscloth which is a different physics implementation, you will have to create chaos cloth physics manually.
+
+https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
+
+> Import .uemodel with "Import Sockets" disabled
+
+> Export .fbx using Njaecha and ByLemi21's FBX importer (Invert Bones Fix enabled)
+
+> Import .fbx to UE
+
+> Right-click model and create new Animation Blueprint
+> 
+> Rename and move AnimBP accordingly (check for vanilla path and name in FModel)
+
+> Assign dummy AnimBP to model, do not assign it to PrimaryAssetLabel
+
+> [!WARNING]
+If you assign dummy AnimBP to your Skeleton Mesh, you basically can't add your own post process physics so make your own choice what's good for your mods.
+
+Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
+
