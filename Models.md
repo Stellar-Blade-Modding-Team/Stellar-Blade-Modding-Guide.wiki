@@ -491,56 +491,6 @@ Click `Save all` in UE.
 This will prevent it from ragdoll after you assigned PhysicsAsset in PrimaryAssetLabel. Make sure its assigned in your Skeleton Mesh as well.
 
 
-## Missing physics after import & solution:
-
-Original unmodded model before import in game :
-
-https://github.com/user-attachments/assets/d730d351-ec56-42f1-a89b-afc71f8c8be1
-
-Imported model with missing physics on cloth in game:
-
-https://github.com/user-attachments/assets/f34b9a65-9551-40ed-a9b5-9c05413fb551
-
-> [!NOTE]
-> The model might missing some part of physics after importing to game since some part of the model are using chaoscloth for physics. This has nothing to do with either assigning AnimBP or PhysicsAsset. 
-
-The part of the missing physics might already have been rigged. However, being rigged doesn't mean that game devs can't use chaoscloth with it.
-
-![image2](https://github.com/user-attachments/assets/f09777b5-7295-495b-ae4b-d4d6c0bbc0dd)
-
-### Method 1: Activate Cloth Paint
-
-To bring the physic back from missing, you'll have to weight-paint that part of the mesh with this UE inbuild `Acitive Cloth Paint` feature. 
-
-![image3](https://github.com/user-attachments/assets/8f9875ed-2c5f-4b5e-b4f7-6b208b581fe9)
-
-By weight painting on the part that has physics missing, it means the new physics you made wont have the same result as what the original physic game has on your mesh.
-
-### Method 2: Assign dummy Animation Blueprints(found by Swood Aneue/kesshin7/[Minervha](https://github.com/Minervha))
-
-The simple fix for missing cloth physic is by creating a dummy AnimBP and assign it to your skeleton mesh in UE. Do not assign chunk or add the dummy AnimBP in PrimaryAssetLabel. However, this method  works only for bone based physics. For suits like Crimson Wings that use Chaoscloth which is a different physics implementation, you will have to create chaos cloth physics manually.
-
-https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
-
-> Import .uemodel with "Import Sockets" disabled
-
-> Export .fbx using Njaecha and ByLemi21's FBX importer (Invert Bones Fix enabled)
-
-> Import .fbx to UE
-
-> Right-click model and create new Animation Blueprint
-> 
-> Rename and move AnimBP accordingly (check for vanilla path and name in FModel)
-
-> Assign dummy AnimBP to model, do not assign it to PrimaryAssetLabel
-
-> [!WARNING]
-If you assign dummy AnimBP to your Skeleton Mesh, you basically can't add your own post process physics so make your own choice what's good for your mods.
-
-Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
-
-
-
 
 ## Photomode bug with model explosion & solution: 
 
