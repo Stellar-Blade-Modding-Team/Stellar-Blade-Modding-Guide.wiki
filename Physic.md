@@ -40,7 +40,7 @@ Select the mesh part you want to add cloth physic with> Right click and `Apply C
 
 Once its assigned with the Clothing Data, navigate to Clothing Tab and click `Activite Cloth Paint`
 
-The paint value is the key to how the physic behaves in game. In tool settings, you can change Paint Value from `100` to `0`.  At the bottom of the wings it should be assigned with higher value since it doesn't attached to the body. From the top part of the wing it should have lower value since its getting attached and being closer to the actual body. For the part that gets straight attached to the body, you can leave it as not painted so it wont simulate with the cloth physic.
+The paint value is the key to how the physic behaves in game. In tool settings, you can change `Paint Value` from `100` to `0`. At the bottom of the wings it should be assigned with higher value since it doesn't attached to the body. From the top part of the wing it should have lower value since its getting closer to the actual body. For the part that gets directly attached to the body, you can leave it as not painted so it won't simulate with the cloth physic.
 
 In visual we will use this image as example.
 
