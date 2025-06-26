@@ -48,7 +48,7 @@ In visual we will use this image as example.
 
 Black is value 100 and white/grey is reduced weight. 
 
-For the wings you can paint from bottom till the top for `100` to `70` to `40` to `10` and so on.
+For the wings you can paint from bottom till the top for value `100` to `70` to `40` to `10` and so on.
 
 
 
