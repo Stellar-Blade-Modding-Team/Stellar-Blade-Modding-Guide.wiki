@@ -481,7 +481,7 @@ If you are using UEFormat plugin, make sure you togged off `Import Sockets` opti
 
 If you are using PSK then select `Don't Export Bone Sockets` in Model Setting for Fmodel.
 
-If you are using cloth physic then its not fixable with the explosion bug in Pose mode. Game snap vertices back to its original position during pose. We are still looking for a solution for cloth physic mods.
+If you are using cloth physic then its not fixable yet with the explosion bug in Pose mode. Game snap vertices back to its original position during pose. We are still looking for a solution for cloth physic mods.
 
 
 ### Legacy Method 1 : Vertex weight mix transfer (found by Insider)
