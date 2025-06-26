@@ -60,9 +60,9 @@ The paint value is the key to how the physic behaves in game. In tool settings, 
 
 In visual we will use this image as example.
 
-![image2](https://github.com/user-attachments/assets/11bd9a13-40e0-4adb-906e-024bf6b3ffd1)
+![image (2)](https://github.com/user-attachments/assets/6bf3bae7-7932-471f-ad58-b13fea7d0ebb)
 
-Black is value 100 and white/grey is reduced weight. 
+Black is value 0 and white/grey is increased weight. 
 
 For the wings you can paint from bottom till the top for value `100` to `70` to `40` to `10` and so on.
 
