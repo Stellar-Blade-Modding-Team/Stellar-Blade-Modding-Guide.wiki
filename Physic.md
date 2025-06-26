@@ -56,7 +56,9 @@ Once you imported model in UE, Move everything to the right folder and make sure
 
 Double click on the skeleton mesh. Enable `Select Section`.
 
-Select the mesh part you want to add cloth physic with> Right click and `Apply Clothing Data`> Select the PhysicsAsset for your Skeleton Mesh.
+Select the mesh part you want to add cloth physic with> Right click and create cloth data from section
+
+Right click again and `Apply Clothing Data`> Select the one you created for your Skeleton Mesh. Assign PhysicsAsset in the tab if it didn't.
 
 Once its assigned with the Clothing Data, navigate to Clothing Tab and click `Activate Cloth Paint`
 
