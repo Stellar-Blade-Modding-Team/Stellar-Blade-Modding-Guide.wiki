@@ -114,7 +114,7 @@ One passionate UE Modder and Researcher who provided support on collecting ID's.
 
 • -_**Salt**_
 
-One passionate UE Modder who provided solution and collected problematic negative bones for known bugs.
+One experienced UE Modder who provided solution and collected problematic negative bones for known bugs.
 
 • -_**Vitriks**_
 
