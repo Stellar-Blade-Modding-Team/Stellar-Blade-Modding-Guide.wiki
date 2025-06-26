@@ -78,7 +78,7 @@ Use value `10` to `0` where the cloth is directly attached to the body. Since it
 Once you finished Painting, Click `Save` and Click `Deactivate Cloth Paint` in cloth tab.
 
 > [!WARNING]
-Make sure your PhysicsAsset is named properly for your Skeleton Mesh by [Inspecting PhysicsAsset Info](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inspect-physicsasset-info). We will need to assign it to PrimaryAssetLabel for collision data later. Make sure you changed `Physic Type` in PhysicsAsset to `Kinematic` following by this [solution](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#ragdoll-bug-with-physicsasset--solution). Otherwise your model will sink under the floor.
+Make sure your PhysicsAsset is named properly for your Skeleton Mesh by [Inspecting PhysicsAsset Info](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inspect-physicsasset-info). We will need to assign it to PrimaryAssetLabel for collision data later. Make sure you changed `Physic Type` in PhysicsAsset to `Kinematic` following by this [solution](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#ragdoll-bug-with-physicsasset--solution). Otherwise your model will behave as a ragdoll and sink under the floor.
 
 
 ### For custom model
