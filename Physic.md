@@ -10,41 +10,6 @@ For Cloth Simulation it's an inbuild feature in UE which means you only need to 
 
 For bone physic, currently we don't have kawaii addon working for Stellar Blade so we will be introducing AnimDynamics which is also an inbuild feature in UE.
 
-# AnimDynamics
-
-> [!NOTE]
-> In Unreal Engine's AnimDynamics, bones are used as reference points for applying simulated physics to objects, such as accessories or clothing on a character. The AnimDynamics node allows you to select a bone on a skeletal mesh and apply dynamic motion to it, controlling how it reacts to the character's animation and other forces. For that to work in the first place, you would need to have your mesh assigned with bones for physics.
-
-## Workflow in Blender
-
-> *Example AP_CapeR02
-
-https://github.com/user-attachments/assets/83afa606-f666-4343-9e31-df79f6ed7d18
-
-AnimDynamics in UE relies on a character's existing bone structure to simulate dynamic secondary animations. It uses the bones as a framework for creating chains and applying constraints, allowing for realistic movement and collisions. As long the model have its "physics" part assigned with vertex weights and bones it will work in UE for AnimDynamics.
-
-
-## Workflow in UE 
-
-> [!TIP]
-> Here is a short introduction of every settings and options. Each options has its own roles within AnimDynamics in UE.
-
-`Reference Point`: AnimDynamics uses a bone as a reference to determine where the dynamic motion should be applied. For example, you might select a character's arm bone as the reference for a dynamic shoulder pad. 
-
-`Bounding Box`: You can define a bounding box around the selected bone to control the area where the physics simulation will be active. 
-
-`Local Joint Offset`: This offset determines the reference point for the constraints applied to the dynamic object, relative to the selected bone's joint. 
-
-`Constraint Settings`: You can adjust constraint settings like stiffness and damping to control how the dynamic object reacts to movement and collisions. 
-
-`Dynamic Motion`: By adjusting these settings, you can create effects like clothing that reacts to wind or a character's movement, or a weapon that bounces realistically. 
-
-`Continuous Dynamic Chains`: You can also use AnimDynamics to create continuous dynamic chains of bones, where the motion of one bone affects the motion of the next. 
-
-
-Work in progress.
-
-
 > [!NOTE]
 > In UE game development, both AnimDynamics and cloth systems are used for creating realistic movement, but they serve different purposes. AnimDynamics is a low-performance physics solver for secondary animation, while cloth systems simulate the behavior of fabric, like clothing, often using more complex simulations. AnimDynamics is useful for items like necklaces or wires, while cloth systems are used for more complex, deformable objects like clothing.  You can also use both methods to reach the result you want for your mods.
 
@@ -123,6 +88,42 @@ Consider optimizing the simulation for performance, especially for real-time app
 By following these steps, you can effectively integrate cloth simulations into your UE projects, creating more realistic and dynamic character clothing for your mods. 
 
 Work in progress.
+
+
+# AnimDynamics
+
+> [!NOTE]
+> In Unreal Engine's AnimDynamics, bones are used as reference points for applying simulated physics to objects, such as accessories or clothing on a character. The AnimDynamics node allows you to select a bone on a skeletal mesh and apply dynamic motion to it, controlling how it reacts to the character's animation and other forces. For that to work in the first place, you would need to have your mesh assigned with bones for physics.
+
+## Workflow in Blender
+
+> *Example AP_CapeR02
+
+https://github.com/user-attachments/assets/83afa606-f666-4343-9e31-df79f6ed7d18
+
+AnimDynamics in UE relies on a character's existing bone structure to simulate dynamic secondary animations. It uses the bones as a framework for creating chains and applying constraints, allowing for realistic movement and collisions. As long the model have its "physics" part assigned with vertex weights and bones it will work in UE for AnimDynamics.
+
+
+## Workflow in UE 
+
+> [!TIP]
+> Here is a short introduction of every settings and options. Each options has its own roles within AnimDynamics in UE.
+
+`Reference Point`: AnimDynamics uses a bone as a reference to determine where the dynamic motion should be applied. For example, you might select a character's arm bone as the reference for a dynamic shoulder pad. 
+
+`Bounding Box`: You can define a bounding box around the selected bone to control the area where the physics simulation will be active. 
+
+`Local Joint Offset`: This offset determines the reference point for the constraints applied to the dynamic object, relative to the selected bone's joint. 
+
+`Constraint Settings`: You can adjust constraint settings like stiffness and damping to control how the dynamic object reacts to movement and collisions. 
+
+`Dynamic Motion`: By adjusting these settings, you can create effects like clothing that reacts to wind or a character's movement, or a weapon that bounces realistically. 
+
+`Continuous Dynamic Chains`: You can also use AnimDynamics to create continuous dynamic chains of bones, where the motion of one bone affects the motion of the next. 
+
+
+Work in progress.
+
 
 
 # Spring Controller for Jiggle bone physic ( wrote by [Misberave](https://github.com/Misberave))
