@@ -36,6 +36,9 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 
 ### OPTION 1 - Use for MIs which have static flags:
 
+![image](https://github.com/user-attachments/assets/b167bc72-d783-4ba6-9e64-7c21805902d1)
+
+
 1) Create a Material (not an MI), and name it with the same name as the original game MI whose properties you want to inherit. We will call it `MI_Source` , but its name and directory must exactly match the original game MI whose properties you want. 
 
 2) Right-click on the MI_Source material, and select scripted actions->Import MI JSON 2 MM and select your MI JSON.
@@ -47,6 +50,9 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 5) Only include `MI_Target` in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (e.g., `MI_Source`) in your chunk.
 
 ### OPTION 2 - It should work without modifying any meshes, but may have issues if the MI has static flags:
+
+![image2](https://github.com/user-attachments/assets/bdda4e12-9d42-44e4-a1bf-428de2920fff)
+
 
 1) Create the parent master material for your MI, and make an instance of it.  Name them as in the original game.
 
