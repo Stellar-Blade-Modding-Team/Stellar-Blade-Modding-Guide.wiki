@@ -79,6 +79,7 @@ Here's an video to show how to use script action in UE to make glow MI.
 
 https://github.com/user-attachments/assets/bedc5d1c-7e40-4e01-8f2b-2dd45c7ee40b
 
+> Example* MI_CH_EVE_30_GlowEmissive
 
 ![FModel_UOgFcAJK5d](https://github.com/user-attachments/assets/37b12990-fb96-4071-9bc2-a95e4a2a7986)
 
