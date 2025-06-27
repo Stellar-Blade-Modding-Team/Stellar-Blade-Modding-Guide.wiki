@@ -83,7 +83,7 @@ https://github.com/user-attachments/assets/bedc5d1c-7e40-4e01-8f2b-2dd45c7ee40b
 
 ![FModel_UOgFcAJK5d](https://github.com/user-attachments/assets/37b12990-fb96-4071-9bc2-a95e4a2a7986)
 
-Some glow MIs are using the default color from `MA_MachineGlow` so it is not written in the properties json. which means the json script is not enough on its own in this case. Fmodel can reveal the names if you set it to all material layers, in this case the name of the glow parameter is `Eye Core HDR Tint`.
+Some glow MIs are using the default color from `MA_MachineGlow` so it is not written in the properties json. Which means the json script is not enough on its own in this case. Fmodel can reveal the names if you set it to all material layers, in this case the name of the glow parameter is `Eye Core HDR Tint`.
 
 ![image](https://github.com/user-attachments/assets/d7eb4c1e-c2c4-469a-ab6e-b0a17cafc18e)
 
