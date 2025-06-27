@@ -73,6 +73,29 @@ You can also replace an MI with your own custom MI which points to a different p
 
 As long as you can find a different MI to instance off which has the properties you want to inherit, then the best approach is to create a material, give it the name of that MI (whose properties you want to inherit), create an instance of it, and name the instance the same as the MI you want to replace (e.g., the one the mesh already points to). Then only include the instance in the chunk .
 
+## For glow material(by Salt)
+
+Here's an video to show how to use script action in UE to make glow MI.
+
+https://github.com/user-attachments/assets/bedc5d1c-7e40-4e01-8f2b-2dd45c7ee40b
+
+
+![FModel_UOgFcAJK5d](https://github.com/user-attachments/assets/37b12990-fb96-4071-9bc2-a95e4a2a7986)
+
+Some glow MI is using the default color from MA_MachineGlow so it is not written in the properties json. which means the json script is not enough on its own in this case. Fmodel can reveal the names if you set it to all material layers though, in this case the name of the glow parameter is "Eye Core HDR Tint".
+
+![image](https://github.com/user-attachments/assets/d7eb4c1e-c2c4-469a-ab6e-b0a17cafc18e)
+
+This requires adding a new vector parameter with that name to the parent material, which you can then edit in your custom MI.
+
+![image2](https://github.com/user-attachments/assets/bfe65f26-da64-4cec-ab09-a66b11f69b60)
+
+Color values in unreal is greater than 1.0 for glow , so higher number for more glow effect in visual.
+
+![image3](https://github.com/user-attachments/assets/c1659b05-0cdf-49be-83c4-60df74b0c8b6)
+
+
+
 
 # Known Bugs and Issues
 
