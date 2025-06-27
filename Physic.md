@@ -41,7 +41,7 @@ You will need to have your "ready for physic" mesh pieces parented to the Armatu
 ### For in game model
 
 
-We have made a video to show you the whole process of making Clothing Simulation in UE.
+We have made a video to show you the process of making Clothing Simulation (not included collision and proxy) in UE.
 
 
 
