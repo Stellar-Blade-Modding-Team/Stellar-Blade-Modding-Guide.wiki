@@ -90,7 +90,7 @@ This requires adding a new vector parameter with that name to the parent materia
 
 ![image2](https://github.com/user-attachments/assets/bfe65f26-da64-4cec-ab09-a66b11f69b60)
 
-Color values in unreal is greater than `1.0` for glow , so you can set higher number for more glow effect in visual.
+Color values in unreal is greater than `1.0` for glow , so you can set higher number for more noticeable glow effect in visual.
 
 ![image3](https://github.com/user-attachments/assets/c1659b05-0cdf-49be-83c4-60df74b0c8b6)
 
