@@ -310,7 +310,7 @@ Important file types:
 > [!NOTE]
 > We have already addressed most file types on previous pages for model and textures. Here is a short introduction of every file types. Each file has its own color as marker under preview to define their types in UE.
 
-• `Skeleton Mesh` (Purple): Your main model with vertices, polygons etc. 
+• `Skeletal Mesh` (Purple): Your main model with vertices, polygons etc. 
 
 • `Skeleton` (Blue): Your models skeleton with bones that works as dominant factors of model's movements and scales. 
 
@@ -340,7 +340,7 @@ By default your importing setting already selected `create materials` and it wil
 The new material names will be synced with what they were named in blender upon import.
 
 > [!NOTE]
-> Click your skeleton mesh and find material slots in Asset Details.  
+> Click your skeletal mesh and find material slots in Asset Details.  
 You will see each material has a "Slot Name": the material slot name from blender.
 These are not actual material names for your asset.
 
@@ -370,12 +370,12 @@ Each material will reference certain textures(the ones you need to replace). You
 
 
 > [!NOTE]
-> Keep in mind that these material assets are more about saying "this material affects this part of the mesh" and the other materials for other parts etc. The dummy material that's been assigned with your skeleton mesh in UE is for reference so the game will load the game textures the dummy mat uses, aka your custom models textures in this case. Assume you already replaced the textures for the suit you replace. Do not add dummy materials in PrimaryAssetLabel/chunk or the game will apply empty textures on your model in game instead of what it originally uses because the dummy material is empty.
+> Keep in mind that these material assets are more about saying "this material affects this part of the mesh" and the other materials for other parts etc. The dummy material that's been assigned with your skeletal mesh in UE is for reference so the game will load the game textures the dummy mat uses, aka your custom models textures in this case. Assume you already replaced the textures for the suit you replace. Do not add dummy materials in PrimaryAssetLabel/chunk or the game will apply empty textures on your model in game instead of what it originally uses because the dummy material is empty.
 
 However this does not apply when you created custom materials and material instance.
 
 > [!TIP]
-> If you want to replace materials and add more textures, you can create material instance(MI) of a dummy material and make custom materials. If you want to use other in game materials for the suit, you can create MI and import game materials json for the material data by using Json2DA script and follow instruction in [Material section](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials). Material instance is only needed if you want to add more textures and uses different materials on the suit you replaces. With MI you can assign your custom textures in it. You only want to assign the new created MI with your skeleton mesh and custom textures and add it in PrimaryAssetLabel/Chunk. Do not add any dummy materials in PrimaryAssetLabel/Chunk.
+> If you want to replace materials and add more textures, you can create material instance(MI) of a dummy material and make custom materials. If you want to use other in game materials for the suit, you can create MI and import game materials json for the material data by using Json2DA script and follow instruction in [Material section](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials). Material instance is only needed if you want to add more textures and uses different materials on the suit you replaces. With MI you can assign your custom textures in it. You only want to assign the new created MI with your skeletal mesh and custom textures and add it in PrimaryAssetLabel/Chunk. Do not add any dummy materials in PrimaryAssetLabel/Chunk.
 
 
 ### Step 2: Make it match in UE
@@ -386,12 +386,12 @@ As mentioned earlier during the [Import process to Unreal Engine](https://github
 > For your imported textures in UE, navigate to [Texture Import Setting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#texture-import-setting) and complete settings with each texture for the custom model. Then follow the steps of [Inspect Texture info](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#inspect-texture-info), make all textures matching it's names and filepath in UE according to Fmodel.
 
 > [!NOTE]
-> For the Skeleton Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath in UE according to Fmodel.
+> For the Skeletal Mesh, Skeleton and created PhysicsAsset in UE, Follow the steps of [Asset Inspection](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#asset-inspection) to match it's names and filepath in UE according to Fmodel.
 
 > [!WARNING]
 > You need to create dummy Animation Blueprints to fix some missing physics in game if you are keeping target models physic. More Details in this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#method-2-assign-dummy-animation-blueprintsfound-by-swood-aneuekesshin7minervha)
 
-You will now have the Textures, Skeleton Mesh, Skeleton, Animation Blueprints and PhysicsAsset ready for packaging.
+You will now have the Textures, Skeletal Mesh, Skeleton, Animation Blueprints and PhysicsAsset ready for packaging.
 
 
 ### Step 3: Packaging your Custom Model Mod
