@@ -26,9 +26,9 @@ Click `Save` in PrimaryAssetLabel window.
 Click `Save All` in UE.
 
 > [!WARNING]
-> You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(Skeleton mesh). If you didn't work on any materials in UE then don't assign it either. If you didn't need a custom PhysicsAsset then you can delete the PhysicsAsset in UE or leave it as not assigned with it's original name from import. If you are not using koenji's InvertFix AnimBP then dont assign Animation Blueprint.
+> You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(Skeletal mesh). If you didn't work on any materials in UE then don't assign it either. If you didn't need a custom PhysicsAsset then you can delete the PhysicsAsset in UE or leave it as not assigned with it's original name from import. If you are not using koenji's InvertFix AnimBP then dont assign Animation Blueprint.
 
-> Skeleton Mesh(purple) : Assign
+> Skeletal Mesh(purple) : Assign
 
 > Skeleton(blue): Don't assign
 
@@ -52,7 +52,7 @@ Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a nu
 > [!WARNING]
 > Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh) and textures . It's not necessary to assign PhysicsAsset if you didn't swap any models or have it customized. If you haven't modified material assets then don't assign it either. If you are not using koenji's InvertFix AnimBP then dont assign Animation Blueprint.
 
-> Skeleton Mesh(purple) : Assign
+> Skeletal Mesh(purple) : Assign
 
 > Skeleton(blue): Don't assign
 
