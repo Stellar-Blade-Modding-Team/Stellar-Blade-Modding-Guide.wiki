@@ -362,10 +362,21 @@ If you already have `MI_CH_P_EVE_09_Suit` material imported in UE, because you k
 
 That means we can have like 100 material in UE with random Slot Name, but select actual material for each of these to be applied in game.
 
-> [!NOTE]
-> Keep in mind that these material assets are more about saying "this material affects this part of the mesh" and the other materials for other parts etc. Materials in UE are just dummy files to be referenced in the mesh, since we don't package them we don't need to edit them at all. However this does not apply when you created custom materials, which we will cover later.
+If you are not planning on using other game mats for the slot you replacing, use the dummy material of target model for your custom model's textures would be enough. Just make sure your custom models material name is renamed as same as the suit you replacing in UE.
 
-Each material will reference certain textures and that's the ones you need to replace (you can inspect what textures each material uses in FModel).
+
+Each material will reference certain textures(the ones you need to replace). You can inspect what textures each material uses in FModel.
+
+
+
+> [!NOTE]
+> Keep in mind that these material assets are more about saying "this material affects this part of the mesh" and the other materials for other parts etc. The dummy material that's been assigned with your skeleton mesh in UE is for reference so the game will load the game textures the dummy mat uses, aka your custom models textures in this case. Assume you already replaced the textures for the suit you replace. Do not add dummy materials in chunk or PrimaryAssetLabel.
+
+However this does not apply when you created custom materials, which we will cover later.
+
+> [!TIPS]
+> If you want to replace materials and add more textures, you can create material instance of a dummy material and making custom materials. If you want to use other in game materials for the suit, you can create MI and import game materials json for the material data by using Json2DA script and follow instruction in [Material section](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials). Material instance is only needed if you want to add more textures and uses different materials on the suit you replaces.
+
 
 ### Step 2: Make it match in UE
 
