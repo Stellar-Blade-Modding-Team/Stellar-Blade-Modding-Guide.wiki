@@ -362,7 +362,7 @@ If you already have `MI_CH_P_EVE_09_Suit` material imported in UE, because you k
 
 That means we can have like 100 material in UE with random Slot Name, but select actual material for each of these to be applied in game.
 
-If you are not planning on using other suit materials for the suit you replacing, use the dummy material of the target model for your custom model's textures would be enough. Just make sure your custom models material name is renamed as same as the suit you replacing in UE.
+If you are not planning on using other suit materials for the suit you replacing, use the dummy material of the target model for your custom model's textures would be enough. Just make sure your custom models material name is renamed as same as what the suit you replacing uses in UE.
 
 
 Each material will reference certain textures(the ones you need to replace). You can inspect what textures each material uses in FModel.
