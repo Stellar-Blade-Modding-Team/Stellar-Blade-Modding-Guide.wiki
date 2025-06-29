@@ -187,7 +187,7 @@ Keep the import setting window as what the image showed below:
 
 > Click "Import All"
 
-There should be your model (skeleton mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
+There should be your model (skeletal mesh), a skeleton asset and materials which been generated in UE. There will also be a physicsasset.
 
 > [!TIP]
 > If your cant find your imported model on the floor as the first sight of preview in UE, follow this [solution](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#floating-model-in-unreal-editor-preview--solution) to fix it. 
@@ -196,7 +196,7 @@ There should be your model (skeleton mesh), a skeleton asset and materials which
 
 ### Inspect Skeleton info
 
-In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE. You can inspect the skeleton details and the correct filepath for it with Fmodel . Rename your Skeleton to the correct one in UE if names are miss-matched. Move it to the right filepath.
+In Stellar Blade, all costumes for Eve shared the same skeleton so it can be assigned with any of your imported asset in UE. You can inspect the skeleton details and the correct filepath for it with Fmodel. Rename your Skeleton to the correct one in UE if names are miss-matched. Move it to the right filepath.
 
 ![Capture](https://github.com/user-attachments/assets/8c74400f-7030-43a3-8158-286682a689d9)
 
@@ -235,7 +235,7 @@ Click on the model.uasset in Fmodel:
 
 ![Capture2](https://github.com/user-attachments/assets/903e3adf-fa7b-4de8-a2a6-2f85118bb499)
 
-> Right click on your Skeleton Mesh in UE> Create> Anim Blueprint
+> Right click on your Skeletal Mesh in UE> Create> Anim Blueprint
 
 
 ![Capture2](https://github.com/user-attachments/assets/78b52523-08ee-4a62-a1df-d6f75e64ba2f)
@@ -246,9 +246,9 @@ Rename the created dummy AnimBP following by inspecting in fmodel.
 
 ![Capture](https://github.com/user-attachments/assets/e5110a3b-6c64-41a8-81a4-bdf5f9b2d3a2)
 
-Assign the created AnimBP with your Skeleton Mesh.
+Assign the created AnimBP with your Skeletal Mesh.
 
-> Double click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your created ABP> Save All
+> Double click on Skeletal Mesh> Find Skeletal Mesh In Asset Details> Post Process Animation BluePrint> Select your created ABP> Save All
 
 ![Capture3](https://github.com/user-attachments/assets/a9120a0a-8c2d-4e3a-a16b-59f892755631)
 
@@ -257,7 +257,7 @@ Move it to Blueprints folder.
 
 
 > [!WARNING]
-> If you assign dummy AnimBP you basically can't add your own post process physics, for example making physics with spring controllers. However for reimport original model from the game, you need to create a dummy AnimBP for your Skeleton Mesh and assign with it. Otherwise your mesh will have missing bone physics in game. But this wont bring back physic from the model that's using chaoscloth. Make sure to follow the name and filepath for your dummy AnimBP if you just want to reimport original models.  Make your own choice what's good for your mods and decide if you want to assign it or not.
+> If you assign dummy AnimBP you basically can't add your own post process physics, for example making physics with spring controllers. However for reimport original model from the game, you need to create a dummy AnimBP for your Skeletal Mesh and assign with it. Otherwise your mesh will have missing bone physics in game. But this wont bring back physic from the model that's using chaoscloth. Make sure to follow the name and filepath for your dummy AnimBP if you just want to reimport original models.  Make your own choice what's good for your mods and decide if you want to assign it or not.
 
 
 ### Inspect Materials info
@@ -453,13 +453,13 @@ https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
 ![image22](https://github.com/user-attachments/assets/51cc587b-019f-4aef-b0dd-0ba178e5e949)
 
-> Find the AnimBP in UE and move it to Blueprints folder, or put it aside of Skeleton Mesh>
+> Find the AnimBP in UE and move it to Blueprints folder, or put it aside of Skeletal Mesh>
 
 > Rename the AnimBP in UE to what it supposes to be called which reference for your Skeleton Mesh
 
 ![NVIDIA_Overlay_YKwbMpwjlm](https://github.com/user-attachments/assets/07e045c2-b201-45c4-b45a-a8c673a51175)
 
-> Double Click on Skeleton Mesh> Find Skeleton Mesh In Asset Details> Post Process Animation BluePrint> Select your renamed AnimBP
+> Double Click on Skeletal Mesh> Find Skeletal Mesh In Asset Details> Post Process Animation BluePrint> Select your renamed AnimBP
 
 > [!NOTE]
 > Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) to create PrimaryAssetLabel and add the AnimBP in the list.
@@ -665,7 +665,7 @@ When import your model in UE , change the Normal Import Method from `Compute Nor
 
 ![Capture2](https://github.com/user-attachments/assets/cd5dd27d-b17d-482c-bb20-da7ad2b31848)
 
-### Method 2: Merge splited vertices (by Salt)
+### Method 2: Merge split vertices (by Salt)
 
 When you export/import a model to unreal engine (or any game engine) the model is split along it's UV seams. If it wasn't split, the textures would stretch between UV islands from the vertices be in 2 different coordinates. When making the model it's safe to merge those seams, they were merged when the original artist worked on it.
 
@@ -717,7 +717,7 @@ This is the default positioning after importing the original body and head model
 
 https://github.com/user-attachments/assets/04d04d19-00dd-4e6f-8253-5d265369dd33
 
-An example of adjusted vertice position:
+An example of adjusted vertices position:
 
 ![image5](https://github.com/user-attachments/assets/dcca155a-b067-4c6d-816e-ab8b284a705f)
 
