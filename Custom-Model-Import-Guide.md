@@ -325,7 +325,7 @@ Important file types:
 ## Preparation in UE
 
 > [!NOTE]
-> Before you import exported fbx in UE, make sure you finished your Uproject setting by following [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
+> Before you import the exported fbx in UE, make sure you finished your Uproject setting by following [Creating Uproject](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
 
 ### Step 1: Import custom model
 
