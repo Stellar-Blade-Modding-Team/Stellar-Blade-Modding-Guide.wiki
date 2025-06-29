@@ -370,7 +370,7 @@ Each material will reference certain textures(the ones you need to replace). You
 
 
 > [!NOTE]
-> Keep in mind that these material assets are more about saying "this material affects this part of the mesh" and the other materials for other parts etc. The dummy material that's been assigned with your skeleton mesh in UE is for reference so the game will load the game textures the dummy mat uses, aka your custom models textures in this case. Assume you already replaced the textures for the suit you replace. Do not add dummy materials in chunk or PrimaryAssetLabel or the game will apply empty textures on your mesh in game instead of what it originally uses because the dummy material is empty.
+> Keep in mind that these material assets are more about saying "this material affects this part of the mesh" and the other materials for other parts etc. The dummy material that's been assigned with your skeleton mesh in UE is for reference so the game will load the game textures the dummy mat uses, aka your custom models textures in this case. Assume you already replaced the textures for the suit you replace. Do not add dummy materials in PrimaryAssetLabel/chunk or the game will apply empty textures on your model in game instead of what it originally uses because the dummy material is empty.
 
 However this does not apply when you created custom materials and material instance.
 
