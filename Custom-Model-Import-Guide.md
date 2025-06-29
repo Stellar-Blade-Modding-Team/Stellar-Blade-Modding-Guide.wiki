@@ -375,7 +375,7 @@ Each material will reference certain textures(the ones you need to replace). You
 However this does not apply when you created custom materials and material instance.
 
 > [!TIP]
-> If you want to replace materials and add more textures, you can create material instance of a dummy material and make custom materials. If you want to use other in game materials for the suit, you can create MI and import game materials json for the material data by using Json2DA script and follow instruction in [Material section](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials). Material instance is only needed if you want to add more textures and uses different materials on the suit you replaces.
+> If you want to replace materials and add more textures, you can create material instance of a dummy material and make custom materials. If you want to use other in game materials for the suit, you can create MI and import game materials json for the material data by using Json2DA script and follow instruction in [Material section](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials). Material instance is only needed if you want to add more textures and uses different materials on the suit you replaces. You only want to assign the new created MI with your skeleton mesh and add it in PrimaryAssetLabel or Chunk. Do not add dummy materials in Chunk.
 
 
 ### Step 2: Make it match in UE
