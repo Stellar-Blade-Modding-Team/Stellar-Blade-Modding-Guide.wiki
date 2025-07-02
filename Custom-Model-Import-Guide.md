@@ -70,7 +70,7 @@ Useful blender hotkeys:
 > In Pose Mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the pose of source model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative `-` or positive `+` you can keep it for each side. This way your bones will always be posing in a symmetry way.
 
 > [!TIP]
-> You can also box select one side of the bones and ctrl C, then select other side of the bones and ctrl shift V to copy miror transforms for the bones.
+> You can also box select one side of the bones and ctrl C, then select other side of the bones and ctrl shift V to copy mirror transforms for the bones in Pose Mode.
   
 In the video below we showed process of posing arms from custom model to line up with target model. You would need to adjust more bone position and scale so the two models would be as overlapped as it can from it's topology. Fingers are the most time consuming part but it's in the same principle as what you do with other bones posing. 
 
