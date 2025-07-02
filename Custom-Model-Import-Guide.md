@@ -3,6 +3,11 @@
 > [!IMPORTANT]
 > This document is scripted for people who already finished the guide of [Model Import](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models) for in game model. Now its time to learn how to import your custom model into the game.
 
+
+> [!TIP]
+> You can also check out our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Texture Mod video tutorial](https://www.youtube.com/watch?v=Ul4lyLVcqpc) for model import.
+
+
 > [!NOTE]
 > Make sure you already have your target model extracted on your disk by following [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files).  A "Target" to be replaced.
 
