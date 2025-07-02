@@ -6,7 +6,7 @@
 Gratefully appreciate supports by our wiki team member [Minervha](https://github.com/Minervha) and **Sneed** for providing useful information for in game textures. 
 
 > [!TIP]
-> You can also check out our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Texture Mod video tutorial](https://www.youtube.com/watch?v=luQeGkxQdj4) for texture import.
+> You can also check out our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Texture Mod video tutorial](https://www.youtube.com/watch?v=Ul4lyLVcqpc) for model import.
 
 # Texture Types 
 
