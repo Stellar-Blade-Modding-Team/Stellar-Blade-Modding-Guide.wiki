@@ -5,7 +5,7 @@
 
 
 > [!TIP]
-> You can also check out our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Texture Mod video tutorial](https://www.youtube.com/watch?v=Ul4lyLVcqpc) for model import.
+> You can also check out our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Model Mod video tutorial](https://www.youtube.com/watch?v=Ul4lyLVcqpc) for model import.
 
 
 > [!NOTE]
