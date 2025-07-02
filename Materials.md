@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/40e3d514-6af9-41ef-a8dc-e86a731c95e8
 
 6) Save all.
 
-7) Only include `MI_Target` in your chunk/label by following the instructions of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (i.e., `MI_Source`) in your chunk.
+7) Only include `MI_Target` and your textures in your chunk/label by following the instructions of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (i.e., `MI_Source`) in your chunk.
 
 
 ### OPTION 2 - It should work without modifying any meshes, but may have issues if the MI has static flags:
