@@ -1,6 +1,6 @@
 # Overview
 > [!IMPORTANT]
-> This section was written by our member [peek6](https://github.com/peek6). In this document we will be introducing how to import MIs(Material Instance) and dummy MMs(Master Material) in Unreal Editor for Stellar Blade.
+> This section was written by our member [peek6](https://github.com/peek6) and improved by [Lady-420](https://github.com/Lady-420). In this document we will be introducing how to import MIs(Material Instance) and dummy MMs(Master Material) in Unreal Editor for Stellar Blade.
 
 Appreciate Modder [peek6](https://github.com/peek6) for providing source document and tips.
 
@@ -39,15 +39,26 @@ In Unreal editor we need to enable the **Python script editor plugin** and **Edi
 ![image](https://github.com/user-attachments/assets/b167bc72-d783-4ba6-9e64-7c21805902d1)
 
 
-1) Create a Material (not an MI), and name it with the same name as the original game MI whose properties you want to inherit. We will call it `MI_Source` , but its name and directory must exactly match the original game MI whose properties you want. 
+https://github.com/user-attachments/assets/40e3d514-6af9-41ef-a8dc-e86a731c95e8
 
-2) Right-click on the MI_Source material, and select scripted actions->Import MI JSON 2 MM and select your MI JSON.
 
-3) Create an instance of `MI_Source` and give it the name of the MI you want to replace, which I will call `MI_Target`. If you are not modding a mesh, then the `MI_Target` name and directory must exactly match the original game MI pointed to by the mesh, but if that's already the MI you used in step (1) as `MI_Source`, then you need to change the name of the target MI and mod the mesh to point to your new target MI.
+1) In UE, right-click inside a folder -> create a Material (NOT a Material Instance / MI), and name it with the same name as the original game's MI whose properties you want to inherit. Let's call it `MI_Source`, but its name and directory must exactly match the original game MI whose properties you want. 
 
-4) Right-click on MI_Target, select scripted actions->Import JSON 2 MI and select your MI JSON.
+2) Right-click on the `MI_Source` material, and select scripted actions -> Import MI JSON 2 MM -> select your MI JSON.
 
-5) Only include `MI_Target` in your chunk by following instruction of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (e.g., `MI_Source`) in your chunk.
+3) Right-click again on the `MI_Source` -> Create Material Instance. Keep the generated name if this instance, let's call it `MI_Target`, is not supposed to replace a different material. But if you want to change the material of Eve's costume then give it the name of the MI you want to replace.
+
+4) Double-click on the `MI_Target` and in the "Global Texture Param" section, enable ONLY the assets you modified and save. You will also notice if you scroll down at the bottom that the parent is selected to be the `MI_Source`. You can safely close the menu now.
+
+5) Double-click on the mesh and in the "Material Slots" section, choose the `MI_Target`. You could also simply drag and drop them into the slot.
+
+> [!WARNING]
+> Do not put `MI_Source` into the slots.
+
+6) Save all.
+
+7) Only include `MI_Target` in your chunk/label by following the instructions of [Packaging Mods](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods). DO NOT INCLUDE THE DUMMY MATERIAL (i.e., `MI_Source`) in your chunk.
+
 
 ### OPTION 2 - It should work without modifying any meshes, but may have issues if the MI has static flags:
 
