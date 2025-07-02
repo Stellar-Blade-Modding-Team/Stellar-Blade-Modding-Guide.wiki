@@ -53,7 +53,7 @@ https://github.com/user-attachments/assets/40e3d514-6af9-41ef-a8dc-e86a731c95e8
 5) Double-click on the mesh and in the "Material Slots" section, choose the `MI_Target`. You could also simply drag and drop them into the slot.
 
 > [!WARNING]
-> Do not put `MI_Source` into the material slots of skeletal mesh. Do not tog on texture slots for the textures you dont replace in the created Material Instance. Tog on only texture slots for the texture you imported and assign it in the Material Instance setting.
+> Do not put `MI_Source` into the material slots of skeletal mesh. Do not enable texture slots for the textures you dont replace in the created Material Instance. Enable only texture slots for the texture you imported and assign it in the Material Instance setting.
 
 6) Save all.
 
