@@ -124,6 +124,9 @@ In this example, we will use the stocking material `CH_P_EVE_46_TypeB_M01` of "S
 
 ## For glow material (by Salt)
 
+![Screenshot_2025-06-25_204454](https://github.com/user-attachments/assets/047599fc-315e-4af3-a127-26b480436371)
+
+
 Here's an video to show how to use script action in UE to make glow MI.
 
 https://github.com/user-attachments/assets/bedc5d1c-7e40-4e01-8f2b-2dd45c7ee40b
