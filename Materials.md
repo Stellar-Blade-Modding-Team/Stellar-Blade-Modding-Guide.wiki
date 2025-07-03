@@ -90,6 +90,38 @@ You can also replace an MI with your own custom MI which points to a different p
 
 As long as you can find a different MI to instance off which has the properties you want to inherit, then the best approach is to create a material, give it the name of that MI (whose properties you want to inherit), create an instance of it, and name the instance the same as the MI you want to replace (e.g., the one the mesh already points to). Then only include the instance in the chunk .
 
+## For stocking material (by [Lady-420](https://github.com/Lady-420))
+
+![Stocking_Material_Result](https://github.com/user-attachments/assets/9a1358e4-7aed-4912-b6a2-49c8d237ef2f)
+
+Here's a video showing how to replace skin with stockings material in UE.
+
+
+https://github.com/user-attachments/assets/1fa2b735-491f-468f-9297-83a8af00b1cc
+
+
+In this example, we will use the stocking material `CH_P_EVE_46_TypeB_M01` of "Silver Kunoichi" costume to replace the skin material `MI_CH_P_EVE_61_BB` of "Midsummer Alice" costume.
+
+> *example MI_CH_P_EVE_61_BB
+
+![Skin_Material](https://github.com/user-attachments/assets/65e4c790-4ce4-46c9-8edd-2b1f275e43af)
+
+> example CH_P_EVE_46_TypeB_M01
+
+![Stocking_Material](https://github.com/user-attachments/assets/4d7ca07f-c77e-4c1d-a399-cb8b1b75d728)
+
+1) In UE, import the model/mesh of the outfit you want to have the stokings on (follow [Models page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models))
+
+2) Create a folder in the PC folder for the outfit from which you want to use the stocking materials, in this case folder `CH_P_EVE_46` and follow the [OPTION 1 from Step 3](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#step-3-creating-dummy-materials--material-instances). But remember, we will replace something here.
+
+3) When the model/mesh was imported, some materials were imported as well, and one of them is the skin material of that model which we want to replace.
+
+4) Open the `MI_Target`, which is our stocking material now, by double-click and in the "Global Texture Params" section activate the "MASK_Stocking" option and also take note of the texture's name of that option, which in our case is `CH_P_EVE_46_BB_StockingMask`.
+
+5) The mesh of the outfit, the stocking material and the StockingMask texture (which you can find in the texture folder of the outfit the stockings came from, `CH_P_EVE_46` in our case) needs to be assigned to the label.
+
+
+
 ## For glow material (by Salt)
 
 Here's an video to show how to use script action in UE to make glow MI.
