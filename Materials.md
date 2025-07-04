@@ -172,6 +172,10 @@ Enable Recalculate Tangents in the LOD0 in your material property.
 
 ![3](https://github.com/user-attachments/assets/bdbbb698-b6aa-4996-b17d-b151def7f601)
 
+Enable `Recompute Normals`
+
+![Capture](https://github.com/user-attachments/assets/d49d0505-18bb-4b4a-9647-ccda72077201)
+
 Click `Save All`.
 
 However for custom model, you need your model painted with green vertex color. The devs did this for skin and some tight clothes, only leaving the neck line black. Otherwise it will give your model an extra seam with skin cache setting.
