@@ -41,7 +41,7 @@ Red channel for ambient occliusion, green channel for roughness, and blue channe
 ### Emissive Map
 > *Suffix example EVE_Costume_Temp_Inner_Suit_E
 
-It is used for emissive effect on model. Strength of the effect can be adjusted with its own or in Material Instance.
+It is used for emissive effect on model. Strength of the effect can be adjusted with its own or in Material Instance. White part of the map is emissive and black is none emmisive.
 
 ### DMSE Map
 > *Suffix example CH_P_EVE_BB_V01_DMSE
