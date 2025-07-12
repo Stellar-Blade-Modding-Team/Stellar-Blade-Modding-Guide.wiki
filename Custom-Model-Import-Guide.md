@@ -203,7 +203,8 @@ At last you want to `Smooth` weights for `All Groups`.
 
 https://github.com/user-attachments/assets/c210a48f-c5db-4b37-924f-989467d69fa6
 
-
+> [!WARNING]
+> If your model's faces and edges appear seperated during deformation after smoothing, go edit mode and select the mesh> Object> Merge> By distance.
 
 
 
