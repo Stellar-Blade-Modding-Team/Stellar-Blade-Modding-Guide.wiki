@@ -59,7 +59,7 @@ One experienced UE Modder who mainly scripted document on Audio section.
 
 • -_[WTails](https://github.com/WTails)_
 
-One experienced UE Modder who provided images and useful tips for documents.
+One experienced UE Modder who provided sources document on Material section and useful tips for other documents.
 
 • -_[Kiyopon](https://github.com/orgs/Stellar-Blade-Modding-Team/people/Kiyopon46)_
 
