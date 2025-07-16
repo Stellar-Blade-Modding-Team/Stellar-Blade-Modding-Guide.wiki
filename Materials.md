@@ -4,6 +4,8 @@
 
 Appreciate Modder [peek6](https://github.com/peek6) for providing source document and tips.
 
+If you are beginner of using UE and want to have a deep down understanding of what material does in UE, Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-A-Material-Instance for more details.
+
 # Previewing and exporting
 
 We will be mainly using [FModel](https://github.com/4sval/FModel) to extract MI JSONs.
