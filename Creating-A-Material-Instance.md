@@ -46,20 +46,20 @@ You replicate a Material Instance (or Material if you want) for the following re
 
 Before we get into the setup process we’ll go over the three main “Nodes” you need to set up in Unreal Engine for the most part.
 
-### TextureSamplerParameter2D
+## TextureSamplerParameter2D
 
 <img width="802" height="265" alt="image16" src="https://github.com/user-attachments/assets/751f8a20-73b4-489b-8d45-f7bd54646587" />
 
 This is basically your Texture/Image input, your diffuse, normal map, etc.
 The node uses a default engine texture, so you don’t need to input anything here, as you’ll adjust it later to use your textures instead in your instance of this.
 
-### ScalarParameter
+## ScalarParameter
 
 <img width="804" height="232" alt="image19" src="https://github.com/user-attachments/assets/484e7fc2-7fb6-4cb8-8fe4-e0783bea4f3b" />
 
 This is the ScalarParameter, You can think of it as increasing/decreasing the strength of a variable like roughness or metal strength/influence. You can go into negatives or positives value wise.
 
-### VectorParam
+## VectorParam
 
 <img width="647" height="213" alt="image14" src="https://github.com/user-attachments/assets/68cb8d01-1c02-426c-9e8b-a65d088e4502" />
 
@@ -69,7 +69,7 @@ This is the same as scalarparameter, only with RGBA or color values, you can use
 
 Each Node has a “Parameter Name”, this is a Name you can assign to keep track of what your node does like Roughness Strength or Rimlight Strength etc.
 
-Step 1:
+### Step 1: Inspecting MI
 
 In FModel, locate the Material (or Instance) you want to recreate in Unreal Engine.
 
@@ -91,7 +91,9 @@ We’ll use the basic color/diffuse map.
 
 Here we see the diffuse is labeled in its parameterinfo as Basecolor.
 
-So we go to our texturesampleparameter2d node and change the parameter name under `General settings` of the node, to make sure your adjusting/modifying the right node, make sure it's surrounded by a yellow orange like border when you click on it like in the example screenshot below. This also shows me making the param name for the diffuse/base color (here it’s capitalized the C but it doesn’t really matter as long as the name matches the vanilla name)
+### Step 2: Creating Nodes in UE
+
+Now we go to our texturesampleparameter2d node and change the parameter name under `General settings` of the node, to make sure your adjusting/modifying the right node, make sure it's surrounded by a yellow orange like border when you click on it like in the example screenshot below. This also shows me making the param name for the diffuse/base color (here it’s capitalized the C but it doesn’t really matter as long as the name matches the vanilla name)
 
 <img width="1617" height="762" alt="image13" src="https://github.com/user-attachments/assets/6d13708b-8109-4df5-8625-c4b4e95d7f26" />
 
@@ -120,6 +122,8 @@ You need to use multiple Add or multiply nodes to combine them all continually i
 
 This can also be done for the texturesample2dparameter nodes as well if you like.
 
+### Step 3: Setting up Material Instance
+
 Now onto the final setup.
 
 With your “material” setup now. Right click it and do `Create Material Instance`.
@@ -141,7 +145,6 @@ Once you make sure the instance has the values and tex you desire.
 Open your skeletal mesh (your model), and assign the instance to your mesh.
 
 <img width="409" height="170" alt="image4" src="https://github.com/user-attachments/assets/1d55b145-d3fc-4e8f-98a3-254a25bbbfcb" />
-
 
 (example image using my own mod as a ref, it’s yellow due to my setup of the material so just ignore that as it’ll be different depending on your own setup, it’ll work fine in game)
 
