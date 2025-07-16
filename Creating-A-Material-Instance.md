@@ -147,7 +147,7 @@ Open your skeletal mesh (your model), and assign the instance to your mesh.
 
 <img width="1530" height="837" alt="image3" src="https://github.com/user-attachments/assets/1c787f4d-ca9d-40d2-ad28-4dda29610bb1" />
 
-Once you assign the instance to your mesh, [Create your primaryassetlabel](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) as data asset.
+Once you assign the instance to your mesh, Create your [PrimaryAssetLabel](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods#step-1-primaryassetlabel) as data asset.
 
 Add the textures, mesh, and the material instances you made to it.
 
