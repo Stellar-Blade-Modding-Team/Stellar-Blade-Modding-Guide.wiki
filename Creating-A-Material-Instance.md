@@ -15,7 +15,10 @@ Before we begin, we need to establish what a Material and a Material Instance is
 
 A “Material” (Sometimes called the Master Material, but that isn’t a term used by Epic/documentation so we’ll from here on refer to it as Material) is the foundation upon which all the parameters, settings, etc, are made that give a char or object in a game that distinct look/style.
  
-This is what shows when you open a material, Ignore the spaghetti setup as this will be explained later.
+This is what shows when you open a material, Ignore the spaghetti setup as this will be explained later. 
+
+> [!TIPS]
+> Right click on image> open image in new tab if it's deformed.
 
 <img width="1593" height="914" alt="image5" src="https://github.com/user-attachments/assets/f1943a74-b6f4-4ac7-bcdd-7bd1048fdd79" />
 
