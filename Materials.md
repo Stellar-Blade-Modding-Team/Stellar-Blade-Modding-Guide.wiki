@@ -4,7 +4,7 @@
 
 Appreciate Modder [peek6](https://github.com/peek6) for providing source document and tips.
 
-If you are beginner of Unreal Editor and want to have a deep down understanding of material usage in Unreal Engine games such as Stellar Blade, Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-A-Material-Instance) for more details.
+If you are beginner of Unreal Editor and want to have a deep down understanding of material usage in Unreal Engine games such as Stellar Blade. Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-A-Material-Instance) for more details.
 
 # Previewing and exporting
 
