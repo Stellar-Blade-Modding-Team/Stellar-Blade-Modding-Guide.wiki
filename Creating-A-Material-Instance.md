@@ -131,7 +131,7 @@ This can also be done for the `TextureSampleParameter2D` nodes as well if you li
 
 Now onto the final setup.
 
-With your “material” setup now. Right click it and do `Create Material Instance`.
+With your “material” setup now. Right click on it and click `Create Material Instance`.
 
 <img width="747" height="622" alt="image12" src="https://github.com/user-attachments/assets/b1c87a01-e20f-4926-bc72-0b9e2bc5a6ca" />
 
