@@ -5,7 +5,7 @@
 
 Appreciate Modder [Wtails](https://github.com/WTails) for providing source document and tips.
 
-Alternatively you can also import Material data with help of Json2DA script in UE. Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-A-Material-Instance) for more details.
+Alternatively you can also import Material data with help of Json2DA script in UE. Follow this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials) for more details.
 
 # Material and Material Instance
 
