@@ -15,7 +15,7 @@ Before we begin, we need to establish what a Material and a Material Instance is
 
 A “Material” (Sometimes called the Master Material, but that isn’t a term used by Epic/documentation so we’ll from here on refer to it as Material) is the foundation upon which all the parameters, settings, etc, are made that give a char or object in a game that distinct look/style.
  
-(This is what shows when you open a material, Ignore the spaghetti setup as this will be explained later)
+This is what shows when you open a material, Ignore the spaghetti setup as this will be explained later.
 
 <img width="1593" height="914" alt="image5" src="https://github.com/user-attachments/assets/f1943a74-b6f4-4ac7-bcdd-7bd1048fdd79" />
 
@@ -27,7 +27,7 @@ You can compare it in a way to Blender’s Shader Editor, where you have all the
 
 A “Material Instance”  or MI for short, is a copy or “instance” of the Material, that allows you to play and mess around with the settings of the material in real time without worrying about needing shaders to compile every time you make a edit to check how your mat looks with changes made in real time. The Material Instance Inherits the values of the Material so whatever the Material has param/settings wise the Material Instance will have, it will also update in real time as well to include any edits made to the Material after if you already have an instance made. 
 
-(picture below of how a MI looks when opened, looks generic here but this is cause this isn’t a proper setup since this is for mod purposes not to look pretty.)
+Image below of how a MI looks when opened, looks generic here but this is cause this isn’t a proper setup since this is for mod purposes not to look pretty.
 
 <img width="1227" height="900" alt="image2" src="https://github.com/user-attachments/assets/f7eb8c16-7ee4-45d2-b690-b94e3a62af52" />
 
