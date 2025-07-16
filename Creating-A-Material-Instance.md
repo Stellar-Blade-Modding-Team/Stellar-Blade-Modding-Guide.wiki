@@ -17,7 +17,7 @@ A “Material” (Sometimes called the Master Material, but that isn’t a term 
  
 This is what shows when you open a material, Ignore the spaghetti setup as this will be explained later. 
 
-> [!TIPS]
+> [!TIP]
 > Right click on image> open image in new tab if it's deformed.
 
 <img width="1593" height="914" alt="image5" src="https://github.com/user-attachments/assets/f1943a74-b6f4-4ac7-bcdd-7bd1048fdd79" />
