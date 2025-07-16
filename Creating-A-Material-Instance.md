@@ -51,7 +51,7 @@ You replicate a Material Instance (or Material if you want) for the following re
 
 Before we get into the setup process we’ll go over the three main “Nodes” you need to set up in Unreal Engine for the most part.
 
-## TextureSamplerParameter2D
+## TextureSampleParameter2D
 
 <img width="802" height="265" alt="image16" src="https://github.com/user-attachments/assets/751f8a20-73b4-489b-8d45-f7bd54646587" />
 
