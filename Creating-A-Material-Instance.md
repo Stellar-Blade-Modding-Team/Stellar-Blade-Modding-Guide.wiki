@@ -125,7 +125,7 @@ You need to use multiple `Add` or multiply nodes to combine them all continually
 
 <img width="820" height="718" alt="image10" src="https://github.com/user-attachments/assets/978525dc-cb5e-473a-a2c1-458e2defed28" />
 
-This can also be done for the texturesample2dparameter nodes as well if you like.
+This can also be done for the `TextureSampleParameter2D` nodes as well if you like.
 
 ### Step 3: Setting up Material Instance
 
