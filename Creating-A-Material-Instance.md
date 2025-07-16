@@ -19,12 +19,14 @@ You can compare it in a way to Blender’s Shader Editor, where you have all the
 
 <img width="1071" height="453" alt="image1" src="https://github.com/user-attachments/assets/676acb56-bebd-4d36-ae37-081ebac38af3" />
 
-A “Material Instance”  or MI for short, is a copy or “instance” of the Material, that allows you to play and mess around with the settings of the material in real time without worrying about needing shaders to compile every time you make a edit to check how your mat looks with changes made in real time. The Material Instance Inherits the values of the Material so whatever the Material has param/settings wise the Material Instance will have, it will also update in real time as well to include any edits made to the Material after if you already have an instance made.  (picture below of how a MI looks when opened, looks generic here but this is cause this isn’t a proper setup since this is for mod purposes not to look pretty.)
+A “Material Instance”  or MI for short, is a copy or “instance” of the Material, that allows you to play and mess around with the settings of the material in real time without worrying about needing shaders to compile every time you make a edit to check how your mat looks with changes made in real time. The Material Instance Inherits the values of the Material so whatever the Material has param/settings wise the Material Instance will have, it will also update in real time as well to include any edits made to the Material after if you already have an instance made. 
+
+(picture below of how a MI looks when opened, looks generic here but this is cause this isn’t a proper setup since this is for mod purposes not to look pretty.)
 
 <img width="1227" height="900" alt="image2" src="https://github.com/user-attachments/assets/f7eb8c16-7ee4-45d2-b690-b94e3a62af52" />
 
 > [!NOTE]
-> These are NOT “Custom Materials”  which are materials made inside Unreal Engine itself that are modded into the game, but don’t exist in the game at all to begin with normally.  (eg you make a toon/cel shaded material to  use in a game whose style is realistic, when in reality such a material doesn’t exist in the vanilla game). In Stellar Blade’s Case, Custom Materials are “supported” (albeit under very very specific/rare circumstances we will not go into here).
+> These are NOT “Custom Materials”  which are materials made inside Unreal Engine itself that are modded into the game, but don’t exist in the game at all to begin with normally.  (eg you make a toon/cel shaded material to  use in a game whose style is realistic, when in reality such a material doesn’t exist in the vanilla game). In Stellar Blade’s Case, Custom Materials are “supported” (albeit under very specific/rare circumstances we will not go into here).
 
 Now that that’s out of the way.
 
@@ -32,7 +34,7 @@ You can only replicate and reuse data that exists in the game already material/m
 
 You replicate a Material Instance (or Material if you want) for the following reasons:
 
-1. You need more materials  to work with beyond the vanilla ones the mesh your working with has.
+1. You need more materials to work with beyond the vanilla ones the mesh your working with has.
 
 2. You want to use another effect from another model like a hologram effect as an example, over a mesh that doesn’t have such a material called by default.
 
@@ -63,13 +65,13 @@ Each Node has a “Parameter Name”, this is a Name you can assign to keep trac
 
 In FModel, locate the Material (or Instance) you want to recreate in Unreal Engine.
 
-(In this example we’ll use MI_CH_P_EVE_09_Suit from SB/Content/Art/Character/PC/CH_P_EVE_09/Materials/ as a example. “MI” Stands for Material Instance.)
+In this example we’ll use `MI_CH_P_EVE_09_Suit` from SB/Content/Art/Character/PC/CH_P_EVE_09/Materials/ as a example. “MI” Stands for Material Instance.
 
 <img width="1209" height="718" alt="image7" src="https://github.com/user-attachments/assets/964e307b-3b88-452a-9fe6-3aab06834331" />
 
-You can see the MI points to MA_CH_P_EVE_09, this is the “Material” it inherits its params and values from.
+You can see the MI points to `MA_CH_P_EVE_09`, this is the “Material” it inherits its params and values from.
 
-If we scroll down to the near bottom of the list. We’ll see a section called “Texture Parameter Values”
+If we scroll down to the near bottom of the list. We’ll see a section called `Texture Parameter Values`
 
 <img width="1428" height="833" alt="image18" src="https://github.com/user-attachments/assets/ff7ec317-aaaa-469b-9f1b-8db466b12e6a" />
 
@@ -81,7 +83,7 @@ We’ll use the basic color/diffuse map.
 
 Here we see the diffuse is labeled in its parameterinfo as Basecolor.
 
-So we go to our texturesampleparameter2d node and change the parameter name under “General” settings of the node, to make sure your adjusting/modifying the right node, make sure its surrounded by a yellow orange like border when you click on it like in the example screenshot below. This also shows me making the param name for the diffuse/base color  Basecolor (here it’s capitalized the C but it doesn’t really matter as long as the name matches the vanilla name)
+So we go to our texturesampleparameter2d node and change the parameter name under `General settings` of the node, to make sure your adjusting/modifying the right node, make sure it's surrounded by a yellow orange like border when you click on it like in the example screenshot below. This also shows me making the param name for the diffuse/base color (here it’s capitalized the C but it doesn’t really matter as long as the name matches the vanilla name)
 
 <img width="1617" height="762" alt="image13" src="https://github.com/user-attachments/assets/6d13708b-8109-4df5-8625-c4b4e95d7f26" />
 
@@ -104,7 +106,7 @@ The output node at the end of the material editor for the visual/final result ha
 
 <img width="1212" height="740" alt="image20" src="https://github.com/user-attachments/assets/959d1fdb-f774-46fd-81f9-5dcc353ded31" />
 
-You need to use multiple Add or multiply nodes to combine them all continuously in order to connect them to the end node.
+You need to use multiple Add or multiply nodes to combine them all continually in order to connect them to the end node.
 
 <img width="820" height="718" alt="image10" src="https://github.com/user-attachments/assets/978525dc-cb5e-473a-a2c1-458e2defed28" />
 
@@ -112,11 +114,11 @@ This can also be done for the texturesample2dparameter nodes as well if you like
 
 Now onto the final setup.
 
-With your “material” setup now. Right click it and do “Create Material Instance.”
+With your “material” setup now. Right click it and do `Create Material Instance`.
 
 <img width="747" height="622" alt="image12" src="https://github.com/user-attachments/assets/b1c87a01-e20f-4926-bc72-0b9e2bc5a6ca" />
 
-You should end up with a copy of the Material with _Inst appended at the end.
+You should end up with a copy of the Material with `_Inst` appended at the end.
 
 <img width="252" height="122" alt="image9" src="https://github.com/user-attachments/assets/138cccc4-e576-4501-98f5-56e2976f418e" />
 
@@ -133,7 +135,7 @@ Open your skeletal mesh (your model), and assign the instance to your mesh.
 <img width="409" height="170" alt="image4" src="https://github.com/user-attachments/assets/1d55b145-d3fc-4e8f-98a3-254a25bbbfcb" />
 
 
-(example image using my own mod as a ref, it’s yellow due to my setup of the material so just ignore that as it’ll be diff depending on your own setup, it’ll work fine in game)
+(example image using my own mod as a ref, it’s yellow due to my setup of the material so just ignore that as it’ll be different depending on your own setup, it’ll work fine in game)
 
 <img width="1530" height="837" alt="image3" src="https://github.com/user-attachments/assets/1c787f4d-ca9d-40d2-ad28-4dda29610bb1" />
 
