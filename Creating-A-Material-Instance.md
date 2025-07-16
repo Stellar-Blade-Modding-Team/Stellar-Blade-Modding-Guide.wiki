@@ -1,7 +1,7 @@
 # Overview
 
 > [!IMPORTANT]
-> This section was written by our member [Wtails](https://github.com/WTails)  In this document we will be introducing how to manually create MIs(Material Instance) in Unreal Editor for Stellar Blade.
+> This section was written by our member [Wtails](https://github.com/WTails). In this document we will be introducing how to manually create MIs(Material Instance) in Unreal Editor for Stellar Blade.
 
 Appreciate Modder [Wtails](https://github.com/WTails) for providing source document and tips.
 
