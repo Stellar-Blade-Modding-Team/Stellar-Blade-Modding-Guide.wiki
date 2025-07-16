@@ -69,7 +69,7 @@ This is the same as scalarparameter, only with RGBA or color values, you can use
 
 Each Node has a “Parameter Name”, this is a Name you can assign to keep track of what your node does like Roughness Strength or Rimlight Strength etc.
 
-### Step 1: Inspecting MI
+### Step 1: Inspecting Material Instance
 
 In FModel, locate the Material (or Instance) you want to recreate in Unreal Engine.
 
