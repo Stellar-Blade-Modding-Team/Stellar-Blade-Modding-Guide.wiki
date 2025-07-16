@@ -23,7 +23,8 @@ A “Material Instance”  or MI for short, is a copy or “instance” of the M
 
 <img width="1227" height="900" alt="image2" src="https://github.com/user-attachments/assets/f7eb8c16-7ee4-45d2-b690-b94e3a62af52" />
 
-Note These are NOT “Custom Materials”  which are materials made inside Unreal Engine itself that are modded into the game, but don’t exist in the game at all to begin with normally.  (eg you make a toon/cel shaded material to  use in a game whose style is realistic, when in reality such a material doesn’t exist in the vanilla game). In Stellar Blade’s Case, Custom Materials are “supported” (albeit under very very specific/rare circumstances we will not go into here).
+> [!NOTE]
+> These are NOT “Custom Materials”  which are materials made inside Unreal Engine itself that are modded into the game, but don’t exist in the game at all to begin with normally.  (eg you make a toon/cel shaded material to  use in a game whose style is realistic, when in reality such a material doesn’t exist in the vanilla game). In Stellar Blade’s Case, Custom Materials are “supported” (albeit under very very specific/rare circumstances we will not go into here).
 
 Now that that’s out of the way.
 
@@ -68,7 +69,7 @@ In FModel, locate the Material (or Instance) you want to recreate in Unreal Engi
 
 You can see the MI points to MA_CH_P_EVE_09, this is the “Material” it inherits its params and values from.
 
-If we scroll down  to the near bottom of the list. We’ll see a section called “Texture Parameter Values”
+If we scroll down to the near bottom of the list. We’ll see a section called “Texture Parameter Values”
 
 <img width="1428" height="833" alt="image18" src="https://github.com/user-attachments/assets/ff7ec317-aaaa-469b-9f1b-8db466b12e6a" />
 
@@ -131,11 +132,12 @@ Open your skeletal mesh (your model), and assign the instance to your mesh.
 
 <img width="409" height="170" alt="image4" src="https://github.com/user-attachments/assets/1d55b145-d3fc-4e8f-98a3-254a25bbbfcb" />
 
+
 (example image using my own mod as a ref, it’s yellow due to my setup of the material so just ignore that as it’ll be diff depending on your own setup, it’ll work fine in game)
 
 <img width="1530" height="837" alt="image3" src="https://github.com/user-attachments/assets/1c787f4d-ca9d-40d2-ad28-4dda29610bb1" />
 
-Once you assign the instance to your mesh. In your primary asset label or data asset.
+Once you assign the instance to your mesh. In your primaryassetlabel or data asset.
 
 Add the textures, mesh, and the material instances you made to it.
 
