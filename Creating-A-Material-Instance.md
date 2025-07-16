@@ -121,7 +121,7 @@ The output node at the end of the material editor for the visual/final result ha
 
 <img width="1212" height="740" alt="image20" src="https://github.com/user-attachments/assets/959d1fdb-f774-46fd-81f9-5dcc353ded31" />
 
-You need to use multiple Add or multiply nodes to combine them all continually in order to connect them to the end node.
+You need to use multiple `Add` or multiply nodes to combine them all continually in order to connect them to the end node.
 
 <img width="820" height="718" alt="image10" src="https://github.com/user-attachments/assets/978525dc-cb5e-473a-a2c1-458e2defed28" />
 
