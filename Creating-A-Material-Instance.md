@@ -9,6 +9,8 @@ Appreciate Modder [Wtails](https://github.com/WTails) for providing source docum
 
 Before we begin, we need to establish what a Material and a Material Instance is.
 
+## Material
+
 A “Material” (Sometimes called the Master Material, but that isn’t a term used by Epic/documentation so we’ll from here on refer to it as Material) is the foundation upon which all the parameters, settings, etc, are made that give a char or object in a game that distinct look/style.
  
 (This is what shows when you open a material, Ignore the spaghetti setup as this will be explained later)
@@ -18,6 +20,8 @@ A “Material” (Sometimes called the Master Material, but that isn’t a term 
 You can compare it in a way to Blender’s Shader Editor, where you have all these nodes that make up the look and setup of the material.
 
 <img width="1071" height="453" alt="image1" src="https://github.com/user-attachments/assets/676acb56-bebd-4d36-ae37-081ebac38af3" />
+
+## Material Instance
 
 A “Material Instance”  or MI for short, is a copy or “instance” of the Material, that allows you to play and mess around with the settings of the material in real time without worrying about needing shaders to compile every time you make a edit to check how your mat looks with changes made in real time. The Material Instance Inherits the values of the Material so whatever the Material has param/settings wise the Material Instance will have, it will also update in real time as well to include any edits made to the Material after if you already have an instance made. 
 
@@ -37,6 +41,8 @@ You replicate a Material Instance (or Material if you want) for the following re
 1. You need more materials to work with beyond the vanilla ones the mesh your working with has.
 
 2. You want to use another effect from another model like a hologram effect as an example, over a mesh that doesn’t have such a material called by default.
+
+# Workflow in UE
 
 Before we get into the setup process we’ll go over the three main “Nodes” you need to set up in Unreal Engine for the most part.
 
