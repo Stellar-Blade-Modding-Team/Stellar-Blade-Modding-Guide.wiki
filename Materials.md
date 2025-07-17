@@ -184,7 +184,7 @@ Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top out
     - You can remove the glow by changing the color of EmissiveColor to black (all the values to 0). The alpha channel does nothing for glow, so it can be kept as is.
     - You can play around the various other parameters to see how it effects your mod.
 
-If you done it right, you can achieve a mix of transparancy and glowing visual effect for your mod which will be very beautiful in some scenario. You can also make the whole emissive map in white and adjust the emissive strength in UE to have the semi glow effect covered over whole part of the suit by using this multiple material. More style combination and possibility for artistical purpose.
+If you done everything right, you can achieve a mix of transparancy and glowing visual effect for your mod which will be very beautiful in some scenario. You can also make the whole emissive map in white and adjust the emissive strength in UE to have the semi glow effect covered over whole part of the suit by using this multiple material. More style combination and possibility for artistical purpose.
 
 # Known Bugs and Issues
 
