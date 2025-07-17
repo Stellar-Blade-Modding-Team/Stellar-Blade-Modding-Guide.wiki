@@ -166,7 +166,7 @@ In Stellar Blade there are some special material that could contents more than o
 
 Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top outfit by using the `MI_RavensuitVinyl`, which is a transparent material that also carries visual effect of glow. Here's what you need to do:
 
-1) Make your own emissive map in photoshop for your suit if it doesn't exists. Black part is none emissive and white is emissive. Here we used one of the layer from it's ORM map as emissive just to show you for guide. Result check image above.
+1) Make your own emissive map in photoshop for your suit if it doesn't exists. Black part is none emissive and white is emissive. Here we used one of the layer from it's ORM map as emissive just to show you for guide. For In game result check image above.
 
 ![image111](https://github.com/user-attachments/assets/54323934-3b65-4d8a-9e76-eeabf85737bd)
 
