@@ -122,7 +122,7 @@ In this example, we will use the stocking material `CH_P_EVE_46_TypeB_M01` of "S
 
 5) The mesh of the outfit, the stocking material and the StockingMask texture (which you can find in the texture folder of the outfit the stockings came from, `CH_P_EVE_46` in our case) needs to be assigned to the label.
 
-If you done it right, you can achieve a mix of transparancy and glowing visual effect for your mod which will be very beautiful in some scenario.
+
 
 ## For glow material (by Salt)
 
@@ -183,6 +183,8 @@ Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top out
     - You can change the color of the glow by enabling EmissiveColor and changing it.
     - You can remove the glow by changing the color of EmissiveColor to black (all the values to 0). The alpha channel does nothing for glow, so it can be kept as is.
     - You can play around the various other parameters to see how it effects your mod.
+
+If you done it right, you can achieve a mix of transparancy and glowing visual effect for your mod which will be very beautiful in some scenario.
 
 # Known Bugs and Issues
 
