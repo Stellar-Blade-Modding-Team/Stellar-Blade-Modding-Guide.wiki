@@ -164,6 +164,9 @@ Add the textures, mesh, and the material instances you made to it.
 > [!WARNING]
 > Do NOT include the material itself as it’ll replace the vanilla material we are “borrowing” data from and cause your mesh to be checkerboarded.
 
+> [!NOTE]
+> If your mesh or part of your model is skin based, Don't use a material meant for clothing for skin, they differ drastically setup wise, clothes uses ORM while skin uses ORSS which is completely diff texture wise.
+
 Once you make sure the instance is in your data asset alongside your mesh and textures, You can [Package](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods) and test the mod and your custom instance of a existing vanilla material should work! If it doesn’t, make sure your names for the parameter names are exact to those of the vanilla ones in fmodel, and the material is in the right location in UE.
 
 
