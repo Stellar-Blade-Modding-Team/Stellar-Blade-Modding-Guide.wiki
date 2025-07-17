@@ -173,10 +173,10 @@ Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top out
 3) Open the skeletal mesh and assign the new `MI_P_EVE_08_Layered` to the mesh.
 
 4) Now you can make the following changes to the new `MI_P_EVE_08_Layered` by opening it and:
-    - You can change the shape of the glow by enabling emissive map, normal map and ORM map -> put your modified maps of those in the texture folder -> drag those into their respective slots in the material.
+    - You can change the shape of the glow by enabling emissive map, normal map and ORM map -> put your modified maps of those in the texture folder -> drag those into their respective slots in the material. 
     - You can change the color of the glow by enabling EmissiveColor and changing it.
     - You can remove the glow by changing the color of EmissiveColor to black (all the values to 0). The alpha channel does nothing for glow, so it can be kept as is.
-
+    - You can play around the various other parameters to see how it effects your mod.
 
 # Known Bugs and Issues
 
