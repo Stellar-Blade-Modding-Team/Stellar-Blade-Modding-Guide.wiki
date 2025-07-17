@@ -152,10 +152,11 @@ Color values in unreal is greater than `1.0` for glow , so you can set higher nu
 
 ## For multiple material (by [Heuwu](https://github.com/StellarBladeModding) & [Lady-420](https://github.com/Lady-420) )
 
-<img width="1920" height="1080" alt="RavenMaterialEmissive mp4_-_PotPlayer_17_07_2025_3_42_29_PM" src="https://github.com/user-attachments/assets/8bb13b32-aea4-4d35-b32b-b75f7d0be69a" />
+<img width="1280" height="800" alt="RavenMaterialEmissive mp4_-_PotPlayer_17_07_2025_3_42_29_PM2" src="https://github.com/user-attachments/assets/c0f70b6c-4713-4eae-a0f5-7235759504ae" />
+
 
 > [!NOTE]
-> This video shows how to replace the material of an outfit with a different material that has glow. The process is similar when you are doing it on the same outfit
+> This video shows how to replace the material of an outfit with a different material that has glow. The process is similar when you are doing it on the same outfit for your mod.
 
 
 https://github.com/user-attachments/assets/2abf452b-1950-44e5-90f0-778670f1d192
