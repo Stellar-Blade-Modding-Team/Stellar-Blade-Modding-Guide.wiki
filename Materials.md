@@ -150,6 +150,30 @@ Color values in unreal is greater than `1.0` for glow , so you can set higher nu
 ![image3](https://github.com/user-attachments/assets/c1659b05-0cdf-49be-83c4-60df74b0c8b6)
 
 
+## For multiple material (by [Heuwu](https://github.com/StellarBladeModding) & [Lady-420](https://github.com/Lady-420) )
+
+<img width="1920" height="1080" alt="RavenMaterialEmissive mp4_-_PotPlayer_17_07_2025_3_42_29_PM" src="https://github.com/user-attachments/assets/8bb13b32-aea4-4d35-b32b-b75f7d0be69a" />
+
+> [!NOTE]
+> This video shows how to replace the material of an outfit with a different material that has glow. The process is similar when you are doing it on the same outfit
+
+
+https://github.com/user-attachments/assets/2abf452b-1950-44e5-90f0-778670f1d192
+
+In Stellar Blade there are some special material that could contents more than one visual effect than just one, we call it Multple Materials. A good example of this type of material is `MI_RavensuitVinyl`from Raven's suit.
+
+Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top outfit by the `MI_RavensuitVinyl`, which is a transparent material which also carries visual effect of glow. Here's what you need to do:
+
+1) Import and/or creating the required materials, skeletal mesh, skeleton and then put them in the correct folder in UE (according to the directory shown in Fmodel).
+
+2) Create material instance of `MI_RavensuitVinyl` and move the instance to the same folder as `MI_P_EVE_08_Layered`, delete `MI_P_EVE_08_Layered` and rename the instance to `MI_P_EVE_08_Layered`.
+
+3) Open the skeletal mesh and assign the new `MI_P_EVE_08_Layered` to the mesh.
+
+4) Now you can make the following changes to the new `MI_P_EVE_08_Layered` by opening it and:
+    - You can change the shape of the glow by enabling emissive map, normal map and ORM map -> put your modified maps of those in the texture folder -> drag those into their respective slots in the material.
+    - You can change the color of the glow by enabling EmissiveColor and changing it.
+    - You can remove the glow by changing the color of EmissiveColor to black (all the values to 0). The alpha channel does nothing for glow, so it can be kept as is.
 
 
 # Known Bugs and Issues
