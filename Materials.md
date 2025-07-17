@@ -152,7 +152,8 @@ Color values in unreal is greater than `1.0` for glow , so you can set higher nu
 
 ## For multiple material (by [Heuwu](https://github.com/StellarBladeModding) & [Lady-420](https://github.com/Lady-420) )
 
-<img width="1280" height="800" alt="RavenMaterialEmissive mp4_-_PotPlayer_17_07_2025_3_42_29_PM2" src="https://github.com/user-attachments/assets/c0f70b6c-4713-4eae-a0f5-7235759504ae" />
+![image111](https://github.com/user-attachments/assets/beae6134-12da-4a95-934b-4ad80f24fbfa)
+
 
 
 > [!NOTE]
