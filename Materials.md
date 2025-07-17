@@ -150,7 +150,7 @@ Color values in unreal is greater than `1.0` for glow , so you can set higher nu
 ![image3](https://github.com/user-attachments/assets/c1659b05-0cdf-49be-83c4-60df74b0c8b6)
 
 
-## For multiple material (by [Heuwu](https://github.com/StellarBladeModding) & [Lady-420](https://github.com/Lady-420) )
+## For multiple material (by [Heuwu](https://github.com/StellarBladeModding) & [Lady-420](https://github.com/Lady-420))
 
 ![image111](https://github.com/user-attachments/assets/beae6134-12da-4a95-934b-4ad80f24fbfa)
 
