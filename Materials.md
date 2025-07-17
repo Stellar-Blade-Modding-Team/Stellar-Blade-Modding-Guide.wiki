@@ -164,7 +164,7 @@ https://github.com/user-attachments/assets/2abf452b-1950-44e5-90f0-778670f1d192
 
 In Stellar Blade there are some special material that could contents more than one visual effect than just one, we call it Multple Materials. A good example of this type of material is `MI_RavensuitVinyl`from Raven's suit.
 
-Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top outfit by the `MI_RavensuitVinyl`, which is a transparent material that also carries visual effect of glow. Here's what you need to do:
+Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top outfit by using the `MI_RavensuitVinyl`, which is a transparent material that also carries visual effect of glow. Here's what you need to do:
 
 1) Make your own emissive map in photoshop for your suit if it doesn't exists. Black part is none emissive and white is emissive. Here we used one of the layer in ORM map as emissive just to show you for guide. Result check image above.
 
