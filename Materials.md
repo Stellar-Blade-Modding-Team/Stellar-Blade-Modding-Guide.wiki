@@ -214,7 +214,7 @@ Enable `Recompute Normals`
 
 Click `Save All`.
 
-However for custom model, you need your model painted with green vertex color. The devs did this for skin and some tight clothes, only leaving the neck line black. Otherwise it will give your model an extra seam with skin cache setting.
+However for custom model, you need your model painted with green vertex color to avoid seams. The devs did this for skin and some tight clothes, only leaving the neck line black. Otherwise it will give your model an extra seam with skin cache setting.
 
 ![image](https://github.com/user-attachments/assets/00b00ecb-cfed-44aa-a11d-aaaa68b6c08e)
 ![image1](https://github.com/user-attachments/assets/ec85684a-d640-4618-b4dd-b598f7bebc80)
