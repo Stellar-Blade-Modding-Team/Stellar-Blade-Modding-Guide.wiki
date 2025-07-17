@@ -157,7 +157,7 @@ Color values in unreal is greater than `1.0` for glow , so you can set higher nu
 
 
 > [!NOTE]
-> This video shows how to replace the material of an outfit with a different material that has multiple effects. The process is similar when you are doing it on the same outfit for your mod.
+> This video shows how to replace the material of an outfit with a unique material that has multiple effects. The process is similar when you are doing it on the same outfit for your mod.
 
 
 https://github.com/user-attachments/assets/2abf452b-1950-44e5-90f0-778670f1d192
