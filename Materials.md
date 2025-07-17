@@ -122,7 +122,7 @@ In this example, we will use the stocking material `CH_P_EVE_46_TypeB_M01` of "S
 
 5) The mesh of the outfit, the stocking material and the StockingMask texture (which you can find in the texture folder of the outfit the stockings came from, `CH_P_EVE_46` in our case) needs to be assigned to the label.
 
-
+If you done it right, you can achieve a mix of transparancy and glowing visual effect for your mod which will be very beautiful in some scenario.
 
 ## For glow material (by Salt)
 
