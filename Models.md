@@ -89,7 +89,10 @@ Open new blender project:
 
 ## Step 3: Mesh Export
 
-Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature. Remove `0.01` from model's name if it's there.
+Once model is imported in your blender scene, you will see the object carries the in game ID's in it's name. Double click on it and rename from its previous name to Armature. Remove `0.01` from model's name if it's there. 
+
+> [!NOTE]
+> Alternatively you don't have to rename your model's name for stellar blade but we just do it here to follow the universal UE modding workflow.
 
 > *example CH_P_EVE_09_LOD0_Skeleton> Armature for Skeleton(UEFormat)
 
