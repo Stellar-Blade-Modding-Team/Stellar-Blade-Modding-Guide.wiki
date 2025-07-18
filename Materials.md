@@ -173,9 +173,12 @@ Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top out
 
 2) Import and/or creating the required materials, skeletal mesh, skeleton and then put them in the correct folder in UE (according to the directory shown in Fmodel).
 
-3) Create material instance of `MI_RavensuitVinyl` and move the instance to the same folder as `MI_P_EVE_08_Layered`, delete `MI_P_EVE_08_Layered` and rename the instance to `MI_P_EVE_08_Layered`. Alternatively you can keep the name as customized with _inst and just assign it to your skeletal mesh.
+3) Create material instance of `MI_RavensuitVinyl` and move the instance to the same folder as `MI_P_EVE_08_Layered`, delete `MI_P_EVE_08_Layered` and rename the instance to `MI_P_EVE_08_Layered`. 
 
 4) Open the skeletal mesh and assign the new `MI_P_EVE_08_Layered` to the mesh.
+
+> [!NOTE]
+> Alternatively you can keep the name as customized with for example `_inst` in name and just assign it to your skeletal mesh.
 
 5) Now you can make the following changes to the new `MI_P_EVE_08_Layered` by opening it and:
 
