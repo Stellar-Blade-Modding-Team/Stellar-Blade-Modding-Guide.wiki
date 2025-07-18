@@ -178,7 +178,7 @@ Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top out
 4) Open the skeletal mesh and assign the new `MI_P_EVE_08_Layered` to the mesh.
 
 > [!NOTE]
-> Alternatively you can keep the name as customized with for example `_inst` in name and just assign it to your skeletal mesh.
+> Alternatively you can keep the MI's name as customized with for example `_inst` in name and just assign it to your skeletal mesh.
 
 5) Now you can make the following changes to the new `MI_P_EVE_08_Layered` by opening it and:
 
