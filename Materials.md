@@ -162,7 +162,7 @@ Color values in unreal is greater than `1.0` for glow , so you can set higher nu
 
 https://github.com/user-attachments/assets/2abf452b-1950-44e5-90f0-778670f1d192
 
-In Stellar Blade there are some special material that could contents more than one visual effect than just one, we call it Multple Materials. A good example of this type of material is `MI_RavensuitVinyl`from Raven's suit.
+In Stellar Blade there are some special materials that could content multiple visual effects more than just one, we call it Multple Materials. A good example of this type of material is `MI_RavensuitVinyl`from Raven's suit.
 
 Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top outfit by using the `MI_RavensuitVinyl`, which is a transparent material that also carries visual effect of glow. Here's what you need to do:
 
@@ -173,7 +173,7 @@ Let's say you want to replace the material `MI_P_EVE_08_Layered` of Punk Top out
 
 2) Import and/or creating the required materials, skeletal mesh, skeleton and then put them in the correct folder in UE (according to the directory shown in Fmodel).
 
-3) Create material instance of `MI_RavensuitVinyl` and move the instance to the same folder as `MI_P_EVE_08_Layered`, delete `MI_P_EVE_08_Layered` and rename the instance to `MI_P_EVE_08_Layered`.
+3) Create material instance of `MI_RavensuitVinyl` and move the instance to the same folder as `MI_P_EVE_08_Layered`, delete `MI_P_EVE_08_Layered` and rename the instance to `MI_P_EVE_08_Layered`. Alternatively you can keep the name as customized with _inst and just assign it to your skeletal mesh.
 
 4) Open the skeletal mesh and assign the new `MI_P_EVE_08_Layered` to the mesh.
 
