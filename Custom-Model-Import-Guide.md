@@ -124,7 +124,7 @@ You will need both vertex weights and bones to have your model performing moveme
 > Merge your custom models parts into one single mesh for convenience during rigging.
 
 > [!NOTE]
-> If you are merging your custom model with existed part from the target model, make sure you have the uvs name identical for your custom model before join it together.
+> If you are merging your custom model with existed part from the target model, make sure you have the uvs name renamed for your custom model to what target model has before join it together.
 
 ![Capture](https://github.com/user-attachments/assets/8a993079-2449-4392-b7d2-b5e658c3522f)
 
