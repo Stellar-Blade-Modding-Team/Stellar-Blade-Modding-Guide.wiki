@@ -123,6 +123,12 @@ You will need both vertex weights and bones to have your model performing moveme
 > [!TIP]
 > Merge your custom models parts into one single mesh for convenience during rigging.
 
+> [!NOTE]
+> If you are merging your custom model with existed part from the target model, make sure you have the uvs name identical for your custom model before join it together.
+
+![Capture](https://github.com/user-attachments/assets/8a993079-2449-4392-b7d2-b5e658c3522f)
+
+
 > [!IMPORTANT]
 > Blender Instruction down below:
 
@@ -340,7 +346,7 @@ Important file types:
 
 Drag your custom model.fbx in UE.
 
-what happens is the following:
+What happens is as the following:
 
 You imported your custom mesh in your project.
 
