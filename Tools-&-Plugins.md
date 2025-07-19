@@ -42,6 +42,7 @@
 
 • [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(works for Stellar Blade)
 
+• [SB-CustomNanosuitSystem](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/tree/main) 
 
 ## Texture Editing and Converting:
 
