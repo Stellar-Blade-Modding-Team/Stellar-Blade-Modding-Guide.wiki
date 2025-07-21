@@ -34,7 +34,7 @@
 
 • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)
 
-• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426) (useful plugin for importing material data of dummy MM and MI in UE)
+• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426) (useful plugin for importing material data for dummy MM and MI in UE)
 
 • [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade) (mod repak tool in development)
 
