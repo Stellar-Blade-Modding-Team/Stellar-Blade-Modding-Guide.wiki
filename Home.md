@@ -79,7 +79,7 @@ One new uprising website Developer and UE Modder who provided guidelines of usin
 
 • -_[Lady-420](https://github.com/Lady-420)_
 
-One passionate UE Modder who provide support for scripting in Audio section.
+One passionate UE Modder who provide support for scripting in Audio and Material section.
 
 • -_[Minervha](https://github.com/Minervha)_
 
