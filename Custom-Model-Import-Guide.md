@@ -25,6 +25,8 @@ We will replace Planet Dive Suit (7th) as target model for tutorial. We will als
 > [!TIP]
 > You can create `collection` by right click in object menu. Click on the collection you want the model to be assigned and import model. Rename the collection to your favor for easier sorting. With this feature you can use hide & show function for all exclusive objects in that collection. It will be useful when we on posing and rigging steps.
 
+Refresh page if any videos won't start after clicking start button.
+
 https://github.com/user-attachments/assets/5046923f-33c0-44e7-a9d6-59a8de7c5157
 
 
