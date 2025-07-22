@@ -12,7 +12,7 @@
 > Make sure you already have your target model extracted on your disk by following [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files).  A "Target" to be replaced.
 
 > [!TIP]
-> Refresh page if any videos won't start after clicking start button.
+> Refresh the page if any videos won't start after clicking start button.
 
 
 # Workflow in Blender
