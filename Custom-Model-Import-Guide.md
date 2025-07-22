@@ -5,14 +5,12 @@
 
 
 > [!TIP]
-> You can also check out our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Model Mod video tutorial](https://www.youtube.com/watch?v=Ul4lyLVcqpc) for model import.
+>  Refresh the page if any videos won't start after clicking start button. You can also check out our wiki team member [Last_Ghost](https://github.com/P-LastGhost) who published [Model Mod video tutorial](https://www.youtube.com/watch?v=Ul4lyLVcqpc) for model import.
 
 
 > [!NOTE]
 > Make sure you already have your target model extracted on your disk by following [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files).  A "Target" to be replaced.
 
-> [!TIP]
-> Refresh the page if any videos won't start after clicking start button.
 
 
 # Workflow in Blender
