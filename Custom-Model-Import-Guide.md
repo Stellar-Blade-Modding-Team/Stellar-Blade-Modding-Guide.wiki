@@ -67,7 +67,7 @@ Useful blender hotkeys:
 > In Object Mode: Press `H` key to hide the mesh parts that's unnecessary in the scene during posing steps. Select Skeleton and hold `S` key to rescale entire objects. Left click in the scene to confirm rescale.
 
 > [!NOTE]
-> In Pose Mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the pose of source model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative `-` or positive `+` you can keep it for each side. This way your bones will always be posing in a symmetry way.
+> In Pose Mode: Select your models skeleton and go pose mode, select any bones you want to tweak to match the pose of target model by using bone rotation, bone reposition and bone rescale. You can copy the bone rotation and scale value to its mirrored bone on each side, if values are negative `-` or positive `+` you can keep it for each side. This way your bones will always be posing in a symmetry way.
 
 > [!TIP]
 > You can also box select one side of the bones and Ctrl C, then select other side of the bones and Ctrl Shift V to copy mirror transforms for the bones in Pose Mode. But this only works if you have mirrored bones for your model by default.
