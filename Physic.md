@@ -284,7 +284,7 @@ If you assign dummy AnimBP to your Skeleton Mesh, you basically can't add your o
 
 You can use [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) to import the json of original clothphysics asset. 
 
-> In Fmodel: Export the physicsasset by `save properties(.json)`. 
+> In Fmodel: Export the physicsasset by right click on the selected asset> `Save properties(.json)`
 
 > Download JsonAsAsset and follow the installation steps from the [tool page](https://github.com/JsonAsAsset/JsonAsAsset?tab=readme-ov-file#2-installation), install the plugin in your project.
 
