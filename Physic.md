@@ -1,6 +1,6 @@
 # Overview
 > [!IMPORTANT]
-> In this document we will be scripting how to make physic with your custom model or modified in game model for Stellar Blade.
+> In this document we will instroduce how to make physic with your custom model or modified it with in game model for Stellar Blade.
 There are two different methods for Physic editing which are Cloth System(Apex/nvcloth) and Bone physic(Kawaii/AnimDynamics). However the game is using chaoscloth In Unreal Engine, cloth simulations can be attached to bones of a skeletal mesh using the Chaos Cloth system. There are also spring controller for jiggle physic which will be covered as well in this document.
 
 
