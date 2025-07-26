@@ -36,6 +36,8 @@
 
 • [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426) (useful plugin for importing material data for dummy MM and MI in UE)
 
+• [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) 
+
 • [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade) (mod repak tool in development)
 
 • [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade) 
