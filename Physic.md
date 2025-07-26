@@ -288,7 +288,7 @@ You can use [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) to import 
 
 > Download JsonAsAsset and follow the installation steps from the [tool page](https://github.com/JsonAsAsset/JsonAsAsset?tab=readme-ov-file#2-installation), install the plugin in your project.
 
-This will import the original clothphysic asset to your content browser. You can make any edits base on it. `Save all` at last.
+This will import the original clothphysic asset to your content browser. You can make any edits base on it. Keep in mind you still need to make dummy AnimBP and assign it to your skeletal mesh for bone based physcis. Details in Method 2 right above this.  `Save all` at last.
 
 Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
