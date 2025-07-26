@@ -41,7 +41,7 @@ You will need to have your "ready for physic" mesh pieces parented to the Armatu
 ### For in game model
 
 
-We have made a video to show you the process of making Clothing Simulation in UE. This doesn't include steps of making proxy mesh and collision setups with physicsasset since in game model already have it all prepared for in game model. This is an simplified example for beginners and the painting was in a rush so try not to follow that part and test with different values and options yourself in clothing tab. We will cover more details in custom model physic section.
+We have made a video to show you the process of making Clothing Simulation in UE. This doesn't include steps of making proxy mesh and collision setups with physicsasset since in game model already have collision prepared for you, and we will need proxy mesh most time for custom model. This is an simplified example for beginners and the painting was in a rush so try not to follow that part and test with different values and options yourself in clothing tab. We will cover more details in custom model physic section.
 
 
 
