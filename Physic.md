@@ -280,6 +280,16 @@ https://github.com/user-attachments/assets/4a4b4852-3e2e-4464-89be-3fbce5ac8276
 > [!WARNING]
 If you assign dummy AnimBP to your Skeleton Mesh, you basically can't add your own post process physics so make your own choice what's good for your mods.
 
+### Method 3: JsonAsAsset Import
+
+You can use [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) to import the json of original clothphysics asset. 
+
+> In Fmodel: Export the physicsasset by `save properties(.json)`. 
+
+> Download JsonAsAsset and follow the installation steps from the [tool page](https://github.com/JsonAsAsset/JsonAsAsset?tab=readme-ov-file#2-installation), install the plugin in your project.
+
+This will import the original clothphysic asset to your content browser. You can make any edits base on it. `Save all` at last.
+
 Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
 
 
