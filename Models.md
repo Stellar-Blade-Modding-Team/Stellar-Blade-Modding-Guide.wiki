@@ -557,7 +557,7 @@ Use this simple blueprint setup that adds a Component to the Player Character. I
 
 <img width="1875" height="749" alt="31EE742A-141F-49F5-A87B-AD126EA8E5CD" src="https://github.com/user-attachments/assets/49c99bcc-19c0-4342-b739-97f30d9fbe60" />
 
-You can either copy the setup or download it [here](https://github.com/ByLemi21/SB_DisableCloth) and add this to your projects folder.
+You can either copy the setup or download it [here](https://github.com/ByLemi21/SB_DisableCloth/blob/main/BP_LemisClothFix.uasset) and add this to your projects folder.
 
 Then you need to add these nodes to your Animation Blueprint, you can copy it from the [CH_P_EVE_XX_AnimBP](https://github.com/ByLemi21/SB_DisableCloth/blob/main/CH_P_EVE_XX_AnimBP.uasset) and add to yours. It will add the component to the Player Character. After doing that, you add your Custom Animation Blueprint and the 'BP_LemisClothFix' to your Primary Asset Label.
 
