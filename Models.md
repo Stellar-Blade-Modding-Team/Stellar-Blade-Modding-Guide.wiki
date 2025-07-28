@@ -473,11 +473,10 @@ Click `Save all` and Package project.
 
 ## Photomode bug with model explosion & solution: 
 
-During mode reimport from blender, game asset will lose its negative scale value for bones and causing the game lose it's direction with wrong valued bones during animation which leads to what you see in the scene below.
+If you have tried to add custom Chaos Cloth simulation, you may have experienced the model exploding when switching poses in Photo mode. Game snap vertices back to its original position during pose. The SnapShot asset file is trying to apply morphs to your model, for the pre-baked Cloth simulation in each pose, as the game doesn't simulate cloth while paused, and since your model is custom, the vertex count and order is different which causing it to explode.
+
 
 https://github.com/user-attachments/assets/e6e52095-2b94-4504-9f49-bf66e37bcfd0
-
-
 
 
 > [!NOTE]
@@ -487,7 +486,6 @@ If you are using UEFormat plugin, make sure you togged off `Import Sockets` opti
 
 If you are using PSK then select `Don't Export Bone Sockets` in Model Setting for Fmodel.
 
-If you have tried to add custom Chaos Cloth simulation, you may have experienced the model exploding when switching poses in Photo mode. Game snap vertices back to its original position during pose. The SnapShot asset file is trying to apply morphs to your model, for the pre-baked Cloth simulation in each pose, as the game doesn't simulate cloth while paused, and since your model is custom, the vertex count and order is different which causing it to explode.
 
 ### Method 1: Animation Blueprint Fix (by [Lemi21](https://github.com/ByLemi21))
 
