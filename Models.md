@@ -486,7 +486,7 @@ If you are using PSK then select `Don't Export Bone Sockets` in Model Setting fo
 
 If you have tried to add custom Chaos Cloth simulation, you may have experienced the model exploding when switching poses in Photo mode. Game snap vertices back to its original position during pose. The SnapShot asset file is trying to apply morphs to your model, for the pre-baked Cloth simulation in each pose, as the game doesn't simulate cloth while paused, and since your model is custom, the vertex count and order is different which causing it to explode.
 
-### Method 1:Animation Blueprint Fix (by [Lemi](https://github.com/[ByLemi21](https://github.com/ByLemi21))
+### Method 1:Animation Blueprint Fix (by [Lemi](https://github.com/[ByLemi21](https://github.com/ByLemi21) )
 
 Use this simple blueprint setup, that adds a Component to the Player Character. Then it checks if the game is paused and stops the simulation, allowing you to pose Eve and taking your screenshots. 
 
