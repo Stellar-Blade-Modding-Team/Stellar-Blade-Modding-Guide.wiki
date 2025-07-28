@@ -484,7 +484,28 @@ If you are using UEFormat plugin, make sure you togged off `Import Sockets` opti
 
 If you are using PSK then select `Don't Export Bone Sockets` in Model Setting for Fmodel.
 
-If you are using cloth physic then its not fixable yet with the explosion bug in Pose mode. Game snap vertices back to its original position during pose. We are still looking for a solution for mods that have cloth physics added.
+If you have tried to add custom Chaos Cloth simulation, you may have experienced the model exploding when switching poses in Photo mode. Game snap vertices back to its original position during pose. The SnapShot asset file is trying to apply morphs to your model, for the pre-baked Cloth simulation in each pose, as the game doesn't simulate cloth while paused, and since your model is custom, the vertex count and order is different which causing it to explode.
+
+### Method 1:Animation Blueprint Fix (by [Lemi](https://github.com/[ByLemi21](https://github.com/ByLemi21))
+
+Use this simple blueprint setup, that adds a Component to the Player Character. Then it checks if the game is paused and stops the simulation, allowing you to pose Eve and taking your screenshots. 
+
+<img width="1875" height="749" alt="31EE742A-141F-49F5-A87B-AD126EA8E5CD" src="https://github.com/user-attachments/assets/49c99bcc-19c0-4342-b739-97f30d9fbe60" />
+
+You can either copy the setup or download it [here](https://github.com/ByLemi21/SB_DisableCloth) and add this to your projects folder.
+
+First you need to add these nodes to your Animation Blueprint, you can copy it from the AnimBP from the link above and add to yours. It will add the component to the Player Character. After doing that, you add your Custom Animation Blueprint and the 'BP_LemisClothFix' to your Primary Asset Label.
+
+<img width="1872" height="724" alt="2E921A89-F5DA-4AEA-A59F-915EFAFDC37D" src="https://github.com/user-attachments/assets/b75e606d-acd2-49ce-8a06-c6e0fb829352" />
+
+Here's the final result in video below. As you can see this mod use cloth simulation. It no longer breaks the mesh when switch poses in snapshot mode .
+
+https://github.com/user-attachments/assets/1e248108-69b8-4633-9e0e-087ce57304df
+
+
+
+
+
 
 
 ### Legacy Method 1 : Vertex weight mix transfer (found by Insider)
