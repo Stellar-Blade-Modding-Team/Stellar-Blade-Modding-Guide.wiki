@@ -598,7 +598,7 @@ If you are using PSK then select `Don't Export Bone Sockets` in Model Setting fo
 
 
 
-### Legacy Method 1: Remove FX_GunFire_Rail_End bone (found by [Ridog](https://github.com/Ridog8) and Salt)
+### Legacy Method 1: Remove FX_GunFire_Rail_End bone (found by [Ridog](https://github.com/Ridog8))
 
 Delete the bone in blender before exporting to fbx . The model will be positioned on the ground once imported in UE.
 
