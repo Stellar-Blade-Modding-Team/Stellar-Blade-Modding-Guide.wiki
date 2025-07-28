@@ -590,7 +590,6 @@ Once imported your fbx in UE, you will see the scene being empty from the first 
 
 The reason here is because one bone from model was way below the floor in the psk/uemodel exports from Fmodel. It will take your view of the model in UE from how it looks high up in the sky to. Model wasn't actually floating, root was still at 0,0,0. It was just the floor moved down to the bottom socket bone.
 
-![image](https://github.com/user-attachments/assets/fb43993a-31f0-4b4c-8cb8-39d8b888ece9)
 
 https://github.com/user-attachments/assets/f10a0ba0-bf65-4f25-b331-3456e7232c3c
 
