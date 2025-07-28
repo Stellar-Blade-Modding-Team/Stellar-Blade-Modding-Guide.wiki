@@ -553,7 +553,7 @@ If you are using PSK then select `Don't Export Bone Sockets` in Model Setting fo
 
 ### Method 1: Animation Blueprint Fix (by [Lemi21](https://github.com/ByLemi21))
 
-Use this simple blueprint setup, that adds a Component to the Player Character. Then it checks if the game is paused and stops the simulation, allowing you to pose Eve and taking your screenshots. 
+Use this simple blueprint setup that adds a Component to the Player Character. It will check if the game is paused and stops the simulation, allowing you to pose Eve and taking your screenshots. 
 
 <img width="1875" height="749" alt="31EE742A-141F-49F5-A87B-AD126EA8E5CD" src="https://github.com/user-attachments/assets/49c99bcc-19c0-4342-b739-97f30d9fbe60" />
 
