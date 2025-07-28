@@ -486,7 +486,7 @@ If you are using PSK then select `Don't Export Bone Sockets` in Model Setting fo
 
 If you have tried to add custom Chaos Cloth simulation, you may have experienced the model exploding when switching poses in Photo mode. Game snap vertices back to its original position during pose. The SnapShot asset file is trying to apply morphs to your model, for the pre-baked Cloth simulation in each pose, as the game doesn't simulate cloth while paused, and since your model is custom, the vertex count and order is different which causing it to explode.
 
-### Method 1:Animation Blueprint Fix (by [Lemi](https://github.com/[ByLemi21](https://github.com/ByLemi21) )
+### Method 1: Animation Blueprint Fix (by [Lemi21](https://github.com/ByLemi21))
 
 Use this simple blueprint setup, that adds a Component to the Player Character. Then it checks if the game is paused and stops the simulation, allowing you to pose Eve and taking your screenshots. 
 
@@ -508,10 +508,10 @@ https://github.com/user-attachments/assets/1e248108-69b8-4633-9e0e-087ce57304df
 
 
 
-### Legacy Method 1 : Vertex weight mix transfer (found by Insider)
+### Legacy Method 1: Vertex weight mix transfer (found by Insider)
 
 > [!TIP]
-> This method also fixed the known [Inverted Bone Bug](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution). But its modifying the vertex weights which isn't perfect. For the new definitive solution that fix both Inverted Bone Bug and Photo Mode Bug use the [FBX Exporter](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) .
+> This method also fixed the known [Inverted Bone Bug](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution). But its modifying the vertex weights which isn't perfect.For the new definitive solution that fix both Inverted Bone Bug and Photo Mode Bug use the [FBX Exporter](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) .
 
 Since the bone assigned with its vertex weight group, this solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones. 
 
