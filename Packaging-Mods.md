@@ -38,7 +38,7 @@ Click `Save All` in UE.
 
 > PhysicsAsset(yellow): Assign if customized.
 
-> Material(green):Assign only if it's material instance.
+> Material(green): Assign only if it's material instance.
 
 ## Step 2(Optional): Assign to Chunk
 
@@ -62,7 +62,7 @@ Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a nu
 
 > PhysicsAsset(yellow): Assign if customized.
 
-> Material(green):Assign only if it's material instance.
+> Material(green): Assign only if it's material instance.
 
 Click `Save All`  in your uproject after all sets up to apply the changes before packaging.
 
