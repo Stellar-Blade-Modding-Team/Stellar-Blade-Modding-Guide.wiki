@@ -26,7 +26,7 @@ Click `Save` in PrimaryAssetLabel window.
 Click `Save All` in UE.
 
 > [!WARNING]
-> You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(Skeletal mesh). If you didn't work on any materials in UE then don't assign it either. If you didn't need a custom PhysicsAsset or restore bone physics then you can delete the PhysicsAsset in UE or leave it as not assigned with it's default name from import. If you are not using custom Animation Blueprint then don't assign it.
+> You should not have Skeleton included in PrimaryAssetlLabel. You should only have asset you wanna replace to be assigned in label for example textures, models(Skeletal mesh). If you didn't work on any materials in UE like creating material instances then don't assign it either. If you don't need a custom PhysicsAsset or restore bone physics then you can delete the PhysicsAsset in UE or leave it as not assigned with it's default name from import. If you are not using custom Animation Blueprint then don't assign it.
 
 > Skeletal Mesh(purple) : Assign
 
@@ -38,7 +38,7 @@ Click `Save All` in UE.
 
 > PhysicsAsset(yellow): Assign if customized.
 
-> Material(green):Assign only if modified.
+> Material(green):Assign only if it's material instance.
 
 ## Step 2(Optional): Assign to Chunk
 
@@ -50,7 +50,7 @@ Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a nu
 ![Capture2](https://github.com/user-attachments/assets/07d0b9eb-3f02-4f3b-a73e-ffd30975426e)
 
 > [!WARNING]
-> Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh) and textures . It's not necessary to assign PhysicsAsset if you didn't swap any models or have it customized. If you haven't modified material assets then don't assign it either. If you are not using koenji's InvertFix AnimBP then dont assign Animation Blueprint.
+> Don't assign Chunk ID with Skeleton but your model(Skeleton Mesh) and textures . It's not necessary to assign PhysicsAsset if you don't have it customized or want to restore bone physics. If you haven't modified material assets like creating material instance then don't assign it either. If you are not using custom Animation Blueprint then don't assign it.
 
 > Skeletal Mesh(purple) : Assign
 
@@ -62,7 +62,7 @@ Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a nu
 
 > PhysicsAsset(yellow): Assign if customized.
 
-> Material(green):Assign only if modified.
+> Material(green):Assign only if it's material instance.
 
 Click `Save All`  in your uproject after all sets up to apply the changes before packaging.
 
