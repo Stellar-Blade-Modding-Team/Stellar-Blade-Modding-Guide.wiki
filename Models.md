@@ -559,7 +559,7 @@ Use this simple blueprint setup that adds a Component to the Player Character. I
 
 You can either copy the setup or download it [here](https://github.com/ByLemi21/SB_DisableCloth) and add this to your projects folder.
 
-First you need to add these nodes to your Animation Blueprint, you can copy it from the AnimBP from the link above and add to yours. It will add the component to the Player Character. After doing that, you add your Custom Animation Blueprint and the 'BP_LemisClothFix' to your Primary Asset Label.
+Then you need to add these nodes to your Animation Blueprint, you can copy it from the AnimBP from the link above and add to yours. It will add the component to the Player Character. After doing that, you add your Custom Animation Blueprint and the 'BP_LemisClothFix' to your Primary Asset Label.
 
 <img width="1872" height="724" alt="2E921A89-F5DA-4AEA-A59F-915EFAFDC37D" src="https://github.com/user-attachments/assets/b75e606d-acd2-49ce-8a06-c6e0fb829352" />
 
