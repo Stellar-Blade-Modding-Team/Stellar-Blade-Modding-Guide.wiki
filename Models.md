@@ -469,6 +469,70 @@ https://github.com/user-attachments/assets/2f495fa2-eef5-4db7-9b25-048c87c5527d
 
 Click `Save all` and Package project.
 
+### Legacy Method 2: Vertex weight mix transfer (found by Insider)
+
+> [!TIP]
+> This method fixed the Inverted Bone Bug during gameplay and photomode. But its modifying the vertex weights which isn't perfect. For the new definitive solution that fix both Inverted Bone Bug and Photo Mode Bug use the [FBX Exporter](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) .
+
+Since the bone assigned with its vertex weight group, this solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones. 
+
+In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
+
+Transfer the problematic Weight A into a close Weight B that doesn't deform that much and that is also close to it, then clear Weight A entirely. The following weights can be mixed with no visible issues.
+
+`Ab-R-Breast` > `Ab-L-Breast`
+
+`Ab-L-BrochiUp` > `Ab-L-UpperArm-Tw1`
+
+`Ab-R-BrochiUp` > `Ab-R-UpperArm-Tw1`
+
+`Ab-L-Deltoid` > `Ab-L-Trape1`
+
+`Ab-R-Deltoid` > `Ab-R-Trape1`
+
+Use vertex weight mix modifier to combine the two vertex groups.
+
+> click on the model in blender scene> find modifiers tag and click> add vertex weight mix modifier
+
+![image11111](https://github.com/user-attachments/assets/74349c0b-bd37-4f18-8340-2d51ecf35072)
+
+After combining you can remove the previous vertex group that was assigned to the issued bone.
+
+The result would be both mesh parts with the combined vertex weight assigned will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by `Ab-L-Breast` Bone in the game.
+
+![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
+
+
+### Mix Vertex Weight Transfer Script (by [Lemi21](https://github.com/ByLemi21))
+
+> [!NOTE]
+> This blender script is an improved version that's based on the mix weight transfer solution for the Inverted bone bug in gameplay and photomode. The script deleted the `Ab-L-Deltoid` and `Ab-R-Deltoid` vertex weights instead of mixing it. The rest would be the same as before.
+
+![image21](https://github.com/user-attachments/assets/a2227025-89c7-4256-b645-ef80368c2540)
+
+You can check the difference from the image below. The deformation on shoulder looks better. 
+
+![6F191204-8236-4B84-935E-09685B1E0AF42](https://github.com/user-attachments/assets/c645179a-3d63-4a21-9792-2301206fbe9f)
+
+Download the Script from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/Mix_Vertex_Weight_Transfer_Script.txt) and copy the text from it :
+
+> Open blender text editor
+
+> Paste the script
+
+> Select your mesh object 
+
+> Hit the play button and Done
+
+https://github.com/user-attachments/assets/72e9b5c5-5013-4b89-9908-2b255ece74ba
+
+To be sure if the script worked, just check the  `Ab-L-Breast` vertex group and it should be like the image showed below:
+
+![E183BA17-AB8D-4FAF-927F-81E6A3A38CF1](https://github.com/user-attachments/assets/6ec98587-1147-4ed9-9aaa-41b52369b7b7)
+
+
+
+
 
 
 ## Photomode bug with model explosion & solution: 
@@ -509,66 +573,6 @@ https://github.com/user-attachments/assets/1e248108-69b8-4633-9e0e-087ce57304df
 
 
 
-### Legacy Method 1: Vertex weight mix transfer (found by Insider)
-
-> [!TIP]
-> This method also fixed the known [Inverted Bone Bug](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#inverted-bone-with-incorrect-flipped-weight--solution). But its modifying the vertex weights which isn't perfect.For the new definitive solution that fix both Inverted Bone Bug and Photo Mode Bug use the [FBX Exporter](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) .
-
-Since the bone assigned with its vertex weight group, this solution is to bypass all the issued weights and rework it by mix it with other weights for the functional bones. 
-
-In other word, simplify the rigging and remove any problematic weight or mix it to another functional weight.
-
-Transfer the problematic Weight A into a close Weight B that doesn't deform that much and that is also close to it, then clear Weight A entirely. The following weights can be mixed with no visible issues.
-
-`Ab-R-Breast` > `Ab-L-Breast`
-
-`Ab-L-BrochiUp` > `Ab-L-UpperArm-Tw1`
-
-`Ab-R-BrochiUp` > `Ab-R-UpperArm-Tw1`
-
-`Ab-L-Deltoid` > `Ab-L-Trape1`
-
-`Ab-R-Deltoid` > `Ab-R-Trape1`
-
-Use vertex weight mix modifier to combine the two vertex groups.
-
-> click on the model in blender scene> find modifiers tag and click> add vertex weight mix modifier
-
-![image11111](https://github.com/user-attachments/assets/74349c0b-bd37-4f18-8340-2d51ecf35072)
-
-After combining you can remove the previous vertex group that was assigned to the issued bone.
-
-The result would be both mesh parts with the combined vertex weight assigned will have their movement affected by the single functional bone. For example the right breast after combining would be controlled by `Ab-L-Breast` Bone in the game.
-
-![image2211](https://github.com/user-attachments/assets/523ab649-275a-41a9-9c99-1396cf223764)
-
-
-### Mix Vertex Weight Transfer Script (by [Lemi21](https://github.com/ByLemi21))
-
-> [!NOTE]
-> This blender script is an improved version that's based on the mix weight transfer solution for the Inverted bone bug and Photo mode bug. The script deleted the `Ab-L-Deltoid` and `Ab-R-Deltoid` vertex weights instead of mixing it. The rest would be the same as before.
-
-![image21](https://github.com/user-attachments/assets/a2227025-89c7-4256-b645-ef80368c2540)
-
-You can check the difference from the image below. The deformation on shoulder looks better. 
-
-![6F191204-8236-4B84-935E-09685B1E0AF42](https://github.com/user-attachments/assets/c645179a-3d63-4a21-9792-2301206fbe9f)
-
-Download the Script from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/Mix_Vertex_Weight_Transfer_Script.txt) and copy the text from it :
-
-> Open blender text editor
-
-> Paste the script
-
-> Select your mesh object 
-
-> Hit the play button and Done
-
-https://github.com/user-attachments/assets/72e9b5c5-5013-4b89-9908-2b255ece74ba
-
-To be sure if the script worked, just check the  `Ab-L-Breast` vertex group and it should be like the image showed below:
-
-![E183BA17-AB8D-4FAF-927F-81E6A3A38CF1](https://github.com/user-attachments/assets/6ec98587-1147-4ed9-9aaa-41b52369b7b7)
 
 
 
