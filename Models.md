@@ -475,7 +475,10 @@ Click `Save all` and Package project.
 
 During mode reimport from blender, game asset will lose its negative scale value for bones and causing the game lose it's direction with wrong valued bones during animation which leads to what you see in the scene below.
 
-https://github.com/user-attachments/assets/328b2768-aa62-44ca-8a64-ca600fc5776d
+https://github.com/user-attachments/assets/e6e52095-2b94-4504-9f49-bf66e37bcfd0
+
+
+
 
 > [!NOTE]
 > You can now download the FBX Exporter to fix inverted bone bugs in Photo Mode. follow the instruction from [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#required-plugins) to install the plugin and tog on `Inverted Bones Fix` in export setting. Export your model. 
