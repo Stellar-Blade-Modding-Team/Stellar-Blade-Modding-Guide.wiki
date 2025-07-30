@@ -8,7 +8,7 @@
 
 • [UassetGUI](https://github.com/atenfyr/UAssetGUI)
 
-• [Umodel](https://drive.google.com/file/d/1VNeIShDeOyUuHZ13RQqZs7wzeuerL0j4/view?usp=drive_link)
+• [Umodel](https://drive.google.com/file/d/1ZE4kHWepFYftUi5RkywnfsqqtoIyXKnS/view?usp=drive_link)
 
 ## Model Import and Sculpting:
 
