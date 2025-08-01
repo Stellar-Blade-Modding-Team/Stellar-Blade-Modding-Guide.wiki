@@ -8,7 +8,7 @@ There are two different methods for Physic editing which are Cloth System(Apex/n
 
 For Cloth Simulation it's an inbuild feature in UE which means you only need to have the engine installed.
 
-For bone physic, currently we don't have kawaii addon working for Stellar Blade so we will be introducing AnimDynamics which is also an inbuild feature in UE.
+For bone physic, we now have kawaii addon working for Stellar Blade also AnimDynamics which is also an inbuild feature in UE.
 
 # Cloth Simulation
 
