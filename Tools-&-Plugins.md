@@ -18,35 +18,35 @@
 
 • [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)
 
-• [Blender FBX Exporter Fixes (Main Branch)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (built for Stellar Blade by Lemi for fixing inverted bone bug) 
+• [Blender FBX Exporter Fixes (Main Branch)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes) (Built for Stellar Blade by Lemi for fixing inverted bone bug) 
 
-• [Blender FBX Exporter Fixes (Forked version)](https://github.com/Njaecha/Blender_SB_FBX_Fixes) (forked version by Njaecha. It has now been merged with Lemi's branch)
+• [Blender FBX Exporter Fixes (Forked version)](https://github.com/Njaecha/Blender_SB_FBX_Fixes) (Forked version by Njaecha. It has now been merged with Lemi's branch)
 
 ## Mod Packaging and UE related:
 
-• [Visual Studio Installer](https://visualstudio.microsoft.com/downloads/) (must to be installed with its component or unavailable to package in UE)
+• [Visual Studio Installer](https://visualstudio.microsoft.com/downloads/) (Must to be installed with it's component or unavailable to package in UE)
 
 • [Kawaii Physics Addon](https://github.com/pafuhana1213/KawaiiPhysics/releases/tag/20201202-v1.7.0)
 
 • [Kawaii Physics Addon (Stellar Blade supported)](https://github.com/VelouriasMoon/KawaiiPhysics-SB/releases)
 
-• [Recompiled Kawaii Physic Addon 1.11](https://github.com/Shad0wrend/KawaiiPhysics-v1.11.0-UE_4.26.2) (for Stellar Blade not verified if working)
+• [Recompiled Kawaii Physic Addon 1.11](https://github.com/Shad0wrend/KawaiiPhysics-v1.11.0-UE_4.26.2) (For Stellar Blade not verified if working)
 
-• [Custom Unreal Engine 4.26 (Stellar Blade)](https://github.com/a5tronomy/ue4-stellarblade) (wait for update, use epic launcher version for now)
+• [Custom Unreal Engine 4.26 (Stellar Blade)](https://github.com/a5tronomy/ue4-stellarblade) (Wait for update, use epic launcher version for now)
 
 • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)
 
-• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426) (useful plugin for importing material data for dummy MM and MI in UE)
+• [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426) (Useful plugin for importing material data for dummy MM and MI in UE)
 
 • [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) 
 
-• [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade) (mod repak tool in development)
+• [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade) (Mod repak tool in development)
 
 • [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade) 
 
-• [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(works for Stellar Blade)
+• [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(Works for Stellar Blade)
 
-• [SB-CustomNanosuitSystem](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/tree/main) (allows you to build custom slot for your suit without replacing exixted one)
+• [SB-CustomNanosuitSystem](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/tree/main) (Allows you to build custom slot for your suit without replacing exixted one)
 
 ## Texture Editing and Converting:
 
