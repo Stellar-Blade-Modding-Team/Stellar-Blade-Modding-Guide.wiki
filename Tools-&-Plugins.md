@@ -48,6 +48,8 @@
 
 • [SB-CustomNanosuitSystem](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/tree/main) (Allows you to build custom slot for your suit without replacing exixted one)
 
+• [[Mod Pak Chunk ID Patcher](https://www.nexusmods.com/stellarblade/mods/861)](https://www.nexusmods.com/stellarblade/mods/861) (Automatically patch confliced chunk ID for installed mods)
+
 ## Texture Editing and Converting:
 
 • [Photoshop](https://www.adobe.com/products/photoshop.html)
