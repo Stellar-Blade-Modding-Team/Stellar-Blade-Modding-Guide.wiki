@@ -41,7 +41,7 @@ One experienced UE Modder who provided the script fix and fbx exporter for the k
 
 One experienced script maker who made fixes for fbx exporter for Stellar Blade.
 
-• -_**[Jelly](https://github.com/jellyBX)**_
+• -_[Jelly](https://github.com/jellyBX)_
 
 One passionate UE Modder who provided support on collecting ID's and useful feedbacks.
 
