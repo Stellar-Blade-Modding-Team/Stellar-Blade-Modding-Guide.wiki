@@ -29,7 +29,7 @@ One experienced UE Modder who provided supports and source documents on Dymanic 
 
 One experienced UE Modder and youtuber known for his video tutorial across different games.
 
-• -_**[peek6](https://github.com/peek6)**_
+• -_[peek6](https://github.com/peek6)_
 
 One experienced UE Modder who provided source document and tips on Materials section.
 
