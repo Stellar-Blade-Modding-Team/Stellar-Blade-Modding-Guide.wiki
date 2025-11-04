@@ -39,7 +39,7 @@
 | Tool Name         | Description |
 |-------------------|------------------------|
 | • [Photoshop](https://www.adobe.com/products/photoshop.html)  | Image/texture editing tool |
-| • [Photoshop Intel Texture Works Plugin](https://github.com/GameTechDev/Intel-Texture-Works-Plugin)  [ Plugin for DDS format support |
+| • [Photoshop Intel Texture Works Plugin](https://github.com/GameTechDev/Intel-Texture-Works-Plugin) | Plugin for DDS format support |
 
 ## Audio Modding related:
 | Tool Name         | Description |
