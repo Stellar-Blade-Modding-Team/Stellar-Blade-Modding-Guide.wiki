@@ -81,7 +81,7 @@ One passionate UE Modder who provide support for scripting in Audio and Material
 
 One experienced UE Modder who provided useful knowledges on Textures section.
 
-• -_[Tentekehls](https://github.com/[Tentekehls](https://github.com/Tentekehls)_
+• -_[Tentekehls](https://github.com/Tentekehls)_
 
 One passionated UE Modder who provided solutions for fixing ponytail physic bug.
 
