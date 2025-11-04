@@ -55,6 +55,6 @@ This guide will be continually updating after game releases.
 | • -_**11001011**_ | One helpful UE modder who provider solution for armpit joint shadow bug. | 
 | • -_**Godefroy de Bouillon**_  | One passionate UE Modder who provided support and tips for documents. | 
 | • -_**Kirisame_Morisa**_  | One helpful UE modder who provided solution for neck seam bug. | 
-| • -_**JP**_ |  One experienced UE modder who provided great tips and useful info for Cloth Simulation. | 
+| • -_[JP](https://github.com/jpthebaby)_ |  One experienced UE modder who provided great tips and useful info for Cloth Simulation. | 
 
 More to be added.
