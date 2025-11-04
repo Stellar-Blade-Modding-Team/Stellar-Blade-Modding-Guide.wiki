@@ -488,9 +488,9 @@ For directional Reference (Based on Character Mesh's Left / Right):
 
 > Length: How long the Capsule is. For most shapes this increases the width in the Character Mesh
 
-Play with the values until the Shape more closely matches the Character meshes actual size.
+Play with the values until the capsule's shape more closely matches the Character meshes actual size.
 
-It is recommended the Shape be slightly bigger than the mesh to ensure no clipping occurs. Do not be afraid to move the position of the bone group if needed. These only control the PonyTail Collision and do not affect other Assets.
+It is recommended the capsule's shape be slightly bigger than the mesh to ensure no clipping occurs. Do not be afraid to move the position of the bone group if needed. These only control the PonyTail Collision and do not affect other Assets.
 
 Repeat on the needed shapes until you are happy with the match. For my mesh this meant editing the Position, Size and Length of the chest capsule (0 in Bip001-Spine2) and the Pelvis Capsule (Bip001-Pelvis).
 
@@ -510,7 +510,7 @@ Duplicate your Physics Mesh twice and name each of them to match the 3 original 
 
 Then package your mod as normal and place in the appropriate folder in game.
 
-PonyTail Clipping Should no longer be occurring.
+PonyTail clipping should no longer be occurring.
 
 If using Custom NanoSuit:
 Package your mod as normal for CNS with the new PonyTail PhysicsAsset in your Outfits folder in the OutfitMods folder.
@@ -519,7 +519,7 @@ Navigate to and open your dekcns.json file.
 
 Under OutfitPaths, add a line for PonyPhysics with the path to your PonyTail Physics Asset.
 
-This Should Look Something like this:
+This should look something like this:
 
 > PonyPhysics": "/Game/OutfitMods/TestPhysics/CH_P_EVE_09_TypeB_PonytailPhysicsAsset.CH_P_EVE_09_TypeB_PonytailPhysicsAsset"
 
