@@ -42,56 +42,18 @@ This guide will be continually updating after game releases.
 
 🥇Additional Credits to our community members for their bug solution researches and useful infos :🥇 
 
-• -_**Insider**_
-
-One helpful UE Modder who provided the legacy solution for known bugs.
-
-• -_**OrisuB**_
-
-One passionate UE Modder who provided great support on collecting ID's.
-
-• -_**Nocturnal**_
-
-One passionate UE Modder and Researcher who provided great support on collecting ID's.
-
-• -_**Shuubaru**_
-
-One passionate UE Modder and Researcher who provided great support on collecting ID's.
-
-• -_**yesgyatt**_
-
-One passionate UE Modder and Researcher who provided support on collecting ID's.
-
-• -_**Salt**_
-
-One experienced UE Modder who provided solution and collected problematic negative bones for known bugs.
-
-• -_**Vitriks**_
-
-One passionate UE Modder who provided suggestion on adding notes of Visual Studio installation.
-
-• -_**Swood Aneue**_
-
-One passionate UE Modder who provided solution for missing clothing physic bugs.
-
-• -_**kesshin7**_
-
-One passionate UE Modder who provided solution for missing clothing physic bugs.
-
-• -_**11001011**_
-
-One helpful UE modder who provider solution for armpit joint shadow bug.
-
-• -_**Godefroy de Bouillon**_ 
-
-One passionate UE Modder who provided support and tips for documents.
-
-• -_**Kirisame_Morisa**_ 
-
-One helpful UE modder who provided solution for neck seam bug.
-
-• -_**JP**_ 
-
-One experienced UE modder who provided great tips and useful info for Cloth Simulation.
+| • -_**Insider**_ | One helpful UE Modder who provided the legacy solution for known bugs. | 
+| • -_**OrisuB**_ | One passionate UE Modder who provided great support on collecting ID's. | 
+| • -_**Nocturnal**_ | One passionate UE Modder and Researcher who provided great support on collecting ID's. | 
+| • -_**Shuubaru**_ | One passionate UE Modder and Researcher who provided great support on collecting ID's. | 
+| • -_**yesgyatt**_ | One passionate UE Modder and Researcher who provided support on collecting ID's. | 
+| • -_**Salt**_ | One experienced UE Modder who provided solution and collected problematic negative bones for known bugs. | 
+| • -_**Vitriks**_ | One passionate UE Modder who provided suggestion on adding notes of Visual Studio installation. | 
+| • -_**Swood Aneue**_ | One passionate UE Modder who provided solution for missing clothing physic bugs. | 
+| • -_**kesshin7**_ | One passionate UE Modder who provided solution for missing clothing physic bugs. | 
+| • -_**11001011**_ | One helpful UE modder who provider solution for armpit joint shadow bug. | 
+| • -_**Godefroy de Bouillon**_  | One passionate UE Modder who provided support and tips for documents. | 
+| • -_**Kirisame_Morisa**_  | One helpful UE modder who provided solution for neck seam bug. | 
+| • -_**JP**_ |  One experienced UE modder who provided great tips and useful info for Cloth Simulation. | 
 
 More to be added.
