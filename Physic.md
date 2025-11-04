@@ -369,15 +369,15 @@ Once you have selected the appropriate outfit folder. Open Packages in the top.
 
 Within this list you will see many assets for this outfits including:
 
-CH_P_EVE_09_PonytailPhysicsAsset
+> CH_P_EVE_09_PonytailPhysicsAsset
 
-CH_P_EVE_09_TypeB_PonytailPhysicsAsset
+> CH_P_EVE_09_TypeB_PonytailPhysicsAsset
 
-CH_P_EVE_09_TypeC_PonytailPhysicsAsset
+> CH_P_EVE_09_TypeC_PonytailPhysicsAsset
 
-It does not matter which asset you start with, for this example I am using CH_P_EVE_09_TypeB_PonytailPhysicsAsset.
+It does not matter which asset you start with, for this example I am using `CH_P_EVE_09_TypeB_PonytailPhysicsAsset`.
 
-Right Click on the Chosen PonytailPhysicsAsset and select "Save Properties (.json)"
+Right Click on the Chosen PonytailPhysicsAsset and select `Save Properties (.json)`
 
 <img width="622" height="594" alt="224" src="https://github.com/user-attachments/assets/2e2644f6-46f3-4889-8f3b-f362b4aae0dc" />
 
@@ -391,7 +391,7 @@ In your Unreal Engine Project, Select the new JsonAsAsset Icon from the top as s
 
 In the File Selector that comes up, navigate to your FModel Export folder and then find your saved json physics asset. This path will match the one extracted from Fmodel.
 
-For me this was located at: \FModel\Output\Exports\SB\Content\Art\Character\PC\CH_P_EVE_09\CH_P_EVE_09_TypeB_PonytailPhysicsAsset.json
+For me this was located at: `\FModel\Output\Exports\SB\Content\Art\Character\PC\CH_P_EVE_09\CH_P_EVE_09_TypeB_PonytailPhysicsAsset.json`
 
 Select the file and click Open. This will automatically load the physics asset at the correct directory with the original name.
 
@@ -399,21 +399,21 @@ DoubleClick on the new physics asset to open it.
 
 You will immediately get the following warning:
 
-"Warning: Physics Asset has no skeletal mesh assigned. For now, a simple default skeletal mesh (SkeletalMesh /Engine/EngineMeshes/SkeletalCube.SkeletalCube) will be used. You can fix this by opening the asset and choosing another skeletal mesh from the toolbar."
+`"Warning: Physics Asset has no skeletal mesh assigned. For now, a simple default skeletal mesh (SkeletalMesh/Engine/EngineMeshes/SkeletalCube.SkeletalCube) will be used. You can fix this by opening the asset and choosing another skeletal mesh from the toolbar."`
 
-Select Ok
+Select `Ok`
 
 You will then be given another Warning saying there is no corresponding bones in the Skeletal Mesh.
 
 <img width="847" height="707" alt="226" src="https://github.com/user-attachments/assets/b66cfab8-756d-45e2-8cae-580c39606cee" />
 
-IMPORTANT: Click "Cancel".
+IMPORTANT: Click `Cancel`.
 
-If you click OK then the bones will be deleted and you will have to reimport.
+If you click `OK` then the bones will be deleted and you will have to reimport.
 
 If done correctly you will now see a very unassuming cube in the Physics Asset Editor.
 
-At the top of the Physics Asset Editor, select "Preview Mesh" and select your custom character mesh.
+At the top of the Physics Asset Editor, select `Preview Mesh` and select your custom character mesh.
 
 <img width="1263" height="729" alt="228" src="https://github.com/user-attachments/assets/2d6152dc-9a5b-4f40-bac2-701e9670ca05" />
 
@@ -423,7 +423,7 @@ You will now see your mesh file and can see the collision boxes for the ponytail
 
 ### Step 4: Editing the PhysicsAsset
 
-On the left in the Skeleton Tree you will see the following bone structure. Next to each I have included a description and the number of shapes part of each bone.:
+On the left in the Skeleton Tree you will see the following bone structure. Next to each I have included a description and the number of shapes part of each bone:
 
 Root (1 Box, Ground)
   Bip001-Pelvis (1 Capsule, Butt/Hips) 
@@ -442,17 +442,17 @@ Root (1 Box, Ground)
 
 Out of these the most likely ones to need to be changed are:
 
-Bip001-Spine2 - Capsule 0
+> Bip001-Spine2 - Capsule 0
 
-Bip001-Pelvis
+> Bip001-Pelvis
 
 If you prefer to do this via Interactive Transformations, here are some helpful keybinds:
 
-W - Move
+> W - Move
 
-E - Rotate
+> E - Rotate
 
-R - Scale
+> R - Scale
 
 Further Documentation on Transformations in Unreal Engine from the developer guide [here](https://dev.epicgames.com/documentation/en-us/unreal-engine/transforming-actors-in-unreal-engine#interactivetransformation)
 
@@ -474,19 +474,19 @@ Under this Capsule you will see Center, Rotation, Radius, and Length.
 
 For directional Reference (Based on Character Mesh's Left / Right):
 
-X: + = Right, - = Left
+> X: + = Right, - = Left
 
-Y: + = Down, - = Up
+> Y: + = Down, - = Up
 
-Z: + = Forward, - = Back
+> Z: + = Forward, - = Back
 
-Center will adjust the position of the Capsule
+> Center will adjust the position of the Capsule
 
-Rotation will adjust the Roll (X), Pitch (Y), and Yaw (Z)
+> Rotation will adjust the Roll (X), Pitch (Y), and Yaw (Z)
 
-Radius: The base size of the Capsule
+> Radius: The base size of the Capsule
 
-Length: How long the Capsule is. For most shapes this increases the width in the Character Mesh
+> Length: How long the Capsule is. For most shapes this increases the width in the Character Mesh
 
 Play with the values until the Shape more closely matches the Character meshes actual size.
 
@@ -501,11 +501,11 @@ Finished Physics Asset:
 If you are replacing base outfits in game:
 Duplicate your Physics Mesh twice and name each of them to match the 3 original PonyTailPhysics Assets:
 
-CH_P_EVE_09_PonytailPhysicsAsset
+> CH_P_EVE_09_PonytailPhysicsAsset
 
-CH_P_EVE_09_TypeB_PonytailPhysicsAsset
+> CH_P_EVE_09_TypeB_PonytailPhysicsAsset
 
-CH_P_EVE_09_TypeC_PonytailPhysicsAsset
+> CH_P_EVE_09_TypeC_PonytailPhysicsAsset
 
 Then package your mod as normal and place in the appropriate folder in game.
 
@@ -520,7 +520,7 @@ Under OutfitPaths, add a line for PonyPhysics with the path to your PonyTail Phy
 
 This Should Look Something like this:
 
-PonyPhysics": "/Game/OutfitMods/TestPhysics/CH_P_EVE_09_TypeB_PonytailPhysicsAsset.CH_P_EVE_09_TypeB_PonytailPhysicsAsset"
+> PonyPhysics": "/Game/OutfitMods/TestPhysics/CH_P_EVE_09_TypeB_PonytailPhysicsAsset.CH_P_EVE_09_TypeB_PonytailPhysicsAsset"
 
 <img width="1263" height="457" alt="232" src="https://github.com/user-attachments/assets/ad6dff59-8a8b-42cd-9d5e-f501bd01a536" />
 
@@ -528,7 +528,7 @@ Save your dekcns.json file and clipping should now be fixed in game.
 
 Note that you can only have one PonyPhysics reference per outfit.
 
-If you have multiple Outfits with different mesh sizes in OutfitPaths then you will need to split them up into seperate outfits, each with their own UniqueFitID or use OutfitData.
+If you have multiple Outfits with different mesh sizes in OutfitPaths then you will need to split them up into separate outfits, each with their own UniqueFitID or use OutfitData.
 
 If any parameter in OutfitData is used, including PonyPhysics then OutfitPaths is ignored and you must fully configure OutfitData.
 
