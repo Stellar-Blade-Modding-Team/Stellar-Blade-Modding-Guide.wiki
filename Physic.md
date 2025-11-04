@@ -345,7 +345,7 @@ Once it is downloaded open your Unreal Project Folder. By Default this is in Doc
 
 Within this folder there should be a Plugins Folder. If there is not then create it.
 
-<img width="1214" height="763" alt="222" src="https://github.com/user-attachments/assets/2cd107f8-9848-49fb-ba14-5bc854cea62b" />
+![Capture](https://github.com/user-attachments/assets/2cd107f8-9848-49fb-ba14-5bc854cea62b)
 
 Extract the Contents of the JsonAsAsset plugin into the plugins folder. There should now be a folder titled JsonAsAsset in the Plugins folder.
 
