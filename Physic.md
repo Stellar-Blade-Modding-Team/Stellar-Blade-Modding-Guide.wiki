@@ -495,7 +495,8 @@ It is recommended the Shape be slightly bigger than the mesh to ensure no clippi
 Repeat on the needed shapes until you are happy with the match. For my mesh this meant editing the Position, Size and Length of the chest capsule (0 in Bip001-Spine2) and the Pelvis Capsule (Bip001-Pelvis).
 
 Finished Physics Asset:
-![Capture](src="https://github.com/user-attachments/assets/fccb30ec-163a-48f1-beb5-62c9e3408f91)
+
+![Capture](https://github.com/user-attachments/assets/fccb30ec-163a-48f1-beb5-62c9e3408f91)
 
 ### Step 5: Exporting
 If you are replacing base outfits in game:
