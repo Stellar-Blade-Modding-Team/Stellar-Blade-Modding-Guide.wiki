@@ -332,11 +332,11 @@ FModel - to export the physics asset
 
 Unreal Engine 4.26.2
 
-[JsonAsAsset Plugin](https://github.com/JsonAsAsset/JsonAsAsset/releases/tag/1.3.9) in Blender: 
+[JsonAsAsset Plugin](https://github.com/JsonAsAsset/JsonAsAsset/releases/tag/1.3.9) in Blender
 
 Optional Tools:
 
-[CNS CustomNanoSuit](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/blob/main/README.md) (This not a guide on CNS as a whole. Review the CNS wiki for more information if you've never used it before)
+[CNS CustomNanoSuit](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/blob/main/README.md) (This is not a guide on CNS as a whole. Review the CNS wiki for more information if you've never used it before)
 
 ### Step 1: Setup JsonAsAsset
 First download the 4.26.2.rar package from JsonAsAsset's release page.
