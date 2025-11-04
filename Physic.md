@@ -351,7 +351,7 @@ Extract the Contents of the JsonAsAsset plugin into the plugins folder. There sh
 
 Open Unreal Engine and open your project.
 
-In Unreal Engine, select Edit > Plugins. Then search for JsonAsAsset. Make sure it is enabled. If it is disabled, enable it and close then reopen Unreal Engine.
+In Unreal Engine, > select Edit > Plugins. Then search for JsonAsAsset. Make sure it is enabled. If it is disabled, enable it and close then reopen Unreal Engine.
 
 ### Step 2: Extract the PonyTail Physics Collision model
 
