@@ -6,22 +6,16 @@
 | Tool Name         | Description |
 |-------------------|------------------------|
 | • [FModel](https://github.com/4sval/FModel) | Asset Ripping |
-
 | • [UassetGUI](https://github.com/atenfyr/UAssetGUI) |  Blueprints editing |
-
 | • [Umodel](https://drive.google.com/file/d/1ZE4kHWepFYftUi5RkywnfsqqtoIyXKnS/view?usp=drive_link)  | Asset Ripping |
 
 ## Model Import and Sculpting:
 | Tool Name         | Description |
 |-------------------|------------------------|
 | • [Blender 4.0+](https://www.blender.org/download/)  | 3D creation software used for modeling, sculpting, animation, rendering, compositing and more |
-
 | • [Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)  | Blender addons for importing Unreal engine asset | 
-
 | • [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)  | Blender addons for importing Unreal engine asset | 
-
 | • [Blender FBX Exporter Fixes (Main Branch)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes)  | Built for Stellar Blade by Lemi for fixing inverted bone bug |
-
 | • [Blender FBX Exporter Fixes (Forked version)](https://github.com/Njaecha/Blender_SB_FBX_Fixes)  | Forked version by Njaecha. It has now been merged with Lemi's branch | 
 
 ## Mod Packaging and UE related:
@@ -50,4 +44,4 @@
 ## Audio Modding related:
 | Tool Name         | Description |
 |-------------------|------------------------| 
-| • [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)  [ Sound file editor for Stellar Blade |
+| • [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)  | Sound file editor for Stellar Blade |
