@@ -33,7 +33,7 @@
 | • [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade)  | Mod repak tool in development |
 | • [UE4SS](https://github.com/Chrisr0/RE-UE4SS)(Works for Stellar Blade)  | Modding framework for Unreal Engine 4 and 5 games. It allows users to inject scripts, access game data, and modify gameplay using Lua or C++, making it a powerful tool for creating mods and debugging games built with Unreal Engine. |
 | • [SB-CustomNanosuitSystem](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/tree/main)  | Allows you to build custom slot for your suit without replacing existed one | 
-| • [[Mod Pak Chunk ID Patcher](https://www.nexusmods.com/stellarblade/mods/861) | Automatically patch confliced chunk ID for installed mods | 
+| • [Mod Pak Chunk ID Patcher](https://www.nexusmods.com/stellarblade/mods/861) | Automatically patch confliced chunk ID for installed mods | 
 
 ## Texture Editing and Converting:
 | Tool Name         | Description |
