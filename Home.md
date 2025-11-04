@@ -41,7 +41,8 @@ This guide will be continually updating after game releases.
 
 
 🥇Additional Credits to our community members for their bug solution researches and useful infos :🥇 
-
+| Contributor Name         | Introduction |
+|-------------------|------------------------|
 | • -_**Insider**_ | One helpful UE Modder who provided the legacy solution for known bugs. | 
 | • -_**OrisuB**_ | One passionate UE Modder who provided great support on collecting ID's. | 
 | • -_**Nocturnal**_ | One passionate UE Modder and Researcher who provided great support on collecting ID's. | 
