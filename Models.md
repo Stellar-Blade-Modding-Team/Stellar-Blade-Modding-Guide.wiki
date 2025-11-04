@@ -358,32 +358,21 @@ Rename the created ABP to what the game has for your model. Assign it to the Ske
 5. In the Transform (Modify) Bone node itself, update the Scale to be `-1.0`, `-1.0`, `-1.0`.
 
 6. In the details panel for the Bone To Modify add the first bone that is present on this list:
-
+<pre>
 `Ab-L-AX1`
-
 `Ab-L-AX2`
-
 `Ab-L-BrochiUp`
-
 `Ab-L-Venter`
-
 `Ab-R-AX1`
-
 `Ab-R-AX2`
-
 `Ab-R-BrochiUp`
-
 `Ab-R-Deltoid`
-
 `Ab-R-Venter`
-
 `Ab_09Gear_L0`
-
 `Dm-R-AX2`
-
 `Dm-R-Breast-Point`
-
 `Dm-R-Trape`
+</pre>
 
 > [!NOTE]
 > Skip Ab-L-AX1 and Ab-L-AX2 if you are replacing Nier DLC Suits.
