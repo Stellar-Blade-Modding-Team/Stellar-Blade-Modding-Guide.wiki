@@ -26,7 +26,7 @@
 | • [Kawaii Physics Addon (Stellar Blade supported)](https://github.com/VelouriasMoon/KawaiiPhysics-SB/releases)  | Physic editing for Unreal Editor |
 | • [Recompiled Kawaii Physic Addon 1.11](https://github.com/Shad0wrend/KawaiiPhysics-v1.11.0-UE_4.26.2)  | Physic editing for Stellar Blade ( not confirmed if working | 
 | • [Custom Unreal Engine 4.26 (Stellar Blade)](https://github.com/a5tronomy/ue4-stellarblade)  | Await for update, use epic launcher version for now | 
-| • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)  | Unreal editor for Unreal engine modding | 
+| • [Unreal Engine 4.26](https://store.epicgames.com/en-US/download)  | Unreal editor for Stellar Blade modding  | 
 | • [Json2DA](https://github.com/peek6/Json2DA/tree/ff7rebirth_UE426)  | Useful plugin for importing material data for dummy MM and MI in UE | 
 | • [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset)  | Useful plugin for importing asset data |
 | • [Repak-StellarBlade](https://github.com/natimerry/repak-stellarblade)  | Mod repak tool in development | 
