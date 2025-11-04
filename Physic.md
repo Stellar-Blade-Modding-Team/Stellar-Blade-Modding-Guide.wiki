@@ -322,7 +322,7 @@ This will prevent it from ragdoll after you assigned PhysicsAsset in PrimaryAsse
 
 If you've edited the size of your character's model from default, you may notice the ponytail will clip through your character's model like below:
 
-<img width="662" height="1003" alt="509395382-f167fb21-270a-457b-9775-79ed7201f792" src="https://github.com/user-attachments/assets/66cd3928-2b22-45c1-889f-a2fc5220c6c7" />
+![Capture](https://github.com/user-attachments/assets/66cd3928-2b22-45c1-889f-a2fc5220c6c7)
 
 This is due to the ponytail mesh file still pointing to the default collision groups in the Outfit's PonyTail PhysicsAsset. To fix this we will need to update the Ponytail PhysicsAsset's hitboxes to match our new mesh.
 
@@ -363,7 +363,7 @@ Within this folder is all of the outfit meshes for the game. If you know which o
 
 For the purposes of this tutorial we are going to be using the default NanoSuit, CH_P_EVE_09.
 
-<img width="597" height="775" alt="2223" src="https://github.com/user-attachments/assets/80058618-02af-4200-ac97-9b2d92aceddf" />
+![Capture](https://github.com/user-attachments/assets/80058618-02af-4200-ac97-9b2d92aceddf)
 
 Once you have selected the appropriate outfit folder. Open Packages in the top.
 
@@ -379,7 +379,7 @@ It does not matter which asset you start with, for this example I am using `CH_P
 
 Right Click on the Chosen PonytailPhysicsAsset and select `Save Properties (.json)`
 
-<img width="622" height="594" alt="224" src="https://github.com/user-attachments/assets/2e2644f6-46f3-4889-8f3b-f362b4aae0dc" />
+![Capture](https://github.com/user-attachments/assets/2e2644f6-46f3-4889-8f3b-f362b4aae0dc)
 
 With the physics asset now extracted, Let's import it into Unreal Engine.
 
@@ -387,7 +387,7 @@ With the physics asset now extracted, Let's import it into Unreal Engine.
 
 In your Unreal Engine Project, Select the new JsonAsAsset Icon from the top as seen in the screenshot below:
 
-<img width="1156" height="232" alt="225" src="https://github.com/user-attachments/assets/42c3ed49-dd7f-4d3f-bf06-f4e98047858b" />
+![Capture](https://github.com/user-attachments/assets/42c3ed49-dd7f-4d3f-bf06-f4e98047858b)
 
 In the File Selector that comes up, navigate to your FModel Export folder and then find your saved json physics asset. This path will match the one extracted from Fmodel.
 
@@ -405,7 +405,7 @@ Select `Ok`
 
 You will then be given another Warning saying there is no corresponding bones in the Skeletal Mesh.
 
-<img width="847" height="707" alt="226" src="https://github.com/user-attachments/assets/b66cfab8-756d-45e2-8cae-580c39606cee" />
+![Capture](https://github.com/user-attachments/assets/b66cfab8-756d-45e2-8cae-580c39606cee)
 
 IMPORTANT: Click `Cancel`.
 
@@ -415,11 +415,11 @@ If done correctly you will now see a very unassuming cube in the Physics Asset E
 
 At the top of the Physics Asset Editor, select `Preview Mesh` and select your custom character mesh.
 
-<img width="1263" height="729" alt="228" src="https://github.com/user-attachments/assets/2d6152dc-9a5b-4f40-bac2-701e9670ca05" />
+![Capture](https://github.com/user-attachments/assets/2d6152dc-9a5b-4f40-bac2-701e9670ca05)
 
 You will now see your mesh file and can see the collision boxes for the ponytail on your outfit.
 
-<img width="1264" height="699" alt="229" src="https://github.com/user-attachments/assets/96e23703-ea0a-428a-b19c-69fa271c1553" />
+![Capture](https://github.com/user-attachments/assets/96e23703-ea0a-428a-b19c-69fa271c1553)
 
 ### Step 4: Editing the PhysicsAsset
 
@@ -464,11 +464,11 @@ Under this you will see Primitives, Expand this array and you will see the shape
 
 For this example let's edit the chest.
 
-Select Bip001-Spine2 in the Skeleton Tree
+Select `Bip001-Spine2` in the Skeleton Tree
 
-In the Details Pane navigate to and expand capsule 0 under Body Setup in the Details pane as seen below.
+In the Details Pane navigate to and expand `capsule 0` under Body Setup in the `Details panel` as seen below.
 
-<img width="1264" height="251" alt="230" src="https://github.com/user-attachments/assets/fb759f79-12ff-4421-8539-c33c575bb37e" />
+![Capture](https://github.com/user-attachments/assets/fb759f79-12ff-4421-8539-c33c575bb37e)
 
 Under this Capsule you will see Center, Rotation, Radius, and Length.
 
@@ -495,7 +495,7 @@ It is recommended the Shape be slightly bigger than the mesh to ensure no clippi
 Repeat on the needed shapes until you are happy with the match. For my mesh this meant editing the Position, Size and Length of the chest capsule (0 in Bip001-Spine2) and the Pelvis Capsule (Bip001-Pelvis).
 
 Finished Physics Asset:
-<img width="1265" height="429" alt="231" src="https://github.com/user-attachments/assets/fccb30ec-163a-48f1-beb5-62c9e3408f91" />
+![Capture](src="https://github.com/user-attachments/assets/fccb30ec-163a-48f1-beb5-62c9e3408f91)
 
 ### Step 5: Exporting
 If you are replacing base outfits in game:
@@ -522,7 +522,7 @@ This Should Look Something like this:
 
 > PonyPhysics": "/Game/OutfitMods/TestPhysics/CH_P_EVE_09_TypeB_PonytailPhysicsAsset.CH_P_EVE_09_TypeB_PonytailPhysicsAsset"
 
-<img width="1263" height="457" alt="232" src="https://github.com/user-attachments/assets/ad6dff59-8a8b-42cd-9d5e-f501bd01a536" />
+![Capture](https://github.com/user-attachments/assets/ad6dff59-8a8b-42cd-9d5e-f501bd01a536)
 
 Save your dekcns.json file and clipping should now be fixed in game.
 
@@ -536,4 +536,4 @@ Guide on using OutfitData [here](https://github.com/Dekita/SB-CustomNanosuitSyst
 
 Final Result:
 
-<img width="745" height="843" alt="241" src="https://github.com/user-attachments/assets/573f599d-7a82-49f7-9b83-b3e13d5ba0f2" />
+![Capture](https://github.com/user-attachments/assets/573f599d-7a82-49f7-9b83-b3e13d5ba0f2)
