@@ -332,13 +332,13 @@ FModel - to export the physics asset
 
 Unreal Engine 4.26.2
 
-[JsonAsAsset Plugin](https://github.com/JsonAsAsset/JsonAsAsset/releases/tag/1.3.9)) in Blender: 
+[JsonAsAsset Plugin](https://github.com/JsonAsAsset/JsonAsAsset/releases/tag/1.3.9) in Blender: 
 
 Optional Tools:
 
-[CNS CustomNanoSuit](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/blob/main/README.md)) (This not a guide on CNS as a whole. Review the CNS wiki for more information if you've never used it before)
+[CNS CustomNanoSuit](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/blob/main/README.md) (This not a guide on CNS as a whole. Review the CNS wiki for more information if you've never used it before)
 
-### step 1: Setup JsonAsAsset
+### Step 1: Setup JsonAsAsset
 First download the 4.26.2.rar package from JsonAsAsset's release page.
 
 Once it is downloaded open your Unreal Project Folder. By Default this is in Documents > Unreal Projects > SB
@@ -353,7 +353,7 @@ Open Unreal Engine and open your project.
 
 In Unreal Engine, select Edit > Plugins. Then search for JsonAsAsset. Make sure it is enabled. If it is disabled, enable it and close then reopen Unreal Engine.
 
-### step 2: Extract the PonyTail Physics Collision model
+### Step 2: Extract the PonyTail Physics Collision model
 
 Open Fmodel, and select and load your game files. Refer to [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files) for more information if you don't know how to setup FModel.
 
@@ -383,7 +383,7 @@ Right Click on the Chosen PonytailPhysicsAsset and select "Save Properties (.jso
 
 With the physics asset now extracted, Let's import it into Unreal Engine.
 
-### step 3: Import Physics Asset using JsonAsAsset
+### Step 3: Import Physics Asset using JsonAsAsset
 
 In your Unreal Engine Project, Select the new JsonAsAsset Icon from the top as seen in the screenshot below:
 
@@ -421,7 +421,7 @@ You will now see your mesh file and can see the collision boxes for the ponytail
 
 <img width="1264" height="699" alt="229" src="https://github.com/user-attachments/assets/96e23703-ea0a-428a-b19c-69fa271c1553" />
 
-### step 4: Editing the PhysicsAsset
+### Step 4: Editing the PhysicsAsset
 
 On the left in the Skeleton Tree you will see the following bone structure. Next to each I have included a description and the number of shapes part of each bone.:
 
@@ -439,6 +439,7 @@ Root (1 Box, Ground)
       Bip001-L-Calf (1 Tapered Capsule, Left Calf)
     Bip001-R-Thigh (1 Tapered Capsule, Right Thigh)
       Bip001-R-Calf (1 Tapered Capsule, Right Calf)
+
 Out of these the most likely ones to need to be changed are:
 
 Bip001-Spine2 - Capsule 0
@@ -496,7 +497,7 @@ Repeat on the needed shapes until you are happy with the match. For my mesh this
 Finished Physics Asset:
 <img width="1265" height="429" alt="231" src="https://github.com/user-attachments/assets/fccb30ec-163a-48f1-beb5-62c9e3408f91" />
 
-### step 5: Exporting
+### Step 5: Exporting
 If you are replacing base outfits in game:
 Duplicate your Physics Mesh twice and name each of them to match the 3 original PonyTailPhysics Assets:
 
