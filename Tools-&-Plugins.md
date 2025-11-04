@@ -5,9 +5,9 @@
 ## Extraction and Uasset Editing:
 | Tool Name         | Description |
 |-------------------|------------------------|
-| • [FModel](https://github.com/4sval/FModel) | Asset ripping tool. |
+| • [FModel](https://github.com/4sval/FModel) | Asset preview and ripping tool. |
 | • [UassetGUI](https://github.com/atenfyr/UAssetGUI) |  Blueprints editing tool. |
-| • [Umodel](https://drive.google.com/file/d/1ZE4kHWepFYftUi5RkywnfsqqtoIyXKnS/view?usp=drive_link)  | Asset ripping tool. |
+| • [Umodel](https://drive.google.com/file/d/1ZE4kHWepFYftUi5RkywnfsqqtoIyXKnS/view?usp=drive_link)  | Asset preview and ripping tool. . |
 
 ## Model Import and Sculpting:
 | Tool Name         | Description |
