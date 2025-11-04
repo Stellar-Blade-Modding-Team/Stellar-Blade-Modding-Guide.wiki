@@ -33,15 +33,15 @@
 | • [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade)  | Mod repak tool in development. |
 | • [UE4SS](https://github.com/Chrisr0/RE-UE4SS)  | Modding framework for Unreal Engine 4 and 5 games. It allows users to inject scripts, access game data, and modify gameplay using Lua or C++, making it a powerful tool for creating mods and debugging games built with Unreal Engine. |
 | • [SB-CustomNanosuitSystem](https://github.com/Dekita/SB-CustomNanosuitSystem-Docs/tree/main)  | Allows you to build custom slot for your suit without replacing existed one in game. | 
-| • [Mod Pak Chunk ID Patcher](https://www.nexusmods.com/stellarblade/mods/861) | Automatically patch confliced chunk ID for installed mods. | 
+| • [Mod Pak Chunk ID Patcher](https://www.nexusmods.com/stellarblade/mods/861) | Automatically patch conflicted/overlapped chunk ID for installed mods. | 
 
 ## Texture Editing and Converting:
 | Tool Name         | Description |
 |-------------------|------------------------|
-| • [Photoshop](https://www.adobe.com/products/photoshop.html)  | Image/texture editing tool |
-| • [Photoshop Intel Texture Works Plugin](https://github.com/GameTechDev/Intel-Texture-Works-Plugin) | Plugin for DDS format support |
+| • [Photoshop](https://www.adobe.com/products/photoshop.html)  | Image/texture editing tool. |
+| • [Photoshop Intel Texture Works Plugin](https://github.com/GameTechDev/Intel-Texture-Works-Plugin) | Plugin for DDS format support. |
 
 ## Audio Modding related:
 | Tool Name         | Description |
 |-------------------|------------------------| 
-| • [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)  | Sound file editor for Stellar Blade |
+| • [SoundKit_SB](https://github.com/BruhLookAtThis/soundKit_SB/releases)  | Sound file editor for Stellar Blade. |
