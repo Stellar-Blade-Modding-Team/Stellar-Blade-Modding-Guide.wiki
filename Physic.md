@@ -357,11 +357,11 @@ In Unreal Engine, > select Edit > Plugins. Then search for JsonAsAsset. Make sur
 
 Open Fmodel, and select and load your game files. Refer to [Extracting Game Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Extracting-game-files) for more information if you don't know how to setup FModel.
 
-Within FModel Navigate to SB > Content > Art > Character > PC
+Within FModel Navigate to `SB > Content > Art > Character > PC`
 
 Within this folder is all of the outfit meshes for the game. If you know which outfit you are replacing, select the folder matching your original outfit mesh.
 
-For the purposes of this tutorial we are going to be using the default NanoSuit, CH_P_EVE_09.
+For the purposes of this tutorial we are going to be using the default NanoSuit: `CH_P_EVE_09`.
 
 ![Capture](https://github.com/user-attachments/assets/80058618-02af-4200-ac97-9b2d92aceddf)
 
