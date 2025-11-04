@@ -524,7 +524,8 @@ This should look something like this:
 
 > PonyPhysics": "/Game/OutfitMods/TestPhysics/CH_P_EVE_09_TypeB_PonytailPhysicsAsset.CH_P_EVE_09_TypeB_PonytailPhysicsAsset"
 
-![Capture](https://github.com/user-attachments/assets/ad6dff59-8a8b-42cd-9d5e-f501bd01a536)
+![Capture](https://github.com/user-attachments/assets/bda5f9c0-53ce-4831-98fc-a14c3d211ba2)
+
 
 Save your dekcns.json file and clipping should now be fixed in game.
 
