@@ -35,7 +35,7 @@ This guide will be continually updating after game releases.
 | • -_[Lady-420](https://github.com/Lady-420)_  | One passionate UE Modder who provide support for scripting in Audio and Material section. | 
 | • -_[Minervha](https://github.com/Minervha)_  | One experienced UE Modder who provided useful knowledges on Textures section.  | 
 | • -_[Tentekehls](https://github.com/Tentekehls)_  | One passionated UE Modder who provided solutions for fixing ponytail physic bug. | 
-| • -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_ | One casual UE Modder and 3D Artist who wrote overall documents on most sections and designer of headlines. | 
+| • -_[Heartbee(Heuwu 말차빙수)](https://github.com/StellarBladeModding)_ | One casual UE Modder and 3D Artist who wrote overall documents on most sections and designer of headlines. | 
 
 
 
