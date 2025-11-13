@@ -18,7 +18,7 @@ This guide will be continually updating after game releases.
 🥇Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
 | Contributor Name         | Introduction |
 |-------------------|------------------------|
-| • -_[Heartbee (Heuwu 말차빙수) ](https://github.com/StellarBladeModding)_ | One experienced UE Modder and 3D Artist who wrote overall documents on most sections and designer of headlines. | 
+| • -_[Heartbee (Heuwu 말차빙수) ](https://github.com/StellarBladeModding)_ | One experienced UE Modder and 3D Artist who wrote overall documents and guides for most sections and designer of headlines. | 
 | • -_[Misberave](https://github.com/Misberave)_ | One experienced UE modder who provided supports on many sections and designer of Wiki page's headline wallpapers. |
 | • -_[Code Breaker Umbra](https://github.com/xCode-Breakerx)_ | One experienced UE Modder who provided supports and source documents on Dymanic Material section. |
 | • -_[Last_Ghost](https://github.com/P-LastGhost)_ | One experienced UE Modder and youtuber known for his video tutorial across different games. |
