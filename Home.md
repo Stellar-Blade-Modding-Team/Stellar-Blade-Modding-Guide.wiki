@@ -19,7 +19,7 @@ This guide will be continually updating after game releases.
 | Contributor Name         | Introduction |
 |-------------------|------------------------|
 | • -_[Heartbee (Heuwu 말차빙수) ](https://github.com/StellarBladeModding)_ | One experienced UE Modder and 3D Artist who wrote overall documents and guides for most sections and designer of headlines. | 
-| • -_[Misberave](https://github.com/Misberave)_ | One experienced UE modder who provided supports for installation section and designer of Wiki page's read-me thumbnails. |
+| • -_[Misberave](https://github.com/Misberave)_ | One experienced UE modder who provided supports for Installation section and designer of Wiki page's read-me thumbnails. |
 | • -_[Code Breaker Umbra](https://github.com/xCode-Breakerx)_ | One experienced UE Modder who provided supports and source documents on Dymanic Material section. |
 | • -_[Last_Ghost](https://github.com/P-LastGhost)_ | One experienced UE Modder and youtuber who converted wiki documents into video tutorial.  |
 | • -_[peek6](https://github.com/peek6)_ | One experienced UE Modder who provided source document and tips for Materials section. |
