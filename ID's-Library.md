@@ -198,6 +198,8 @@ All available suits and costumes in game for playable character Eve.
 > CH_P_EVE_46_TypeB
 ### Cyber Bunny
 > CH_P_EVE_47
+### Ocean String
+> CH_P_EVE_48
 ### Aqua Pearl
 > CH_P_EVE_49_TypeB
 ### White Pearl
