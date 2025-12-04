@@ -28,7 +28,7 @@ This guide will be continually updating after game releases.
 | • -_[Jelly](https://github.com/jellyBX)_   | One passionate UE Modder who provided support on collecting ID's and useful feedbacks. |
 | • -_[Ridog](https://github.com/Ridog8)_    | One experienced UE Modder who provided solution for known bugs. |
 | • -_[Tobi Rama](https://github.com/BruhLookAtThis)_ | One experienced UE Modder who mainly scripted document for Audio section. |
-| • -_[WTails](https://github.com/WTails)_   | One experienced UE Modder who provided sources document for Material section and useful tips for other documents. |
+| • -_[WTails](https://github.com/WTails)_   | One experienced UE Modder who provided sources document and useful tipsfor Material section.  |
 | • -_[Kiyopon](https://github.com/orgs/Stellar-Blade-Modding-Team/people/Kiyopon46)_  | One passionate UE Modder who provided useful feedbacks of bugs and errors.  |
 | • -_[FrancisLouis](https://github.com/FrancisLouiss)_ | One experienced UE Modder who provided images and useful tips for documents. |
 | • -_[koenji](https://github.com/koenjicode)_  | One experienced UE Modder & Researcher who provided the best solution of known bugs for documents.  | 
