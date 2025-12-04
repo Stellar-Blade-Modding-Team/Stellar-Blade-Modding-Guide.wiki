@@ -32,7 +32,6 @@ This guide will be continually updating after game releases.
 | • -_[Kiyopon](https://github.com/orgs/Stellar-Blade-Modding-Team/people/Kiyopon46)_  | One passionate UE Modder who provided useful feedbacks of bugs and errors.  |
 | • -_[FrancisLouis](https://github.com/FrancisLouiss)_ | One experienced UE Modder who provided images and useful tips for documents. |
 | • -_[koenji](https://github.com/koenjicode)_  | One experienced UE Modder & Researcher who provided the best solution of known bugs for documents.  | 
-| • -_[Yorha.2P aka Ayakamod](https://github.com/YorhaX2P)_ | One new uprising website Developer and UE Modder who provided guides of using github. |
 | • -_[Lady-420](https://github.com/Lady-420)_  | One passionate UE Modder who provide support for scripting in Audio and Material section. | 
 | • -_[Minervha](https://github.com/Minervha)_  | One experienced UE Modder who provided useful knowledges for Textures section.  | 
 | • -_[Tentekehls](https://github.com/Tentekehls)_  | One passionated UE Modder who provided solutions for fixing ponytail physic clipping bug. | 
