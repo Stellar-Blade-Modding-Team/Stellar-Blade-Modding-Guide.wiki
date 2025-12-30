@@ -346,7 +346,7 @@ Open `CH_P_EVE_16.asset` in Fmodel and search for proxy to find that the mesh as
 ![image (9)](https://github.com/user-attachments/assets/b5b8508f-09c4-404f-ad46-ae83f0a2b05b)
 ![image (10)](https://github.com/user-attachments/assets/1f94500e-4cd1-4493-bb6c-7073f6f7b14b)
 
-### Step 6: Create Clothing Data
+### Step 5: Create Clothing Data
 
 Create ClothPhysics. 
 
