@@ -290,7 +290,7 @@ You can use [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) to import 
 
 > Download JsonAsAsset and follow the installation steps from the [tool page](https://github.com/JsonAsAsset/JsonAsAsset?tab=readme-ov-file#2-installation), install the plugin in your project.
 
-This will help you to import the original clothphysic asset to your content browser. You can make any edits base on it. Keep in mind you still need to make dummy AnimBP and assign it to your skeletal mesh for bone based physics. More details in Method 2 right above this.  `Save all` at last.
+This will help you to import the original clothphysic asset to your content browser. You can make any edits base on it. Keep in mind you still need to make dummy AnimBP and assign it to your skeletal mesh for bone based physics. 
 
 ### Step 1: UE Import
 
