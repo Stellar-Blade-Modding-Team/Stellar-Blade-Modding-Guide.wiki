@@ -314,18 +314,18 @@ Right-click in UE, create a Blueprint Class, place it in the Blueprints folder, 
 ![image](https://github.com/user-attachments/assets/bfa88624-0d35-4240-8418-7a72e52491c9)
 ![image (1)](https://github.com/user-attachments/assets/b3cd5819-99d5-49cd-8314-c729cd7e227c)
 
-Assign the “CH_P_EVE_16_AnimBP” you just created to the Skeletal Mesh.
+Assign the `CH_P_EVE_16_AnimBP` you just created to the Skeletal Mesh.
 
 ![image (2)](https://github.com/user-attachments/assets/84fdaeec-8802-41d3-8b8c-276651a497e1)
 
-Export “CH_P_EVE_16_Cloth_Physics.uasset” as a .json file in Fmodel.
+Export `CH_P_EVE_16_Cloth_Physics.uasset` as a `.json` file in Fmodel.
 
 ![image (3)](https://github.com/user-attachments/assets/e08bb3eb-31bd-4261-bf8b-103250881499)
 
 ### Step 3: JsonAsAsset Import
 
-Click the “Execute JsonAsAsset” button and select the JSON file you just output to create “CH_P_EVE_16_Cloth_Physics”.
-(Also, as per the Fmodel instructions, rename the asset on the far right of the image from CH_P_EVE_16_PhysicsAsset to CH_P_EVE_16_Physics) 
+Click the `Execute JsonAsAsset` button and select the JSON file you just output to create `CH_P_EVE_16_Cloth_Physics`.
+As per the Fmodel instructions, rename the asset on the far right of the image from `CH_P_EVE_16_PhysicsAsset` to `CH_P_EVE_16_Physics`. 
 
 ![image (4)](https://github.com/user-attachments/assets/a8c48f6d-c434-4488-a533-07f445313415)
 ![image (5)](https://github.com/user-attachments/assets/44d02504-560b-401e-b450-3caa03020319)
@@ -334,14 +334,14 @@ Click the “Execute JsonAsAsset” button and select the JSON file you just out
 ### Step 4: Assign Material
 
 Place materials in the Materials folder
-Note the save location for MI_CH_Matgray
+Note the save location for `MI_CH_Matgray`
 
 Assign a material to the mesh.
 
 ![image (7)](https://github.com/user-attachments/assets/94a43f2f-c9ac-462e-b5de-7bacddac5dbe)
 ![image (8)](https://github.com/user-attachments/assets/789a4bf0-4bda-4285-8d17-8f752f30b123)
 
-Open CH_P_EVE_16.asset in Fmodel and search for proxy to find that the mesh assigned the MI_CH_Matgray material is a dummy mesh for cloth simulation (not visible).
+Open `CH_P_EVE_16.asset` in Fmodel and search for proxy to find that the mesh assigned the `MI_CH_Matgray` material is a dummy mesh for cloth simulation (not visible).
 
 ![image (9)](https://github.com/user-attachments/assets/b5b8508f-09c4-404f-ad46-ae83f0a2b05b)
 ![image (10)](https://github.com/user-attachments/assets/1f94500e-4cd1-4493-bb6c-7073f6f7b14b)
@@ -350,7 +350,7 @@ Open CH_P_EVE_16.asset in Fmodel and search for proxy to find that the mesh assi
 
 Create ClothPhysics. Display only the proxy mesh, right-click the mesh, and then create the Clothing Data.
 The name can remain as the default. Check the box for Remove from Mesh.
-(The image shows work in progress for another mod, so ignore the non-default material assigned to the skin mesh.) 
+(The image shows work in progress for another mod, so ignore the non-default material assigned to the skin mesh.
 
 ![image (11)](https://github.com/user-attachments/assets/df2c3a20-7e3f-42e6-9591-495ba5004370)
 
@@ -362,15 +362,17 @@ Select Window→Clothing
 
 ![image (13)](https://github.com/user-attachments/assets/6cfa9659-fb12-4ad2-831e-8cc14c6f552f)
 
-Looking at Fmodel's CH_P_EVE_16, you'll find the following description. Searching for terms like LinearDrag is recommended.
+Looking at Fmodel's `CH_P_EVE_16`, you'll find the following description. Searching for terms like LinearDrag is recommended.
 Set the same value for each clothing data entry.
 
 ![image (14)](https://github.com/user-attachments/assets/5cd2a2b6-cf38-4c97-b80f-d0a13417ce01)
 ![image (15)](https://github.com/user-attachments/assets/22506859-203b-4b25-909b-b6aa58338ff5)
 
 In Config, change the Physics Asset to the CH_P_EVE_16_Cloth_Physics you just created.
+
 ![image (16)](https://github.com/user-attachments/assets/9fc1f8b8-45af-48f5-a529-483f3f9d0106)
-Press Activate Cloth Paint to display only the proxy mesh. Select Clothing Data and paint. You can follow  video from cloth simulation guide to learn how to cloth paint in UE.
+
+Press `Activate Cloth Paint` to display only the proxy mesh. Select Clothing Data and paint. You can follow video from cloth simulation guide to learn how to cloth paint in UE.
 
 ![image (17)](https://github.com/user-attachments/assets/86d6767e-f5b0-4ae3-b1ea-fd5796df2f5f)
 
