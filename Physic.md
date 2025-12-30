@@ -292,7 +292,7 @@ You can use [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) to import 
 
 This will help you to import the original clothphysic asset to your content browser. You can make any edits base on it. Keep in mind you still need to make dummy AnimBP and assign it to your skeletal mesh for bone based physics. 
 
-Heres an detailed example to restore Cloth Physics on Black Kunoichi dress by Member Text-Document.
+Heres an example to restore Cloth Physics on Black Kunoichi dress by Member Text-Document.
 
 ### Step 1: UE Import
 
