@@ -56,5 +56,6 @@ This guide will be continually updating after game releases.
 | • -_**Godefroy de Bouillon**_  | One passionate UE Modder who provided support and tips for documents. | 
 | • -_**Kirisame_Morisa**_  | One helpful UE modder who provided solution for neck seam bug. | 
 | • -_[JP](https://github.com/jpthebaby)_ |  One experienced UE modder who provided great tips and useful info for Cloth Simulation. | 
+| • -_**Text-Document**_ | One helpful UE Modder who provided detailed instruction for using JsonAsAsset for recreating clothing physics.| 
 
 More to be added.
