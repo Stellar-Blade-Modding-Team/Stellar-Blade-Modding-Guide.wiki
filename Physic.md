@@ -305,7 +305,7 @@ In UE, you must assign the proxy mesh's clothing data to the skirt (the non-prox
 Therefore, rename the skirt part to something like “MI_CH_P_EVE_16_Suit_001” and reassign the material to the mesh. This name can actually be anything.
 The jacket remains as “MI_CH_P_EVE_16_Suit".
 
-### Step 2: Assigning AnimBP 
+### Step 2: Assign AnimBP 
 
 Right-click in UE, create a Blueprint Class, place it in the Blueprints folder, and rename it to “CH_P_EVE_16_AnimBP” according to the Fmodel information.
 
@@ -320,7 +320,7 @@ Export “CH_P_EVE_16_Cloth_Physics.uasset” as a .json file in Fmodel.
 
 ![image (3)](https://github.com/user-attachments/assets/e08bb3eb-31bd-4261-bf8b-103250881499)
 
-Step 3: JsonAsAsset Import
+### Step 3: JsonAsAsset Import
 
 Click the “Execute JsonAsAsset” button and select the JSON file you just output to create “CH_P_EVE_16_Cloth_Physics”.
 (Also, as per the Fmodel instructions, rename the asset on the far right of the image from CH_P_EVE_16_PhysicsAsset to CH_P_EVE_16_Physics) 
@@ -334,7 +334,7 @@ Click the “Execute JsonAsAsset” button and select the JSON file you just out
 Place materials in the Materials folder
 Note the save location for MI_CH_Matgray
 
-Assign a material to the mesh
+Assign a material to the mesh.
 
 ![image (7)](https://github.com/user-attachments/assets/94a43f2f-c9ac-462e-b5de-7bacddac5dbe)
 ![image (8)](https://github.com/user-attachments/assets/789a4bf0-4bda-4285-8d17-8f752f30b123)
