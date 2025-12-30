@@ -298,14 +298,14 @@ Heres an detailed example by Member Text-Document.
 
 Create or import a finished mesh in Blender, export it and import it into UE.
 
-Both the jacket and skirt (the non-proxy mesh one) use the “MI_CH_P_EVE_16_Suit” material, but when decomposed by material in Blender, they become separate objects.
+Both the jacket and skirt (the non-proxy mesh one) use the `MI_CH_P_EVE_16_Suit` material, but when decomposed by material in Blender, they become separate objects.
 (Since different objects reference the same material, it shows as 2)
 
 BlackKunoichi has two skirt meshes: one for in-game display, and another for cloth simulation (often called a proxy, which is not visible in-game).
 
 In UE, you must assign the proxy mesh's clothing data to the skirt (the non-proxy mesh one).
-Therefore, rename the skirt part to something like “MI_CH_P_EVE_16_Suit_001” and reassign the material to the mesh. This name can actually be anything.
-The jacket remains as “MI_CH_P_EVE_16_Suit".
+Therefore, rename the skirt part to something like `MI_CH_P_EVE_16_Suit_001` and reassign the material to the mesh. This name can actually be anything.
+The jacket remains as `MI_CH_P_EVE_16_Suit`.
 
 ### Step 2: Assign AnimBP 
 
@@ -333,8 +333,8 @@ As per the Fmodel instructions, rename the asset on the far right of the image f
 
 ### Step 4: Assign Material
 
-Place materials in the Materials folder
-Note the save location for `MI_CH_Matgray`
+Place materials in the Materials folder.
+Note the save location for `MI_CH_Matgray`.
 
 Assign a material to the mesh.
 
