@@ -376,11 +376,13 @@ In Config: change the Physics Asset to the `CH_P_EVE_16_Cloth_Physics` you just 
 
 ![image (16)](https://github.com/user-attachments/assets/9fc1f8b8-45af-48f5-a529-483f3f9d0106)
 
-Press `Activate Cloth Paint` to display only the proxy mesh. Select Clothing Data and paint. You can follow video from cloth simulation guide to learn how to cloth paint in UE.
+Press `Activate Cloth Paint` to display only the proxy mesh. Select Clothing Data and paint. You can follow the video from cloth simulation guide to learn how to cloth paint in UE.
+
+At last only assign Skeletal mesh and Physics Asset in the Data Asset.
 
 ![image (17)](https://github.com/user-attachments/assets/86d6767e-f5b0-4ae3-b1ea-fd5796df2f5f)
 
-Only assign Skeletal mesh and Physics Asset in the Data Asset.
+
 
 
 Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
