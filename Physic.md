@@ -348,7 +348,10 @@ Open `CH_P_EVE_16.asset` in Fmodel and search for proxy to find that the mesh as
 
 ### Step 6: Create Clothing Data
 
-Create ClothPhysics. Display only the proxy mesh, right-click the mesh, and then create the Clothing Data.
+Create ClothPhysics. 
+
+> Display only the proxy mesh> right-click the mesh> create the Clothing Data.
+
 The name can remain as the default. Check the box for Remove from Mesh.
 (The image shows work in progress for another mod, so ignore the non-default material assigned to the skin mesh.
 
@@ -358,7 +361,7 @@ Right-click the display skirt (the one that isn't a proxy mesh) and assign the C
 
 ![image (12)](https://github.com/user-attachments/assets/9ad90685-1254-4c14-87a7-11059feba842)
 
-Select Window→Clothing
+> Select Window→Clothing
 
 ![image (13)](https://github.com/user-attachments/assets/6cfa9659-fb12-4ad2-831e-8cc14c6f552f)
 
@@ -368,7 +371,7 @@ Set the same value for each clothing data entry.
 ![image (14)](https://github.com/user-attachments/assets/5cd2a2b6-cf38-4c97-b80f-d0a13417ce01)
 ![image (15)](https://github.com/user-attachments/assets/22506859-203b-4b25-909b-b6aa58338ff5)
 
-In Config, change the Physics Asset to the CH_P_EVE_16_Cloth_Physics you just created.
+> In Config: change the Physics Asset to the `CH_P_EVE_16_Cloth_Physics` you just created.
 
 ![image (16)](https://github.com/user-attachments/assets/9fc1f8b8-45af-48f5-a529-483f3f9d0106)
 
