@@ -292,9 +292,11 @@ You can use [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) to import 
 
 This will help you to import the original clothphysic asset to your content browser. You can make any edits base on it. Keep in mind you still need to make dummy AnimBP and assign it to your skeletal mesh for bone based physics. 
 
+Heres an detailed example by Member Text-Document.
+
 ### Step 1: UE Import
 
-Create an FBX file in Blender, export it, and import it into UE.
+Create or import a finished mesh in Blender, export it and import it into UE.
 
 Both the jacket and skirt (the non-proxy mesh one) use the “MI_CH_P_EVE_16_Suit” material, but when decomposed by material in Blender, they become separate objects.
 (Since different objects reference the same material, it shows as 2)
