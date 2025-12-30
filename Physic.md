@@ -376,7 +376,7 @@ In Config: change the Physics Asset to the `CH_P_EVE_16_Cloth_Physics` you just 
 
 ![image (16)](https://github.com/user-attachments/assets/9fc1f8b8-45af-48f5-a529-483f3f9d0106)
 
-Press `Activate Cloth Paint` to display only the proxy mesh. Select Clothing Data and paint. You can follow the video from cloth simulation guide to learn how to cloth paint in UE.
+Press `Activate Cloth Paint` to display only the proxy mesh. Select Clothing Data and paint. You can follow the video from Cloth Simulation guide to learn how to cloth paint in UE.
 
 At last only assign Skeletal mesh and Physics Asset in the Data Asset.
 
