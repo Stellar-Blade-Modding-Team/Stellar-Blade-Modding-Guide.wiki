@@ -380,7 +380,7 @@ Press `Activate Cloth Paint` to display only the proxy mesh. Select Clothing Dat
 
 ![image (17)](https://github.com/user-attachments/assets/86d6767e-f5b0-4ae3-b1ea-fd5796df2f5f)
 
-Only assign skeletalmesh and physicasset in the Data Asset.
+Only assign Skeletal mesh and Physics Asset in the Data Asset.
 
 
 Package your project by following this [page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Packaging-Mods)
