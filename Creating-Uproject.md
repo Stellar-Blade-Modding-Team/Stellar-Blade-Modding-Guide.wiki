@@ -47,6 +47,9 @@ In Project Setting window:
 
 Click `Create Project` and wait for the project to be loaded.
 
+> [!TIP] 
+> If the project accidently named wrong and you want to rename it, simply close your project first then delete "Intermediaate" and "Saved" folder, then launch the project.
+
 ## Step 3: Project Settings
 
 Once the uproject window is loaded you need to change few settings inside Project Settings.
