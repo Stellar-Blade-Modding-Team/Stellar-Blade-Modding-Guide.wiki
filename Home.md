@@ -16,7 +16,7 @@ The guide will be updated regularly as new tools, techniques, and game updates b
 If you have passion and would like to support this project with us, you can contact me or other members for more details.
 
 
-Happy modding!
+Happy modding! <3
 
 Regards,
 
