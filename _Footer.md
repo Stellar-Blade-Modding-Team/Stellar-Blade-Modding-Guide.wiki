@@ -1,1 +1,1 @@
-If you want to contribute or need support join the [Discord](https://discord.gg/mkTsmYQUdz)
+If you want to contribute or need further support join the [Discord](https://discord.gg/mkTsmYQUdz)
