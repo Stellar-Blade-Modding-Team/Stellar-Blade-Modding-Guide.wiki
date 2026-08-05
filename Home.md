@@ -6,7 +6,7 @@ Welcome to the Stellar-Blade-Modding-Guide wiki!
 
 This is the Stellar Blade Modding guide writter HeartBee. Stellar Blade Modding Wiki is designed to help both beginners and experienced modders to find the guide i made for everyone to understand the tools, workflows, and best practices needed to create, install, and troubleshoot mods.
 
-This project has been started since June 2025 when Stellar Blade (PC )was released on Steam.
+This project has been started since June 2025 when Stellar Blade (PC ) was released on Steam.
 
 Inside, you'll find step-by-step tutorials, useful resources, common fixes for frequent issues, and recommendations to help you avoid mistakes during the modding process. Whether you're creating your first mod or improving an existing project, this guide aims to provide clear and practical information.
 
@@ -20,7 +20,7 @@ Happy modding!
 
 Regards,
 
-HeartBee
+**HeartBee**
 
 -_Stellar Blade Modding Team & Modding World Support Team_
 
