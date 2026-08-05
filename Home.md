@@ -4,15 +4,24 @@
 
 Welcome to the Stellar-Blade-Modding-Guide wiki!
 
-This is Stellar Blade Modding Wiki Team. 
+This is the Stellar Blade Modding guide writter HeartBee. This post is designed to help both beginners and experienced modders to find the guide i made for everyone to understand the tools, workflows, and best practices needed to create, install, and troubleshoot mods.
 
-We are continually working on building wiki page which would include most modding related information and guide you would need to have for modding Stellar Blade.  Our goal is to make sure everyone will be able to find what they looking for with modding this game. We are welcoming every experienced UE modders to contribute their knowledge on wiki and be credited. 
+This project has been started since June 2025 when Stellar Blade (PC )was released on Steam.
 
-If you have passion and would like to support this project with us, you can contact us in our official modding server.
+Inside, you'll find step-by-step tutorials, useful resources, common fixes for frequent issues, and recommendations to help you avoid mistakes during the modding process. Whether you're creating your first mod or improving an existing project, this guide aims to provide clear and practical information.
 
-This guide will be continually updating after game releases. 
 
--_Stellar Blade Modding Team_
+The guide will be updated regularly as new tools, techniques, and game updates become available. If you discover new methods or have helpful suggestions, feel free to share them with the community so everyone can benefit.
+
+If you have passion and would like to support this project with us, you can contact me or other members for more details.
+
+
+Happy modding!
+
+Regards,
+HeartBee
+
+-_Stellar Blade Modding Team & Modding World Support Team_
 
 # •✦•Credits•✦•
 🥇Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
