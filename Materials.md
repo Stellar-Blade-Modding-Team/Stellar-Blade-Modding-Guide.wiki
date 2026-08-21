@@ -1,6 +1,6 @@
 # Overview
 > [!IMPORTANT]
-> This section was written by our member [peek6](https://github.com/peek6) and improved by [Lady-420](https://github.com/Lady-420). In this document we will be introducing how to import MIs(Material Instance) and dummy MMs(Master Material) in Unreal Editor for Stellar Blade.
+> This section was written by our member [peek6](https://github.com/peek6) and improved by [HeartBee](https://github.com/StellarBladeModding) & [Lady-420](https://github.com/Lady-420). In this document we will be introducing how to import MIs(Material Instance) and dummy MMs(Master Material) in Unreal Editor for Stellar Blade.
 
 Appreciate Modder [peek6](https://github.com/peek6) for providing source document and tips.
 
@@ -92,7 +92,7 @@ You can also replace an MI with your own custom MI which points to a different p
 
 As long as you can find a different MI to instance off which has the properties you want to inherit, then the best approach is to create a material, give it the name of that MI (whose properties you want to inherit), create an instance of it, and name the instance the same as the MI you want to replace (e.g., the one the mesh already points to). Then only include the instance in the chunk .
 
-## For stocking material (by [Lady-420](https://github.com/Lady-420))
+## For stocking material (by [HeartBee](https://github.com/StellarBladeModding))
 
 ![Stocking_Material_Result](https://github.com/user-attachments/assets/9a1358e4-7aed-4912-b6a2-49c8d237ef2f)
 
@@ -150,7 +150,7 @@ Color values in unreal is greater than `1.0` for glow , so you can set higher nu
 ![image3](https://github.com/user-attachments/assets/c1659b05-0cdf-49be-83c4-60df74b0c8b6)
 
 
-## For multiple material (by [Heuwu](https://github.com/StellarBladeModding) & [Lady-420](https://github.com/Lady-420))
+## For multiple material (by [HeartBee](https://github.com/StellarBladeModding) & [Lady-420](https://github.com/Lady-420))
 
 ![image111](https://github.com/user-attachments/assets/beae6134-12da-4a95-934b-4ad80f24fbfa)
 
