@@ -13,7 +13,7 @@
 | Tool Name         | Description |
 |-------------------|------------------------|
 | • [Blender 4.0+](https://www.blender.org/download/)  | Free and open-source 3D creation software used for modeling, sculpting, animation, rendering, compositing, and video editing. It’s popular among artists, designers, and developers for making 3D art, films, games, and visual effects—all in one powerful tool. |
-| • [Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat/tree/blender)  | Blender addons for importing Unreal engine asset. | 
+| • [Blender UEFormat Addon](https://github.com/h4lfheart/UEFormat)  | Blender addons for importing Unreal engine asset. | 
 | • [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)  | Blender addons for importing Unreal engine asset. | 
 | • [Blender FBX Exporter Fixes (Main Branch)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes)  | Built for Stellar Blade by Lemi for fixing inverted bone bug. |
 | • [Blender FBX Exporter Fixes (Forked version)](https://github.com/Njaecha/Blender_SB_FBX_Fixes)  | Forked version by Njaecha. It has now been merged with Lemi's branch. | 
