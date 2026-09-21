@@ -8,7 +8,7 @@
 
 • AES key: Not Required.
 
-• Mapping file (.usmap): [Full released Usmap](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/StellarBlade_1.1.0.usmap)
+• Mapping file (.usmap): [Full released Usmap](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/blob/main/4.26.2-0%2B%2B%2BUE4%2BRelease-4.26-SB-v1.4.1.usmap)
 
 ## **Extraction Settings**
 
