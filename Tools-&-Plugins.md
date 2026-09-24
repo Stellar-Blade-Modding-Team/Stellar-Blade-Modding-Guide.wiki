@@ -17,7 +17,7 @@
 | • [Blender PSK/PSA Addon 4.0+](https://github.com/DarklightGames/io_scene_psk_psa)  | Blender addons for importing Unreal engine asset. | 
 | • [Blender FBX Exporter Fixes (Main Branch)](https://github.com/ByLemi21/Blender_SB_FBX_Fixes)  | Built for Stellar Blade by Lemi for fixing inverted bone bug. |
 | • [Blender FBX Exporter Fixes (Forked version)](https://github.com/Njaecha/Blender_SB_FBX_Fixes)  | Forked version by Njaecha. It has now been merged with Lemi's branch. | 
-| • [Blender FBX Exporter Fixes Blender 5.0+ (Forked version)](https://github.com/AzurieWolf/Stellar-Blade-FBX-Exporter)  | Forked version by Azuriewolf. Its a seperated branch for blender 5.0 version. | 
+| • [Blender FBX Exporter Fixes Blender 5.0+ (Forked version)](https://github.com/AzurieWolf/Stellar-Blade-FBX-Exporter)  | Forked version by Azuriewolf. Its a seperated branch for blender 5.0+ version. | 
 
 ## Mod Packaging and UE related:
 | Tool Name         | Description |
