@@ -7,7 +7,7 @@
 
 > [!TIP]
 > You can follow this [video tutorial for modding audio](https://www.youtube.com/watch?v=06ep83RM37I) which is available for those that prefer visual guides. 
-Below will be the written version of this same guide.
+Below will be the original document version.
 
 ## Setting up Unreal Engine 
 ### 1. Follow the steps [from this page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject) before continuing
