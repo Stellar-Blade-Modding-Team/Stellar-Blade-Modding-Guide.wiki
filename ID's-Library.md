@@ -249,6 +249,14 @@ All available suits and costumes in game for playable character Eve.
 ### Wave Diver Bikini
 > CH_P_EVE_63
 
+### Couture Bullet (Bayonetta)
+> CH_P_EVE_Bayonetta_01
+Couture Bullet (Nun)
+> CH_P_EVE_Bayonetta_02
+### Couture Bullet (Jeanne)
+> CH_P_EVE_Bayonetta_03
+Couture Bullet (Black Tresses)
+> CH_P_EVE_Bayonetta_04
 
 ### Santa Dress
 > CH_P_EVE_Christmas_01 
